@@ -1,0 +1,43 @@
+/* Quantitative lab dialog. Uses the theme tokens from cosmic.css (--ink, --muted, --mint, --line, --paper). */
+#quantLab{width:min(1180px,96vw);max-width:96vw;max-height:94vh;padding:20px 22px;background:var(--paper,#0e1430);color:var(--ink,#e5e8ff);border:1px solid var(--line,#424a87);border-radius:18px}
+#quantLab h2{margin:2px 0 0;font-size:24px}#quantLab h4{margin:14px 0 6px;font-size:14px}
+#quantLab p{margin:4px 0;line-height:1.55;font-size:13px;color:var(--ink,#e5e8ff)}
+#quantLab select,#quantLab button{font:inherit;font-size:12px}
+#quantLab .ql-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+#quantLab .ql-head .dialog-close{position:static}
+.ql-row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:6px 0}
+.ql-row label{font-size:12px;display:inline-flex;align-items:center;gap:4px}
+.ql-tabs{display:flex;gap:4px;flex-wrap:wrap;margin:12px 0 6px;border-bottom:1px solid var(--line,#424a87)}
+.ql-tabs button{border-radius:10px 10px 0 0;border-bottom:0;padding:7px 12px}.ql-tabs .active{background:var(--mint,#8171ff);color:#fff}
+.ql-ppe{display:flex;gap:4px 12px;flex-wrap:wrap;font-size:12px;padding:6px 8px;border:1px dashed var(--line,#424a87);border-radius:10px}
+.ql-ppe-need span{margin-right:8px}.ql-ppe-need .ok{color:#7be3a3}.ql-ppe-need .miss{color:#ff8a8a}
+.ql-toast{background:#5b1f2e;color:#ffe3e8;padding:6px 10px;border-radius:8px}
+.ql-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:14px;margin-top:8px}
+.ql-readouts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.ql-readouts>div{background:#ffffff0d;border:1px solid var(--line,#424a87);border-radius:10px;padding:6px 10px;min-width:110px}
+.ql-readouts small{display:block;color:var(--muted,#a0acd6);font-size:11px}.ql-readouts strong{font:600 18px ui-monospace,Consolas,monospace}
+.ql-swatch{display:block;position:relative;width:110px;height:26px;border-radius:6px;border:1px solid #fff4;overflow:hidden}
+.ql-flash{position:absolute;left:35%;top:0;width:30%;height:100%;border-radius:50%;opacity:0;transition:opacity .15s}
+.ql-chart{width:100%;height:250px;color:var(--ink,#e5e8ff);background:#00000022;border-radius:10px;display:block}
+.ql-micro{width:100%;height:210px;background:#00000033;border-radius:10px;display:block;color:#ddd}
+.ql-flame{width:100%;height:240px;background:#05060f;border-radius:10px;display:block}
+.ql-spectrum{width:100%;height:90px;border-radius:6px;display:block}
+.ql-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted,#a0acd6);margin-top:4px}.ql-legend i{display:inline-block;width:12px;height:3px;margin-right:4px;vertical-align:middle}
+.ql-why{font-size:13px}.ql-why p{margin:6px 0}
+.ql-result{margin-top:10px;padding:8px 12px;border-left:3px solid #7be3a3;background:#7be3a312;border-radius:6px}
+.ql-warn{color:#ffb86b!important}.ql-muted{color:var(--muted,#a0acd6)!important;font-size:12px}
+.ql-steps{margin:10px 0;padding-left:22px;font-size:13px}.ql-steps li{margin:3px 0;color:var(--muted,#a0acd6)}.ql-steps li.done{color:#7be3a3}
+.ql-model{margin-top:10px;font-size:12px;border:1px solid var(--line,#424a87);border-radius:8px;padding:6px 10px}.ql-model summary{cursor:pointer;font-weight:600}
+.ql-ghs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ql-ghs-item{border:1px solid var(--line,#424a87);border-radius:8px;padding:6px 8px;display:flex;flex-direction:column;gap:3px;font-size:12px}
+.ql-picto{display:flex;flex-wrap:wrap;gap:6px}
+.ql-diamond{display:inline-flex;align-items:center;gap:4px;font-size:11px}
+.ql-diamond em{display:inline-grid;place-items:center;width:18px;height:18px;transform:rotate(45deg);border:2px solid #e33;background:#fff;color:#111;font:700 8px system-ui;font-style:normal}
+.ql-diamond em{text-indent:0}.ql-waste{color:#9fd7b6}
+.ql-danger{margin-top:14px;padding:8px 12px;border:1px solid #a33a;border-radius:8px;background:#ff3b3b0d}
+.ql-notebook{margin-top:14px;border-top:1px solid var(--line,#424a87)}.ql-notebook ol{max-height:160px;overflow:auto;font-size:12px;margin:4px 0;padding-left:22px}
+.ql-small{height:170px;margin-top:6px}
+.ql-sds summary{cursor:pointer;font-size:11px;color:var(--muted,#a0acd6)}.ql-sds small{display:block;margin:2px 0}
+#quantPicker{white-space:nowrap}
+@media(max-width:800px){.ql-grid{grid-template-columns:1fr}#quantLab{padding:14px 16px}}
+.ql-dot{display:inline-block;width:10px;height:10px;border-radius:2px;border:1px solid #fff5;vertical-align:middle}

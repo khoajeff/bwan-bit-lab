@@ -1,0 +1,6 @@
+{
+  "name": "BWAN BIT LAB — Phòng thí nghiệm tự do",
+  "description": "Phòng thí nghiệm hóa học tương tác tự do với mô phỏng phản ứng, cân bằng nhiệt động, cô cạn kết tinh và 9 thí nghiệm định lượng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

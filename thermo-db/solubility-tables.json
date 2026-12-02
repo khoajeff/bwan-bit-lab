@@ -1,0 +1,20 @@
+{
+ "_about": "Measured solubility of single salts in water, used to calibrate apparent solubility products where the B-dot activity model is not valid (concentrated solutions). Values are grams of the listed basis per 100 g water. 'range' is the temperature interval in which 'phase' is the stable solid. For entries with est=true the source unit or basis is ambiguous; results are labelled as estimates.",
+ "sources": {
+  "JCED": "Journal of Chemical & Engineering Data, doi:10.1021/acs.jced.0c00402 (NaCl, mol/kg converted with M = 58.44) — same data as dist/engine.js",
+  "ANTOFAGASTA": "Universidad de Antofagasta KNO3 solubility table — same data as dist/engine.js",
+  "WIKI": "Wikipedia 'Solubility table' (compiled from CRC Handbook / Lange's Handbook), retrieved 2026-10-24; g per 100 mL water taken as g per 100 g water"
+ },
+ "tables": [
+  {"phase": "Halite", "basis": "NaCl", "M": 58.44, "src": "JCED", "range": [0, 100], "points": [[0,35.647],[10,35.721],[20,35.886],[25,35.961],[30,36.090],[40,36.369],[50,36.685],[60,37.041],[70,37.455],[80,37.929],[90,38.464],[100,38.984]]},
+  {"phase": "Niter", "basis": "KNO3", "M": 101.103, "src": "ANTOFAGASTA", "range": [0, 100], "points": [[0,13.3],[10,20.9],[20,31.6],[30,45.8],[40,63.9],[50,85.55],[60,110],[70,138],[80,169],[90,202],[100,246]]},
+  {"phase": "Sylvite", "basis": "KCl", "M": 74.551, "src": "WIKI", "range": [0, 100], "points": [[0,28],[10,31.2],[20,34.2],[30,37.2],[40,40.1],[50,42.6],[60,45.8],[80,51.3],[90,53.9],[100,56.3]]},
+  {"phase": "Arcanite", "basis": "K2SO4", "M": 174.26, "src": "WIKI", "range": [0, 100], "points": [[0,7.4],[10,9.3],[20,11.1],[30,13],[40,14.8],[60,18.2],[80,21.4],[90,22.9],[100,24.1]]},
+  {"phase": "Nitrobarite", "basis": "Ba(NO3)2", "M": 261.34, "src": "WIKI", "range": [0, 100], "points": [[0,4.95],[10,6.77],[20,9.02],[30,11.5],[40,14.1],[60,20.4],[80,27.2],[100,34.4]]},
+  {"phase": "Mirabilite", "basis": "Na2SO4", "M": 142.04, "src": "WIKI", "range": [0, 32.4], "points": [[0,4.9],[10,9.1],[20,19.5],[30,40.8]]},
+  {"phase": "Thenardite", "basis": "Na2SO4", "M": 142.04, "src": "WIKI", "range": [32.4, 100], "points": [[40,48.8],[60,45.3],[80,43.7],[90,42.7],[100,42.5]]},
+  {"phase": "Epsomite", "basis": "MgSO4", "M": 120.37, "src": "WIKI", "range": [0, 48], "points": [[0,25.5],[10,30.4],[20,35.1],[30,39.7],[40,44.7]]},
+  {"phase": "Antarcticite", "basis": "CaCl2", "M": 110.98, "src": "WIKI", "range": [0, 29.9], "points": [[0,59.5],[10,64.7],[20,74.5]]},
+  {"phase": "Chalcanthite", "basis": "CuSO4:5H2O", "M": 249.69, "src": "WIKI", "est": true, "range": [0, 100], "points": [[0,23.1],[10,27.5],[20,32],[30,37.8],[40,44.6],[60,61.8],[80,83.8],[100,114]]}
+ ]
+}

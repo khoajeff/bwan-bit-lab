@@ -1,0 +1,67 @@
+/* Direct manipulation controls; deliberately small so the bench remains visible. */
+:root{--hand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='28' viewBox='0 0 24 28'%3E%3Cpath d='M6 14V4h4v8h2V2h4v11h2V6h4v14l-5 7H8l-7-9 3-3z' fill='%23e9e0ff' stroke='%233c3265' stroke-width='2'/%3E%3C/svg%3E") 12 12, grab}
+#world{cursor:var(--hand)}body.squeezing #world{cursor:grabbing}body.rotating #world{cursor:ew-resize}body.panning #world{cursor:move}
+#trashBin{position:fixed;left:32px;bottom:84px;z-index:10;display:flex;align-items:center;gap:7px;padding:9px 13px;border-radius:14px;border:1px dashed #6a6fa8;background:#111731d9;color:#c9d2f2;font-size:12px;backdrop-filter:blur(10px);transition:transform .15s,background .15s,border-color .15s;cursor:help}
+#trashBin .trash-icon{font-size:20px;line-height:1}#trashBin .trash-count{background:#ff6b81;color:#fff;border-radius:9px;padding:0 6px;font-size:10px}
+#trashBin.armed{transform:scale(1.12);border-style:solid;border-color:#ff8a9a}#trashBin.hot{transform:scale(1.3);background:#7a1f33e8;border-color:#ff4d6a;color:#fff}
+@media(max-width:800px){#trashBin{left:16px;bottom:auto;top:55%;padding:7px 10px}#trashBin .trash-label{display:none}#trashBin.armed .trash-label{display:inline}}
+#benchDock{position:absolute;left:55px;top:104px;display:flex;gap:5px;flex-wrap:wrap;max-width:480px;z-index:9;pointer-events:auto;background:#111731cf;padding:6px;border:1px solid #50558788;border-radius:12px;backdrop-filter:blur(12px)}#benchDock button,#benchDock select{padding:6px 9px;font-size:11px}#benchDock .active{background:#6552a2;color:#fff}#benchDock select{max-width:160px;background:#171e40;border:1px solid #62629a;border-radius:8px}
+#gestureHint{position:absolute;left:55px;top:195px;max-width:420px;color:#c0c9ed;font-size:11px;padding:8px 12px;background:#11172bc9;border-left:2px solid #a58af7;pointer-events:none;border-radius:4px}#gestureHint:empty{display:none}
+#selected{width:320px!important;min-width:0!important;max-height:calc(100vh - 205px);overflow:auto;right:48px;top:104px;padding:12px}#selected #chemStatus{max-height:50px;overflow:auto;margin:4px 0;font-size:10px}.object-actions{flex-wrap:wrap}#selected #conditionRow{display:none}#selected #targetHint{font-size:10px}#selected .sample-actions{display:flex;gap:4px}#selected #copperReadout{font-size:9px}#physicalReadout{font:11px/1.6 monospace;padding:7px 0;color:#b5d8ed;border-bottom:1px solid #525b8155}#directActions{display:flex;flex-wrap:wrap;gap:5px;padding:7px 0}#directActions button{padding:5px 8px;font-size:10px}#detailButton{background:#4e3a7c}
+#apparatusDialog{width:650px;max-width:94vw;max-height:85vh;overflow:auto}#apparatusDialog h2{font-size:22px}#apparatusDialog .settings{display:grid;grid-template-columns:1fr 1fr;gap:12px}#apparatusDialog label{display:flex;flex-direction:column;gap:5px;color:#c8cbee;font-size:12px}#apparatusDialog input,#apparatusDialog select{width:100%;padding:8px;border:1px solid #565c93;background:#0d1635;border-radius:6px;color:#e4eaff}#apparatusDialog input[type=checkbox]{width:auto}#apparatusDialog .wide{grid-column:1/-1}#apparatusDialog .detail-actions{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}#apparatusDialog .detail-actions button{font-size:12px}#procedureText{font-size:12px;line-height:1.8;background:#252447;padding:12px;border-radius:8px}#eyeScale{height:100px;width:100%;image-rendering:pixelated;background:#0c1330;border:1px solid #4a507c;margin:12px 0}#measurement{padding:10px;background:#152842;color:#bce2f5;font:12px/1.6 monospace;white-space:pre-line}#connectionList{font-size:11px;color:#b9b0df}
+#physicalReadout{white-space:pre-line}#directActions button{min-height:32px}#directActions button:focus-visible{outline:2px solid #c6b5ff}
+#operationsGuide{width:650px;max-width:95vw;max-height:85vh;overflow:auto}#operationsGuide details{margin:9px 0;padding:10px;border:1px solid #4b4c80;border-radius:8px}#operationsGuide summary{cursor:pointer;color:#c8b6f6}#operationsGuide p{font-size:12px}#operationsGuide a{color:#b9c9ff}
+@media(max-width:800px){#benchDock{top:90px;left:40px;max-width:calc(100vw - 80px)}#gestureHint{top:138px;left:40px;max-width:60vw;font-size:10px}#selected{top:192px;max-height:44vh;width:270px!important;right:36px}.brand small{display:none}.top-actions>span{display:none}}@media(max-width:500px){#benchDock{top:110px;gap:3px}#benchDock button,#benchDock select{font-size:10px;padding:5px}#gestureHint{top:190px;max-width:75vw}#selected{top:auto;bottom:76px;max-height:33vh;width:calc(100vw - 74px)!important}#apparatusDialog .settings{grid-template-columns:1fr}.top-actions{gap:3px}.drawer{top:168px}header{flex-wrap:wrap;gap:8px}.top-actions{margin-left:auto}}
+#benchDock{top:calc(var(--header-bottom,82px) + 16px)}#benchDock #benchObjects{max-width:210px;flex:1 1 185px}#gestureHint{top:calc(var(--dock-bottom,184px) + 10px)}.drawer{top:calc(var(--header-bottom,82px) + 12px)}
+@media(min-width:801px){#selected{top:calc(var(--header-bottom,82px) + 16px)}}
+@media(min-width:801px) and (max-width:1000px){#benchDock{max-width:calc(100vw - 440px)}}
+@media(min-width:501px) and (max-width:800px){#selected{top:calc(var(--dock-bottom,180px) + 58px);max-height:calc(100vh - var(--dock-bottom,180px) - 140px)}}
+#roomPicker{border-color:#9a87ca!important;background:#3c3264!important;color:#e8ddff!important;white-space:nowrap}
+#roomDialog{width:min(700px,94vw);max-height:90vh;overflow:auto;padding:26px;border-color:#8b7db6}#roomDialog h2{font-size:27px;margin:10px 0}#roomIntro{font-size:12px;margin-bottom:20px}#roomGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#roomGrid .room-card{padding:0 0 14px;text-align:left;overflow:hidden;position:relative;border:1px solid #505777;background:#171f39;transition:border-color .15s,transform .15s;min-width:0}#roomGrid .room-card:hover{transform:translateY(-2px);border-color:#b6a6e6}#roomGrid .room-card[aria-pressed=true]{border:2px solid #c3afff;background:#30274e;box-shadow:0 0 0 3px #aa87ff15}#roomGrid canvas{width:100%;height:auto;display:block;image-rendering:pixelated;pointer-events:none}#roomGrid strong{display:block;font-size:14px;margin:12px 14px 5px;color:#e9e8ff}#roomGrid span{display:block;color:#aebbd8;font-size:11px;margin:0 14px;line-height:1.5}#roomGrid .room-check{display:none;position:absolute;top:10px;right:10px;width:24px;height:24px;text-align:center;line-height:24px;background:#d0c3ff;color:#352652;border-radius:50%;font-style:normal}#roomGrid [aria-pressed=true] .room-check{display:block}.room-footer{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:20px}.room-footer label{display:flex;align-items:center;gap:8px;font-size:12px;color:#c1cbe5}.room-footer input{accent-color:#aa8fe4;width:16px;height:16px}.room-footer button{font-size:12px}#roomStatus{min-height:16px;font-size:11px;color:#bfafd9;margin:12px 0 0}
+@media(max-width:500px){#roomDialog{padding:20px 14px}#roomDialog h2{font-size:22px}#roomGrid{gap:8px}#roomGrid strong{font-size:12px;margin:9px 9px 4px}#roomGrid span{font-size:10px;margin:0 9px}.room-footer{align-items:flex-start;flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){#roomGrid .room-card{transition:none}}
+#phasePicker{color:#d7eef5!important;background:#284255!important;border-color:#62879c!important}#phaseGuide{width:min(660px,94vw);max-height:90vh;overflow:auto;padding:28px}#phaseGuide h2{font-size:27px;margin:10px 0}#phaseGuide>p{font-size:12px}#phaseGuide>a{font-size:11px;color:#bbb3e5}#phaseGuide .phase-lesson{position:relative;padding:18px 18px 18px 62px;margin:14px 0;border:1px solid #596080;border-radius:12px;background:linear-gradient(115deg,#253149,#1b213a)}.phase-icon{position:absolute;left:20px;top:18px;font-size:27px}.phase-lesson h3{font-size:16px;color:#e4e8ff;margin:0 0 8px}.phase-lesson code{font-size:12px;color:#c2d9e9}.phase-lesson p,.phase-lesson summary{font-size:12px;line-height:1.7}.phase-lesson button{font-size:12px;margin-top:12px}.phase-note{padding:12px;background:#171e35;border-radius:8px;line-height:1.7}#phaseReadout{margin-top:8px;padding:10px;border:1px solid #586781;background:#18293d;border-radius:8px}#phaseReadout[hidden]{display:none}#phaseReadout strong{color:#c3e7f4;font-size:12px}#phaseReadout p{white-space:pre-line;font:11px/1.7 monospace;color:#c5d8eb;margin:6px 0}#phaseReadout small{font-size:9px}#phaseReadout meter{display:block;width:100%;height:10px;accent-color:#a5cedc;margin:7px 0}
+
+/* Receiver picking, Basic / Expert Lab Mode Bar, and Light / Dark Theme Bar. */
+.view-switch,.theme-switch{display:inline-flex;gap:3px;padding:2px;background:#0b1026b3;border:1px solid #59609a88;border-radius:9px}
+.view-switch button[aria-pressed=true],.theme-switch button[aria-pressed=true]{background:#6552a2;color:#fff;border-color:#c4b3ff;box-shadow:0 0 8px #7b66d066}
+body.view-explore:not(.explain-open) #selected #copperReadout{display:none}
+body.view-academic #explainBtn{display:none}#selected #chemStatus:empty{display:none}
+#explainBtn,#pickTarget{margin:5px 5px 0 0;padding:6px 10px;font-size:11px;min-height:30px}
+body.picking #world{cursor:crosshair}body.picking #pickTarget{background:#2f7a62;color:#fff;border-color:#72f0c2}
+#academicInfo{margin-top:8px;padding:8px 10px;border:1px solid #4a5590;border-radius:8px;background:#0d1433cc;font-size:10.5px;max-height:260px;overflow:auto}
+#academicInfo .academic-text{white-space:pre-line;font-family:monospace;color:#cfd8ff;line-height:1.5}
+#academicInfo .basic-summary{font-family:"Segoe UI",Tahoma,sans-serif;font-size:11.5px;color:#e6edff;line-height:1.55}
+#academicInfo small{display:block;margin-top:6px;color:#9aa6d6}#academicInfo a{display:block;color:#b9c9ff;margin-top:3px}
+/* Closed drawers sit off-screen; fixed positioning keeps them from widening the page (phones zoomed out to fit them). */
+html{overflow:hidden}.drawer{position:fixed}
+
+/* 3D bench: WebGL canvas behind the transparent label/controls canvas; hover names. */
+#world3d{position:absolute;inset:0;width:100%;height:100%;display:block}
+#hoverTip{position:fixed;z-index:30;pointer-events:none;padding:4px 9px;border-radius:7px;background:#0d1433e6;border:1px solid #6b6fb0;color:#e8ecff;font-size:12px;white-space:nowrap}#hoverTip[hidden]{display:none}
+
+/* Student-friendly 3D bench: action bubble with big buttons + next-step coach; compact side panel in Explore; soft pop-in. */
+#quickBar{position:fixed;z-index:25;max-width:min(420px,calc(100vw - 16px));padding:8px 10px 10px;border-radius:16px;background:#141b3ef2;border:1px solid #7b6fd0;box-shadow:0 10px 30px #0008;backdrop-filter:blur(10px);animation:qbIn .22s ease-out}
+#quickBar[hidden]{display:none}#quickBar .coach{margin:0 2px 7px;font-size:13px;line-height:1.35;color:#fff3c4}
+#quickBar .quick-buttons{display:flex;gap:6px;flex-wrap:wrap}
+#quickBar button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:62px;min-height:52px;padding:5px 8px;border-radius:12px;border:1px solid #6e66b8;background:#262d5c;color:#eef0ff;cursor:pointer;transition:transform .12s,background .15s}
+#quickBar button span{font-size:20px;line-height:1.1}#quickBar button small{font-size:11px;margin-top:2px;white-space:nowrap}
+#quickBar button:hover{transform:translateY(-2px);background:#33397a}#quickBar button:active{transform:scale(.95)}
+#quickBar button.on{background:#2f7a62;border-color:#72f0c2}#quickBar button.hold{background:#3b4fa8;border-color:#9fb4ff}#quickBar button:focus-visible{outline:2px solid #c6b5ff;outline-offset:2px}
+@keyframes qbIn{from{opacity:0;transform:translateY(6px) scale(.96)}to{opacity:1;transform:none}}
+#selected:not([hidden]){animation:qbIn .2s ease-out}
+body.has3d.view-explore:not(.panel-open) #selected .object-actions,body.has3d.view-explore:not(.panel-open) #selected .target-label,body.has3d.view-explore:not(.panel-open) #selected #pickTarget,
+body.has3d.view-explore:not(.panel-open) #selected #targetHint,body.has3d.view-explore:not(.panel-open) #selected .sample-actions,body.has3d.view-explore:not(.panel-open) #selected #directActions,
+body.has3d.view-explore:not(.panel-open) #selected #phaseReadout{display:none!important}
+body.has3d.view-explore:not(.panel-open) #selected{width:270px!important}
+#moreBtn{margin:6px 5px 0 0;padding:6px 10px;font-size:11px;min-height:30px}body:not(.has3d) #moreBtn,body.view-academic #moreBtn{display:none}
+@media(prefers-reduced-motion:reduce){#quickBar,#selected:not([hidden]){animation:none}#quickBar button{transition:none}}
+body.qb-on #gestureHint{display:none}
+/* Phones: the action bubble becomes a bottom sheet and the side panel waits behind ⋯ so the bench stays visible. */
+@media(max-width:600px){#quickBar{left:8px!important;right:8px;top:auto!important;bottom:62px;max-width:none}body.has3d.view-explore.qb-on:not(.panel-open) #selected{display:none!important}}
+
+/* Toolbar: main row (views, drawers, undo, zoom, controls, ☰); lessons, practice mode, item list and room behind ☰. */
+body.has3d #benchDock:not(.open) :is(#practiceMode,#benchObjects,#roomPicker,#phasePicker,#flamePicker,#quantPicker){display:none}
+#dockMore[aria-expanded=true]{background:#6552a2;color:#fff}
+#grain{position:absolute;inset:0;pointer-events:none;background-repeat:repeat,no-repeat;background-size:96px 96px,100% 100%;image-rendering:pixelated}

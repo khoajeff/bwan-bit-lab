@@ -1,0 +1,4079 @@
+{
+ "species": {
+  "H": {
+   "id": "H",
+   "name": "Ion hiđro",
+   "formula": "H⁺",
+   "charge": 1,
+   "elements": {
+    "H": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "OH": {
+   "id": "OH",
+   "name": "Ion hiđroxit",
+   "formula": "OH⁻",
+   "charge": -1,
+   "elements": {
+    "O": 1,
+    "H": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Na": {
+   "id": "Na",
+   "name": "Ion natri",
+   "formula": "Na⁺",
+   "charge": 1,
+   "elements": {
+    "Na": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "K": {
+   "id": "K",
+   "name": "Ion kali",
+   "formula": "K⁺",
+   "charge": 1,
+   "elements": {
+    "K": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Li": {
+   "id": "Li",
+   "name": "Ion liti",
+   "formula": "Li⁺",
+   "charge": 1,
+   "elements": {
+    "Li": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Cl": {
+   "id": "Cl",
+   "name": "Ion clorua",
+   "formula": "Cl⁻",
+   "charge": -1,
+   "elements": {
+    "Cl": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Br": {
+   "id": "Br",
+   "name": "Ion bromua",
+   "formula": "Br⁻",
+   "charge": -1,
+   "elements": {
+    "Br": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "I": {
+   "id": "I",
+   "name": "Ion iodua",
+   "formula": "I⁻",
+   "charge": -1,
+   "elements": {
+    "I": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "NO3": {
+   "id": "NO3",
+   "name": "Ion nitrat",
+   "formula": "NO₃⁻",
+   "charge": -1,
+   "elements": {
+    "N": 1,
+    "O": 3
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "SO4": {
+   "id": "SO4",
+   "name": "Ion sunfat",
+   "formula": "SO₄²⁻",
+   "charge": -2,
+   "elements": {
+    "S": 1,
+    "O": 4
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "CO3": {
+   "id": "CO3",
+   "name": "Ion cacbonat",
+   "formula": "CO₃²⁻",
+   "charge": -2,
+   "elements": {
+    "C": 1,
+    "O": 3
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "HCO3": {
+   "id": "HCO3",
+   "name": "Ion hiđrocacbonat",
+   "formula": "HCO₃⁻",
+   "charge": -1,
+   "elements": {
+    "H": 1,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Cu": {
+   "id": "Cu",
+   "name": "Ion đồng(II)",
+   "formula": "Cu²⁺",
+   "charge": 2,
+   "elements": {
+    "Cu": 1
+   },
+   "phase": "aq",
+   "color": "#58a9df"
+  },
+  "Fe2": {
+   "id": "Fe2",
+   "name": "Ion sắt(II)",
+   "formula": "Fe²⁺",
+   "charge": 2,
+   "elements": {
+    "Fe": 1
+   },
+   "phase": "aq",
+   "color": "#bed6b2"
+  },
+  "Fe3": {
+   "id": "Fe3",
+   "name": "Ion sắt(III)",
+   "formula": "Fe³⁺",
+   "charge": 3,
+   "elements": {
+    "Fe": 1
+   },
+   "phase": "aq",
+   "color": "#dbb25e"
+  },
+  "Zn": {
+   "id": "Zn",
+   "name": "Ion kẽm",
+   "formula": "Zn²⁺",
+   "charge": 2,
+   "elements": {
+    "Zn": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Mg": {
+   "id": "Mg",
+   "name": "Ion magie",
+   "formula": "Mg²⁺",
+   "charge": 2,
+   "elements": {
+    "Mg": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Ca": {
+   "id": "Ca",
+   "name": "Ion canxi",
+   "formula": "Ca²⁺",
+   "charge": 2,
+   "elements": {
+    "Ca": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Ba": {
+   "id": "Ba",
+   "name": "Ion bari",
+   "formula": "Ba²⁺",
+   "charge": 2,
+   "elements": {
+    "Ba": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Sr": {
+   "id": "Sr",
+   "name": "Ion stronti",
+   "formula": "Sr²⁺",
+   "charge": 2,
+   "elements": {
+    "Sr": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Ag": {
+   "id": "Ag",
+   "name": "Ion bạc",
+   "formula": "Ag⁺",
+   "charge": 1,
+   "elements": {
+    "Ag": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Al": {
+   "id": "Al",
+   "name": "Ion nhôm",
+   "formula": "Al³⁺",
+   "charge": 3,
+   "elements": {
+    "Al": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "AlOH4": {
+   "id": "AlOH4",
+   "name": "Ion tetrahiđroxoaluminat",
+   "formula": "[Al(OH)₄]⁻",
+   "charge": -1,
+   "elements": {
+    "Al": 1,
+    "O": 4,
+    "H": 4
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "ZnOH4": {
+   "id": "ZnOH4",
+   "name": "Ion tetrahiđroxozincat",
+   "formula": "[Zn(OH)₄]²⁻",
+   "charge": -2,
+   "elements": {
+    "Zn": 1,
+    "O": 4,
+    "H": 4
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "I2": {
+   "id": "I2",
+   "name": "Iốt trong dung dịch",
+   "formula": "I₂",
+   "charge": 0,
+   "elements": {
+    "I": 2
+   },
+   "phase": "aq",
+   "color": "#a77442"
+  },
+  "AcOH": {
+   "id": "AcOH",
+   "name": "Axit axetic (phân tử)",
+   "formula": "CH₃COOH",
+   "charge": 0,
+   "elements": {
+    "C": 2,
+    "H": 4,
+    "O": 2
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Ac": {
+   "id": "Ac",
+   "name": "Ion axetat",
+   "formula": "CH₃COO⁻",
+   "charge": -1,
+   "elements": {
+    "C": 2,
+    "H": 3,
+    "O": 2
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "indicator": {
+   "id": "indicator",
+   "name": "Phenolphthalein (chỉ thị)",
+   "formula": "Phenolphthalein",
+   "charge": 0,
+   "elements": {
+    "C": 20,
+    "H": 14,
+    "O": 4
+   },
+   "phase": "aq",
+   "color": "#ed98c3"
+  },
+  "H2O": {
+   "id": "H2O",
+   "name": "Nước",
+   "formula": "H₂O",
+   "charge": 0,
+   "elements": {
+    "H": 2,
+    "O": 1
+   },
+   "phase": "liquid",
+   "color": "#b8dce0"
+  },
+  "zinc": {
+   "id": "zinc",
+   "name": "Kẽm",
+   "formula": "Zn",
+   "charge": 0,
+   "elements": {
+    "Zn": 1
+   },
+   "phase": "solid",
+   "color": "#a8bccb"
+  },
+  "iron": {
+   "id": "iron",
+   "name": "Sắt",
+   "formula": "Fe",
+   "charge": 0,
+   "elements": {
+    "Fe": 1
+   },
+   "phase": "solid",
+   "color": "#6e7782"
+  },
+  "metalCopper": {
+   "id": "metalCopper",
+   "name": "Đồng",
+   "formula": "Cu",
+   "charge": 0,
+   "elements": {
+    "Cu": 1
+   },
+   "phase": "solid",
+   "color": "#d4744a"
+  },
+  "magnesium": {
+   "id": "magnesium",
+   "name": "Magie",
+   "formula": "Mg",
+   "charge": 0,
+   "elements": {
+    "Mg": 1
+   },
+   "phase": "solid",
+   "color": "#dfe5ec"
+  },
+  "silver": {
+   "id": "silver",
+   "name": "Bạc",
+   "formula": "Ag",
+   "charge": 0,
+   "elements": {
+    "Ag": 1
+   },
+   "phase": "solid",
+   "color": "#f2f5fa"
+  },
+  "lithium": {
+   "id": "lithium",
+   "name": "Liti",
+   "formula": "Li",
+   "charge": 0,
+   "elements": {
+    "Li": 1
+   },
+   "phase": "solid",
+   "color": "#b8bec8"
+  },
+  "beryllium": {
+   "id": "beryllium",
+   "name": "Beri",
+   "formula": "Be",
+   "charge": 0,
+   "elements": {
+    "Be": 1
+   },
+   "phase": "solid",
+   "color": "#9aa4b0"
+  },
+  "boron": {
+   "id": "boron",
+   "name": "Bo",
+   "formula": "B",
+   "charge": 0,
+   "elements": {
+    "B": 1
+   },
+   "phase": "solid",
+   "color": "#5a524c"
+  },
+  "carbon": {
+   "id": "carbon",
+   "name": "Cacbon (Than chì)",
+   "formula": "C",
+   "charge": 0,
+   "elements": {
+    "C": 1
+   },
+   "phase": "solid",
+   "color": "#2d3138"
+  },
+  "aluminium": {
+   "id": "aluminium",
+   "name": "Nhôm",
+   "formula": "Al",
+   "charge": 0,
+   "elements": {
+    "Al": 1
+   },
+   "phase": "solid",
+   "color": "#d6dde6"
+  },
+  "silicon": {
+   "id": "silicon",
+   "name": "Silic",
+   "formula": "Si",
+   "charge": 0,
+   "elements": {
+    "Si": 1
+   },
+   "phase": "solid",
+   "color": "#7c8594"
+  },
+  "phosphorus": {
+   "id": "phosphorus",
+   "name": "Photpho đỏ",
+   "formula": "P",
+   "charge": 0,
+   "elements": {
+    "P": 1
+   },
+   "phase": "solid",
+   "color": "#b84a39"
+  },
+  "sulfur": {
+   "id": "sulfur",
+   "name": "Lưu huỳnh",
+   "formula": "S",
+   "charge": 0,
+   "elements": {
+    "S": 1
+   },
+   "phase": "solid",
+   "color": "#ebd84b"
+  },
+  "potassium": {
+   "id": "potassium",
+   "name": "Kali",
+   "formula": "K",
+   "charge": 0,
+   "elements": {
+    "K": 1
+   },
+   "phase": "solid",
+   "color": "#d4dce8"
+  },
+  "calcium": {
+   "id": "calcium",
+   "name": "Canxi",
+   "formula": "Ca",
+   "charge": 0,
+   "elements": {
+    "Ca": 1
+   },
+   "phase": "solid",
+   "color": "#d8d4c8"
+  },
+  "bicarb": {
+   "id": "bicarb",
+   "name": "Natri hiđrocacbonat rắn",
+   "formula": "NaHCO₃",
+   "charge": 0,
+   "elements": {
+    "Na": 1,
+    "H": 1,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#f8f0e6"
+  },
+  "naclCrystal": {
+   "id": "naclCrystal",
+   "name": "Tinh thể natri clorua",
+   "formula": "NaCl",
+   "charge": 0,
+   "elements": {
+    "Na": 1,
+    "Cl": 1
+   },
+   "phase": "solid",
+   "color": "#e7edff",
+   "crystal": true
+  },
+  "kno3Crystal": {
+   "id": "kno3Crystal",
+   "name": "Tinh thể kali nitrat",
+   "formula": "KNO₃",
+   "charge": 0,
+   "elements": {
+    "K": 1,
+    "N": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#daeafa",
+   "crystal": true
+  },
+  "na2CO3": {
+   "id": "na2CO3",
+   "name": "Natri cacbonat khan",
+   "formula": "Na₂CO₃",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#f0efe7"
+  },
+  "waterVapor": {
+   "id": "waterVapor",
+   "name": "Hơi nước",
+   "formula": "H₂O",
+   "charge": 0,
+   "elements": {
+    "H": 2,
+    "O": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "cuO": {
+   "id": "cuO",
+   "name": "Đồng(II) oxit",
+   "formula": "CuO",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "O": 1
+   },
+   "phase": "solid",
+   "color": "#343444"
+  },
+  "mgO": {
+   "id": "mgO",
+   "name": "Magie oxit",
+   "formula": "MgO",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "O": 1
+   },
+   "phase": "solid",
+   "color": "#f5f1e8"
+  },
+  "CO2": {
+   "id": "CO2",
+   "name": "Cacbon đioxit",
+   "formula": "CO₂",
+   "charge": 0,
+   "elements": {
+    "C": 1,
+    "O": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "H2": {
+   "id": "H2",
+   "name": "Hiđro",
+   "formula": "H₂",
+   "charge": 0,
+   "elements": {
+    "H": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "He": {
+   "id": "He",
+   "name": "Khí heli",
+   "formula": "He",
+   "charge": 0,
+   "elements": {
+    "He": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "N2": {
+   "id": "N2",
+   "name": "Khí nitơ",
+   "formula": "N₂",
+   "charge": 0,
+   "elements": {
+    "N": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "O2": {
+   "id": "O2",
+   "name": "Khí oxi",
+   "formula": "O₂",
+   "charge": 0,
+   "elements": {
+    "O": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "F2": {
+   "id": "F2",
+   "name": "Khí flo",
+   "formula": "F₂",
+   "charge": 0,
+   "elements": {
+    "F": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "Ne": {
+   "id": "Ne",
+   "name": "Khí neon",
+   "formula": "Ne",
+   "charge": 0,
+   "elements": {
+    "Ne": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "Cl2": {
+   "id": "Cl2",
+   "name": "Khí clo",
+   "formula": "Cl₂",
+   "charge": 0,
+   "elements": {
+    "Cl": 2
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "Ar": {
+   "id": "Ar",
+   "name": "Khí argon",
+   "formula": "Ar",
+   "charge": 0,
+   "elements": {
+    "Ar": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "CH4": {
+   "id": "CH4",
+   "name": "Khí metan",
+   "formula": "CH₄",
+   "charge": 0,
+   "elements": {
+    "C": 1,
+    "H": 4
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "C2H4": {
+   "id": "C2H4",
+   "name": "Khí etilen",
+   "formula": "C₂H₄",
+   "charge": 0,
+   "elements": {
+    "C": 2,
+    "H": 4
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "sodium": {
+   "id": "sodium",
+   "name": "Natri",
+   "formula": "Na",
+   "charge": 0,
+   "elements": {
+    "Na": 1
+   },
+   "phase": "solid",
+   "color": "#e6dfd5"
+  },
+  "ice": {
+   "id": "ice",
+   "name": "Nước đá",
+   "formula": "H₂O(r)",
+   "charge": 0,
+   "elements": {
+    "H": 2,
+    "O": 1
+   },
+   "phase": "solid",
+   "color": "#e6f4ff"
+  },
+  "EtOH": {
+   "id": "EtOH",
+   "name": "Etanol",
+   "formula": "C₂H₅OH",
+   "charge": 0,
+   "elements": {
+    "C": 2,
+    "H": 6,
+    "O": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Glc": {
+   "id": "Glc",
+   "name": "Glucozơ",
+   "formula": "C₆H₁₂O₆",
+   "charge": 0,
+   "elements": {
+    "C": 6,
+    "H": 12,
+    "O": 6
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Suc": {
+   "id": "Suc",
+   "name": "Saccarozơ",
+   "formula": "C₁₂H₂₂O₁₁",
+   "charge": 0,
+   "elements": {
+    "C": 12,
+    "H": 22,
+    "O": 11
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "Acetone": {
+   "id": "Acetone",
+   "name": "Axeton",
+   "formula": "(CH₃)₂CO",
+   "charge": 0,
+   "elements": {
+    "C": 3,
+    "H": 6,
+    "O": 1
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "NO": {
+   "id": "NO",
+   "name": "Nitơ monoxit",
+   "formula": "NO",
+   "charge": 0,
+   "elements": {
+    "N": 1,
+    "O": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "NO2": {
+   "id": "NO2",
+   "name": "Nitơ đioxit",
+   "formula": "NO₂",
+   "charge": 0,
+   "elements": {
+    "N": 1,
+    "O": 2
+   },
+   "phase": "gas",
+   "color": "#a0522d"
+  },
+  "agCl": {
+   "id": "agCl",
+   "name": "Bạc clorua",
+   "formula": "AgCl",
+   "charge": 0,
+   "elements": {
+    "Ag": 1,
+    "Cl": 1
+   },
+   "phase": "solid",
+   "color": "#fff9f0"
+  },
+  "agBr": {
+   "id": "agBr",
+   "name": "Bạc bromua",
+   "formula": "AgBr",
+   "charge": 0,
+   "elements": {
+    "Ag": 1,
+    "Br": 1
+   },
+   "phase": "solid",
+   "color": "#f2edc0"
+  },
+  "agI": {
+   "id": "agI",
+   "name": "Bạc iodua",
+   "formula": "AgI",
+   "charge": 0,
+   "elements": {
+    "Ag": 1,
+    "I": 1
+   },
+   "phase": "solid",
+   "color": "#eee18c"
+  },
+  "baSO4": {
+   "id": "baSO4",
+   "name": "Bari sunfat",
+   "formula": "BaSO₄",
+   "charge": 0,
+   "elements": {
+    "Ba": 1,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#fff9ef"
+  },
+  "srSO4": {
+   "id": "srSO4",
+   "name": "Stronti sunfat",
+   "formula": "SrSO₄",
+   "charge": 0,
+   "elements": {
+    "Sr": 1,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#fff9ef"
+  },
+  "caSO4": {
+   "id": "caSO4",
+   "name": "Canxi sunfat",
+   "formula": "CaSO₄",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#f6f1e8"
+  },
+  "agSO4": {
+   "id": "agSO4",
+   "name": "Bạc sunfat",
+   "formula": "Ag₂SO₄",
+   "charge": 0,
+   "elements": {
+    "Ag": 2,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#fff9ef"
+  },
+  "caCO3": {
+   "id": "caCO3",
+   "name": "Canxi cacbonat",
+   "formula": "CaCO₃",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#fffbef"
+  },
+  "baCO3": {
+   "id": "baCO3",
+   "name": "Bari cacbonat",
+   "formula": "BaCO₃",
+   "charge": 0,
+   "elements": {
+    "Ba": 1,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#fffbef"
+  },
+  "srCO3": {
+   "id": "srCO3",
+   "name": "Stronti cacbonat",
+   "formula": "SrCO₃",
+   "charge": 0,
+   "elements": {
+    "Sr": 1,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#fffbef"
+  },
+  "agCO3": {
+   "id": "agCO3",
+   "name": "Bạc cacbonat",
+   "formula": "Ag₂CO₃",
+   "charge": 0,
+   "elements": {
+    "Ag": 2,
+    "C": 1,
+    "O": 3
+   },
+   "phase": "solid",
+   "color": "#e4dda0"
+  },
+  "cuOH2": {
+   "id": "cuOH2",
+   "name": "Đồng(II) hiđroxit",
+   "formula": "Cu(OH)₂",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "O": 2,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#6bd3eb"
+  },
+  "feOH2": {
+   "id": "feOH2",
+   "name": "Sắt(II) hiđroxit",
+   "formula": "Fe(OH)₂",
+   "charge": 0,
+   "elements": {
+    "Fe": 1,
+    "O": 2,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#b2caa0"
+  },
+  "feOH3": {
+   "id": "feOH3",
+   "name": "Sắt(III) hiđroxit",
+   "formula": "Fe(OH)₃",
+   "charge": 0,
+   "elements": {
+    "Fe": 1,
+    "O": 3,
+    "H": 3
+   },
+   "phase": "solid",
+   "color": "#b78253"
+  },
+  "mgOH2": {
+   "id": "mgOH2",
+   "name": "Magie hiđroxit",
+   "formula": "Mg(OH)₂",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "O": 2,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#fff9ef"
+  },
+  "znOH2": {
+   "id": "znOH2",
+   "name": "Kẽm hiđroxit",
+   "formula": "Zn(OH)₂",
+   "charge": 0,
+   "elements": {
+    "Zn": 1,
+    "O": 2,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#fffcf0"
+  },
+  "alOH3": {
+   "id": "alOH3",
+   "name": "Nhôm hiđroxit",
+   "formula": "Al(OH)₃",
+   "charge": 0,
+   "elements": {
+    "Al": 1,
+    "O": 3,
+    "H": 3
+   },
+   "phase": "solid",
+   "color": "#f7f4ed"
+  },
+  "caOH2": {
+   "id": "caOH2",
+   "name": "Canxi hiđroxit",
+   "formula": "Ca(OH)₂",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "O": 2,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#faf6eb"
+  },
+  "agO": {
+   "id": "agO",
+   "name": "Bạc(I) oxit",
+   "formula": "Ag₂O",
+   "charge": 0,
+   "elements": {
+    "Ag": 2,
+    "O": 1
+   },
+   "phase": "solid",
+   "color": "#73574e"
+  },
+  "cuI": {
+   "id": "cuI",
+   "name": "Đồng(I) iodua",
+   "formula": "CuI",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "I": 1
+   },
+   "phase": "solid",
+   "color": "#fff5df"
+  },
+  "cu2O": {
+   "id": "cu2O",
+   "name": "Đồng(I) oxit",
+   "formula": "Cu₂O",
+   "charge": 0,
+   "elements": {
+    "Cu": 2,
+    "O": 1
+   },
+   "phase": "solid",
+   "color": "#d94e34"
+  },
+  "Br2": {
+   "id": "Br2",
+   "name": "Brom trong dung dịch",
+   "formula": "Br₂",
+   "charge": 0,
+   "elements": {
+    "Br": 2
+   },
+   "phase": "aq",
+   "color": "#c85a28"
+  },
+  "cuGlc": {
+   "id": "cuGlc",
+   "name": "Phức đồng(II)–glucozơ",
+   "formula": "[Cu(C₆H₁₁O₆)₂]",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "C": 12,
+    "H": 22,
+    "O": 12
+   },
+   "phase": "aq",
+   "color": "#1e62d0"
+  },
+  "cuSuc": {
+   "id": "cuSuc",
+   "name": "Phức đồng(II)–saccarozơ",
+   "formula": "[Cu(C₁₂H₂₁O₁₁)₂]",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "C": 24,
+    "H": 42,
+    "O": 22
+   },
+   "phase": "aq",
+   "color": "#1e62d0"
+  },
+  "Gluconate": {
+   "id": "Gluconate",
+   "name": "Axit gluconic",
+   "formula": "C₆H₁₂O₇",
+   "charge": 0,
+   "elements": {
+    "C": 6,
+    "H": 12,
+    "O": 7
+   },
+   "phase": "aq",
+   "color": "#dff2ea"
+  },
+  "C2H4Br2": {
+   "id": "C2H4Br2",
+   "name": "1,2-Đibrometan",
+   "formula": "C₂H₄Br₂",
+   "charge": 0,
+   "elements": {
+    "C": 2,
+    "H": 4,
+    "Br": 2
+   },
+   "phase": "aq",
+   "color": "#dcecf8"
+  },
+  "C2H4Cl2": {
+   "id": "C2H4Cl2",
+   "name": "1,2-Đicloetan",
+   "formula": "C₂H₄Cl₂",
+   "charge": 0,
+   "elements": {
+    "C": 2,
+    "H": 4,
+    "Cl": 2
+   },
+   "phase": "aq",
+   "color": "#dcecf8"
+  },
+  "CO2aq": {
+   "id": "CO2aq",
+   "name": "Cacbon đioxit hòa tan",
+   "formula": "CO₂(aq)",
+   "charge": 0,
+   "elements": {
+    "C": 1,
+    "O": 2
+   },
+   "phase": "aq",
+   "color": "#b8dce0"
+  },
+  "HClg": {
+   "id": "HClg",
+   "name": "Hiđro clorua (khí)",
+   "formula": "HCl",
+   "charge": 0,
+   "elements": {
+    "H": 1,
+    "Cl": 1
+   },
+   "phase": "gas",
+   "color": "#b8dce0"
+  },
+  "g_Sylvite": {
+   "id": "g_Sylvite",
+   "name": "Kali clorua",
+   "formula": "KCl",
+   "charge": 0,
+   "elements": {
+    "K": 1,
+    "Cl": 1
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Sylvite"
+  },
+  "g_Chalcanthite": {
+   "id": "g_Chalcanthite",
+   "name": "Đồng(II) sunfat ngậm nước",
+   "formula": "CuSO₄·5H₂O",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "S": 1,
+    "O": 9,
+    "H": 10
+   },
+   "phase": "solid",
+   "color": "#2f7fd8",
+   "mineral": "Chalcanthite"
+  },
+  "g_Melanterite": {
+   "id": "g_Melanterite",
+   "name": "Sắt(II) sunfat ngậm nước",
+   "formula": "FeSO₄·7H₂O",
+   "charge": 0,
+   "elements": {
+    "Fe": 1,
+    "S": 1,
+    "O": 11,
+    "H": 14
+   },
+   "phase": "solid",
+   "color": "#9fd4a8",
+   "mineral": "Melanterite"
+  },
+  "g_Epsomite": {
+   "id": "g_Epsomite",
+   "name": "Magie sunfat ngậm nước",
+   "formula": "MgSO₄·7H₂O",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "S": 1,
+    "O": 11,
+    "H": 14
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Epsomite"
+  },
+  "g_Hexahydrite": {
+   "id": "g_Hexahydrite",
+   "name": "Magie sunfat ·6H₂O",
+   "formula": "MgSO₄·6H₂O",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "S": 1,
+    "O": 10,
+    "H": 12
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Hexahydrite"
+  },
+  "g_Kieserite": {
+   "id": "g_Kieserite",
+   "name": "Magie sunfat ·H₂O",
+   "formula": "MgSO₄·H₂O",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "S": 1,
+    "O": 5,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Kieserite"
+  },
+  "g_Mirabilite": {
+   "id": "g_Mirabilite",
+   "name": "Muối Glauber",
+   "formula": "Na₂SO₄·10H₂O",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "S": 1,
+    "O": 14,
+    "H": 20
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Mirabilite"
+  },
+  "g_Thenardite": {
+   "id": "g_Thenardite",
+   "name": "Natri sunfat khan",
+   "formula": "Na₂SO₄",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Thenardite"
+  },
+  "g_Arcanite": {
+   "id": "g_Arcanite",
+   "name": "Kali sunfat",
+   "formula": "K₂SO₄",
+   "charge": 0,
+   "elements": {
+    "K": 2,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Arcanite"
+  },
+  "g_Antarcticite": {
+   "id": "g_Antarcticite",
+   "name": "Canxi clorua ngậm nước",
+   "formula": "CaCl₂·6H₂O",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "Cl": 2,
+    "H": 12,
+    "O": 6
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Antarcticite"
+  },
+  "g_Hydrophilite": {
+   "id": "g_Hydrophilite",
+   "name": "Canxi clorua khan",
+   "formula": "CaCl₂",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "Cl": 2
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Hydrophilite"
+  },
+  "g_Natron": {
+   "id": "g_Natron",
+   "name": "Natri cacbonat ·10H₂O",
+   "formula": "Na₂CO₃·10H₂O",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "C": 1,
+    "O": 13,
+    "H": 20
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Natron"
+  },
+  "g_Thermonatrite": {
+   "id": "g_Thermonatrite",
+   "name": "Natri cacbonat ·H₂O",
+   "formula": "Na₂CO₃·H₂O",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "C": 1,
+    "O": 4,
+    "H": 2
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Thermonatrite"
+  },
+  "g_Na2CO3_7H2O": {
+   "id": "g_Na2CO3_7H2O",
+   "name": "Natri cacbonat ·7H₂O",
+   "formula": "Na₂CO₃·7H₂O",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "C": 1,
+    "O": 10,
+    "H": 14
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Na2CO3:7H2O"
+  },
+  "g_Bischofite": {
+   "id": "g_Bischofite",
+   "name": "Magie clorua ngậm nước",
+   "formula": "MgCl₂·6H₂O",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "Cl": 2,
+    "H": 12,
+    "O": 6
+   },
+   "phase": "solid",
+   "color": "#f4f4f0",
+   "mineral": "Bischofite"
+  },
+  "g_Carnallite": {
+   "id": "g_Carnallite",
+   "name": "Carnalit",
+   "formula": "KMgCl₃·6H₂O",
+   "charge": 0,
+   "elements": {
+    "K": 1,
+    "Mg": 1,
+    "Cl": 3,
+    "H": 12,
+    "O": 6
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Carnallite"
+  },
+  "g_Nitrobarite": {
+   "id": "g_Nitrobarite",
+   "name": "Bari nitrat",
+   "formula": "Ba(NO₃)₂",
+   "charge": 0,
+   "elements": {
+    "Ba": 1,
+    "N": 2,
+    "O": 6
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Nitrobarite"
+  },
+  "g_Gypsum": {
+   "id": "g_Gypsum",
+   "name": "Thạch cao",
+   "formula": "CaSO₄·2H₂O",
+   "charge": 0,
+   "elements": {
+    "Ca": 1,
+    "S": 1,
+    "O": 6,
+    "H": 4
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Gypsum"
+  },
+  "g_ZnSO4_7H2O": {
+   "id": "g_ZnSO4_7H2O",
+   "name": "Kẽm sunfat ·7H₂O",
+   "formula": "ZnSO₄·7H₂O",
+   "charge": 0,
+   "elements": {
+    "Zn": 1,
+    "S": 1,
+    "O": 11,
+    "H": 14
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "ZnSO4:7H2O"
+  },
+  "g_ZnSO4_6H2O": {
+   "id": "g_ZnSO4_6H2O",
+   "name": "Kẽm sunfat ·6H₂O",
+   "formula": "ZnSO₄·6H₂O",
+   "charge": 0,
+   "elements": {
+    "Zn": 1,
+    "S": 1,
+    "O": 10,
+    "H": 12
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "ZnSO4:6H2O"
+  },
+  "g_Molysite": {
+   "id": "g_Molysite",
+   "name": "Sắt(III) clorua",
+   "formula": "FeCl₃",
+   "charge": 0,
+   "elements": {
+    "Fe": 1,
+    "Cl": 3
+   },
+   "phase": "solid",
+   "color": "#5a3b1e",
+   "mineral": "Molysite"
+  },
+  "g_Lawrencite": {
+   "id": "g_Lawrencite",
+   "name": "Sắt(II) clorua",
+   "formula": "FeCl₂",
+   "charge": 0,
+   "elements": {
+    "Fe": 1,
+    "Cl": 2
+   },
+   "phase": "solid",
+   "color": "#d6e8c8",
+   "mineral": "Lawrencite"
+  },
+  "g_CuCl2": {
+   "id": "g_CuCl2",
+   "name": "Đồng(II) clorua",
+   "formula": "CuCl₂",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "Cl": 2
+   },
+   "phase": "solid",
+   "color": "#4a8b5a",
+   "mineral": "CuCl2"
+  },
+  "g_Glauberite": {
+   "id": "g_Glauberite",
+   "name": "Glauberit",
+   "formula": "Na₂Ca(SO₄)₂",
+   "charge": 0,
+   "elements": {
+    "Na": 2,
+    "Ca": 1,
+    "S": 2,
+    "O": 8
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Glauberite"
+  },
+  "g_Chalcocyanite": {
+   "id": "g_Chalcocyanite",
+   "name": "Đồng(II) sunfat khan",
+   "formula": "CuSO₄",
+   "charge": 0,
+   "elements": {
+    "Cu": 1,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "Chalcocyanite"
+  },
+  "g_MgSO4": {
+   "id": "g_MgSO4",
+   "name": "Magie sunfat khan",
+   "formula": "MgSO₄",
+   "charge": 0,
+   "elements": {
+    "Mg": 1,
+    "S": 1,
+    "O": 4
+   },
+   "phase": "solid",
+   "color": "#f3f1ea",
+   "mineral": "MgSO4"
+  }
+ },
+ "stocks": [
+  {
+   "id": "water",
+   "name": "Nước cất",
+   "formula": "H₂O",
+   "category": "solution",
+   "color": "#c5e7eb",
+   "ions": {}
+  },
+  {
+   "id": "acid",
+   "name": "Axit clohiđric",
+   "formula": "HCl",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "H": 1,
+    "Cl": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1,
+    3,
+    6,
+    12
+   ]
+  },
+  {
+   "id": "aceticAcid",
+   "name": "Axit axetic",
+   "formula": "CH₃COOH",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "AcOH": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ],
+   "isOrganic": true
+  },
+  {
+   "id": "nitricAcid",
+   "name": "Axit nitric",
+   "formula": "HNO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "H": 1,
+    "NO3": 1
+   },
+   "defaultM": 1,
+   "options": [
+    0.1,
+    1,
+    3,
+    6,
+    15
+   ]
+  },
+  {
+   "id": "base",
+   "name": "Natri hiđroxit",
+   "formula": "NaOH",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 1,
+    "OH": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "copper",
+   "name": "Đồng(II) sunfat",
+   "formula": "CuSO₄",
+   "category": "solution",
+   "color": "#65a8dd",
+   "ions": {
+    "Cu": 1,
+    "SO4": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "salt",
+   "name": "Natri clorua",
+   "formula": "NaCl",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 1,
+    "Cl": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "potassiumHydroxide",
+   "name": "Kali hiđroxit",
+   "formula": "KOH",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "K": 1,
+    "OH": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "potassiumChloride",
+   "name": "Kali clorua",
+   "formula": "KCl",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "K": 1,
+    "Cl": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "lithiumChloride",
+   "name": "Liti clorua",
+   "formula": "LiCl",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Li": 1,
+    "Cl": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "calciumChloride",
+   "name": "Canxi clorua",
+   "formula": "CaCl₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Ca": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "bariumChloride",
+   "name": "Bari clorua",
+   "formula": "BaCl₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Ba": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "strontiumChloride",
+   "name": "Stronti clorua",
+   "formula": "SrCl₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Sr": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "silverNitrate",
+   "name": "Bạc nitrat",
+   "formula": "AgNO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Ag": 1,
+    "NO3": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "potassiumIodide",
+   "name": "Kali iodua",
+   "formula": "KI",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "K": 1,
+    "I": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "sodiumBromide",
+   "name": "Natri bromua",
+   "formula": "NaBr",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 1,
+    "Br": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "sodiumCarbonate",
+   "name": "Natri cacbonat",
+   "formula": "Na₂CO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 2,
+    "CO3": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "sodiumBicarbonate",
+   "name": "Natri hiđrocacbonat",
+   "formula": "NaHCO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 1,
+    "HCO3": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "id": "sodiumSulfate",
+   "name": "Natri sunfat",
+   "formula": "Na₂SO₄",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 2,
+    "SO4": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "potassiumNitrate",
+   "name": "Kali nitrat",
+   "formula": "KNO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "K": 1,
+    "NO3": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "sodiumNitrate",
+   "name": "Natri nitrat",
+   "formula": "NaNO₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Na": 1,
+    "NO3": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "ironIIChloride",
+   "name": "Sắt(II) clorua",
+   "formula": "FeCl₂",
+   "category": "solution",
+   "color": "#b9cda7",
+   "ions": {
+    "Fe2": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "ironIIIChloride",
+   "name": "Sắt(III) clorua",
+   "formula": "FeCl₃",
+   "category": "solution",
+   "color": "#deb76c",
+   "ions": {
+    "Fe3": 1,
+    "Cl": 3
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "aluminiumChloride",
+   "name": "Nhôm clorua",
+   "formula": "AlCl₃",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Al": 1,
+    "Cl": 3
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "zincChloride",
+   "name": "Kẽm clorua",
+   "formula": "ZnCl₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Zn": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "magnesiumChloride",
+   "name": "Magie clorua",
+   "formula": "MgCl₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Mg": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "copperChloride",
+   "name": "Đồng(II) clorua",
+   "formula": "CuCl₂",
+   "category": "solution",
+   "color": "#65a8dd",
+   "ions": {
+    "Cu": 1,
+    "Cl": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "zincSulfate",
+   "name": "Kẽm sunfat",
+   "formula": "ZnSO₄",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Zn": 1,
+    "SO4": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "magnesiumSulfate",
+   "name": "Magie sunfat",
+   "formula": "MgSO₄",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Mg": 1,
+    "SO4": 1
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "copperNitrate",
+   "name": "Đồng(II) nitrat",
+   "formula": "Cu(NO₃)₂",
+   "category": "solution",
+   "color": "#65a8dd",
+   "ions": {
+    "Cu": 1,
+    "NO3": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "calciumNitrate",
+   "name": "Canxi nitrat",
+   "formula": "Ca(NO₃)₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Ca": 1,
+    "NO3": 2
+   },
+   "defaultM": 0.1,
+   "options": [
+    0.01,
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "calciumHydroxide",
+   "name": "Nước vôi trong",
+   "formula": "Ca(OH)₂",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "Ca": 1,
+    "OH": 2
+   },
+   "defaultM": 0.01,
+   "options": [
+    0.005,
+    0.01
+   ]
+  },
+  {
+   "id": "indicator",
+   "name": "Chất chỉ thị phenolphthalein",
+   "formula": "PP",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "indicator": 1
+   },
+   "defaultM": 0.001,
+   "options": [
+    0.001
+   ],
+   "isOrganic": true
+  },
+  {
+   "id": "zinc",
+   "name": "Kẽm",
+   "formula": "Zn",
+   "category": "metal",
+   "color": "#a8bccb",
+   "solid": {
+    "zinc": 1
+   }
+  },
+  {
+   "id": "iron",
+   "name": "Sắt",
+   "formula": "Fe",
+   "category": "metal",
+   "color": "#6e7782",
+   "solid": {
+    "iron": 1
+   }
+  },
+  {
+   "id": "metalCopper",
+   "name": "Đồng",
+   "formula": "Cu",
+   "category": "metal",
+   "color": "#d4744a",
+   "solid": {
+    "metalCopper": 1
+   }
+  },
+  {
+   "id": "magnesium",
+   "name": "Magie",
+   "formula": "Mg",
+   "category": "metal",
+   "color": "#dfe5ec",
+   "solid": {
+    "magnesium": 1
+   }
+  },
+  {
+   "id": "silver",
+   "name": "Bạc",
+   "formula": "Ag",
+   "category": "metal",
+   "color": "#f2f5fa",
+   "solid": {
+    "silver": 1
+   }
+  },
+  {
+   "id": "sodium",
+   "name": "Natri",
+   "formula": "Na",
+   "category": "metal",
+   "color": "#e6dfd5",
+   "solid": {
+    "sodium": 1
+   }
+  },
+  {
+   "id": "lithium",
+   "name": "Liti",
+   "formula": "Li",
+   "category": "metal",
+   "color": "#b8bec8",
+   "solid": {
+    "lithium": 1
+   }
+  },
+  {
+   "id": "beryllium",
+   "name": "Beri",
+   "formula": "Be",
+   "category": "metal",
+   "color": "#9aa4b0",
+   "solid": {
+    "beryllium": 1
+   }
+  },
+  {
+   "id": "boron",
+   "name": "Bo",
+   "formula": "B",
+   "category": "solid",
+   "color": "#5a524c",
+   "solid": {
+    "boron": 1
+   }
+  },
+  {
+   "id": "carbon",
+   "name": "Cacbon (Than chì)",
+   "formula": "C",
+   "category": "solid",
+   "color": "#2d3138",
+   "solid": {
+    "carbon": 1
+   }
+  },
+  {
+   "id": "aluminium",
+   "name": "Nhôm",
+   "formula": "Al",
+   "category": "metal",
+   "color": "#d6dde6",
+   "solid": {
+    "aluminium": 1
+   }
+  },
+  {
+   "id": "silicon",
+   "name": "Silic",
+   "formula": "Si",
+   "category": "solid",
+   "color": "#7c8594",
+   "solid": {
+    "silicon": 1
+   }
+  },
+  {
+   "id": "phosphorus",
+   "name": "Photpho đỏ",
+   "formula": "P",
+   "category": "solid",
+   "color": "#b84a39",
+   "solid": {
+    "phosphorus": 1
+   }
+  },
+  {
+   "id": "sulfur",
+   "name": "Lưu huỳnh",
+   "formula": "S",
+   "category": "solid",
+   "color": "#ebd84b",
+   "solid": {
+    "sulfur": 1
+   }
+  },
+  {
+   "id": "potassium",
+   "name": "Kali",
+   "formula": "K",
+   "category": "metal",
+   "color": "#d4dce8",
+   "solid": {
+    "potassium": 1
+   }
+  },
+  {
+   "id": "calcium",
+   "name": "Canxi",
+   "formula": "Ca",
+   "category": "metal",
+   "color": "#d8d4c8",
+   "solid": {
+    "calcium": 1
+   }
+  },
+  {
+   "id": "bicarb",
+   "name": "Natri hiđrocacbonat rắn",
+   "formula": "NaHCO₃",
+   "category": "solid",
+   "color": "#f8f0e6",
+   "solid": {
+    "bicarb": 1
+   }
+  },
+  {
+   "id": "caCO3",
+   "name": "Canxi cacbonat",
+   "formula": "CaCO₃",
+   "category": "solid",
+   "color": "#fffbef",
+   "solid": {
+    "caCO3": 1
+   }
+  },
+  {
+   "id": "cuO",
+   "name": "Đồng(II) oxit",
+   "formula": "CuO",
+   "category": "solid",
+   "color": "#343444",
+   "solid": {
+    "cuO": 1
+   }
+  },
+  {
+   "id": "mgO",
+   "name": "Magie oxit",
+   "formula": "MgO",
+   "category": "solid",
+   "color": "#f5f1e8",
+   "solid": {
+    "mgO": 1
+   }
+  },
+  {
+   "id": "naclCrystal",
+   "name": "Tinh thể natri clorua",
+   "formula": "NaCl",
+   "category": "solid",
+   "color": "#e7edff",
+   "solid": {
+    "naclCrystal": 1
+   }
+  },
+  {
+   "id": "kno3Crystal",
+   "name": "Tinh thể kali nitrat",
+   "formula": "KNO₃",
+   "category": "solid",
+   "color": "#daeafa",
+   "solid": {
+    "kno3Crystal": 1
+   }
+  },
+  {
+   "id": "na2CO3",
+   "name": "Natri cacbonat khan",
+   "formula": "Na₂CO₃",
+   "category": "solid",
+   "color": "#f0efe7",
+   "solid": {
+    "na2CO3": 1
+   }
+  },
+  {
+   "id": "hydrogenGas",
+   "name": "Khí hiđro (Z=1)",
+   "formula": "H₂",
+   "category": "gas",
+   "color": "#dbeeff",
+   "gas": {
+    "H2": 4.09
+   }
+  },
+  {
+   "id": "heliumGas",
+   "name": "Khí heli (Z=2)",
+   "formula": "He",
+   "category": "gas",
+   "color": "#fde8d7",
+   "gas": {
+    "He": 4.09
+   }
+  },
+  {
+   "id": "nitrogenGas",
+   "name": "Khí nitơ (Z=7)",
+   "formula": "N₂",
+   "category": "gas",
+   "color": "#d8e4ff",
+   "gas": {
+    "N2": 4.09
+   }
+  },
+  {
+   "id": "oxygenGas",
+   "name": "Khí oxi (Z=8)",
+   "formula": "O₂",
+   "category": "gas",
+   "color": "#bfe3ff",
+   "gas": {
+    "O2": 4.09
+   }
+  },
+  {
+   "id": "fluorineGas",
+   "name": "Khí flo (Z=9)",
+   "formula": "F₂",
+   "category": "gas",
+   "color": "#eef5a6",
+   "gas": {
+    "F2": 4.09
+   }
+  },
+  {
+   "id": "neonGas",
+   "name": "Khí neon (Z=10)",
+   "formula": "Ne",
+   "category": "gas",
+   "color": "#ffcab8",
+   "gas": {
+    "Ne": 4.09
+   }
+  },
+  {
+   "id": "chlorineGas",
+   "name": "Khí clo (Z=17)",
+   "formula": "Cl₂",
+   "category": "gas",
+   "color": "#d9f296",
+   "gas": {
+    "Cl2": 4.09
+   }
+  },
+  {
+   "id": "argonGas",
+   "name": "Khí argon (Z=18)",
+   "formula": "Ar",
+   "category": "gas",
+   "color": "#e2d4ff",
+   "gas": {
+    "Ar": 4.09
+   }
+  },
+  {
+   "id": "carbonDioxideGas",
+   "name": "Khí cacbon đioxit",
+   "formula": "CO₂",
+   "category": "gas",
+   "color": "#e3ecf8",
+   "gas": {
+    "CO2": 4.09
+   }
+  },
+  {
+   "id": "ethanol",
+   "name": "Cồn etylic",
+   "formula": "C₂H₅OH",
+   "category": "solution",
+   "color": "#badde0",
+   "ions": {
+    "EtOH": 1
+   },
+   "defaultM": 16.4,
+   "options": [
+    1.71,
+    5.14,
+    8.56,
+    12,
+    16.4
+   ],
+   "isOrganic": true
+  },
+  {
+   "id": "glucose",
+   "name": "Dung dịch glucozơ",
+   "formula": "C₆H₁₂O₆",
+   "category": "organic",
+   "isOrganic": true,
+   "color": "#dff2ea",
+   "ions": {
+    "Glc": 1
+   },
+   "defaultM": 0.5,
+   "options": [
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "sucrose",
+   "name": "Dung dịch saccarozơ",
+   "formula": "C₁₂H₂₂O₁₁",
+   "category": "organic",
+   "isOrganic": true,
+   "color": "#e8f4e5",
+   "ions": {
+    "Suc": 1
+   },
+   "defaultM": 0.5,
+   "options": [
+    0.1,
+    0.5,
+    1
+   ]
+  },
+  {
+   "id": "acetone",
+   "name": "Axeton",
+   "formula": "(CH₃)₂CO",
+   "category": "organic",
+   "isOrganic": true,
+   "color": "#dcecf8",
+   "ions": {
+    "Acetone": 1
+   },
+   "defaultM": 1,
+   "options": [
+    0.5,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "methaneGas",
+   "name": "Khí metan",
+   "formula": "CH₄",
+   "category": "organic",
+   "isOrganic": true,
+   "isGas": true,
+   "color": "#d6f5e8",
+   "gas": {
+    "CH4": 4.09
+   }
+  },
+  {
+   "id": "ethyleneGas",
+   "name": "Khí etilen",
+   "formula": "C₂H₄",
+   "category": "organic",
+   "isOrganic": true,
+   "isGas": true,
+   "color": "#dcf0ff",
+   "gas": {
+    "C2H4": 4.09
+   }
+  },
+  {
+   "id": "ice",
+   "name": "Nước đá (5 g)",
+   "formula": "H₂O (rắn)",
+   "category": "solid",
+   "color": "#e6f4ff",
+   "solid": {
+    "ice": 277.54648903691367
+   }
+  }
+ ],
+ "precipitates": [
+  {
+   "id": "agCl",
+   "ions": {
+    "Ag": 1,
+    "Cl": 1
+   },
+   "ksp": 1.8e-10,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "agBr",
+   "ions": {
+    "Ag": 1,
+    "Br": 1
+   },
+   "ksp": 5.4e-13,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "agI",
+   "ions": {
+    "Ag": 1,
+    "I": 1
+   },
+   "ksp": 8.5e-17,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "baSO4",
+   "ions": {
+    "Ba": 1,
+    "SO4": 1
+   },
+   "ksp": 1.1e-10,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "srSO4",
+   "ions": {
+    "Sr": 1,
+    "SO4": 1
+   },
+   "ksp": 3.4e-7,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "caSO4",
+   "ions": {
+    "Ca": 1,
+    "SO4": 1
+   },
+   "ksp": 0.000071,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "agSO4",
+   "ions": {
+    "Ag": 2,
+    "SO4": 1
+   },
+   "ksp": 0.000017,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  },
+  {
+   "id": "caCO3",
+   "ions": {
+    "Ca": 1,
+    "CO3": 1
+   },
+   "ksp": 5e-9,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "baCO3",
+   "ions": {
+    "Ba": 1,
+    "CO3": 1
+   },
+   "ksp": 2.6e-9,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "srCO3",
+   "ions": {
+    "Sr": 1,
+    "CO3": 1
+   },
+   "ksp": 5.6e-10,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "agCO3",
+   "ions": {
+    "Ag": 2,
+    "CO3": 1
+   },
+   "ksp": 8.5e-12,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "cuOH2",
+   "ions": {
+    "Cu": 1,
+    "OH": 2
+   },
+   "ksp": 1.6e-19,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  },
+  {
+   "id": "feOH2",
+   "ions": {
+    "Fe2": 1,
+    "OH": 2
+   },
+   "ksp": 4.9e-17,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "feOH3",
+   "ions": {
+    "Fe3": 1,
+    "OH": 3
+   },
+   "ksp": 2.6e-39,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "mgOH2",
+   "ions": {
+    "Mg": 1,
+    "OH": 2
+   },
+   "ksp": 5.6e-12,
+   "source": "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+  },
+  {
+   "id": "znOH2",
+   "ions": {
+    "Zn": 1,
+    "OH": 2
+   },
+   "ksp": 4.5e-17,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  },
+  {
+   "id": "alOH3",
+   "ions": {
+    "Al": 1,
+    "OH": 3
+   },
+   "ksp": 1.9e-33,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  },
+  {
+   "id": "caOH2",
+   "ions": {
+    "Ca": 1,
+    "OH": 2
+   },
+   "ksp": 0.0000079,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  },
+  {
+   "id": "agO",
+   "ions": {
+    "Ag": 2,
+    "OH": 2
+   },
+   "ksp": 4e-16,
+   "source": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+  }
+ ],
+ "reactions": [
+  {
+   "id": "general-equilibrium",
+   "title": "Cân bằng tổng quát (axit–bazơ, kết tủa, tạo phức, khí)",
+   "equation": "Σ cân bằng tác dụng khối lượng + bảo toàn nguyên tố + trung hòa điện",
+   "conditions": "Dung dịch nước 0–100 °C; số liệu llnl.dat (LLNL/USGS); hoạt độ B-dot; muối rất dễ tan hiệu chỉnh theo độ tan đo",
+   "observation": "Sản phẩm (kết tủa, ion phức, CO₂) được suy ra từ hằng số cân bằng, không viết luật riêng cho từng cặp chất. Oxi hóa–khử và kim loại vẫn theo luật động học.",
+   "sourceUrls": [
+    "https://github.com/usgs-coupled/phreeqc3/tree/master/database"
+   ]
+  },
+  {
+   "id": "neutral",
+   "title": "Trung hòa",
+   "equation": "H⁺ + OH⁻ → H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Axit và bazơ trung hòa rất nhanh; tỏa nhiệt nhẹ, không tự tạo bọt khí.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+   ]
+  },
+  {
+   "id": "carbonate-proton",
+   "title": "Cacbonat nhận proton",
+   "equation": "CO₃²⁻ + H⁺ → HCO₃⁻",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Cacbonat chuyển thành hiđrocacbonat trước khi axit dư tạo khí.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "bicarbonate-acid",
+   "title": "Hiđrocacbonat gặp axit",
+   "equation": "HCO₃⁻ + H⁺ → CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Có bọt khí CO₂ sủi mạnh thoát khỏi bình hở.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz"
+   ]
+  },
+  {
+   "id": "acetic-base",
+   "title": "Axit yếu gặp bazơ mạnh",
+   "equation": "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Axit axetic bị trung hòa nhanh; tạo ion axetat (dung dịch sau điểm tương đương có tính kiềm nhẹ).",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "acetate-acid",
+   "title": "Axit mạnh đẩy axit yếu",
+   "equation": "CH₃COO⁻ + H⁺ → CH₃COOH",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Ion axetat nhận proton thành axit axetic (mùi giấm).",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "acetic-carbonate",
+   "title": "Axit axetic gặp cacbonat",
+   "equation": "CH₃COOH + CO₃²⁻ → CH₃COO⁻ + HCO₃⁻",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Cacbonat nhận proton trước khi có khí.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "acetic-bicarbonate",
+   "title": "Giấm gặp hiđrocacbonat",
+   "equation": "CH₃COOH + HCO₃⁻ → CH₃COO⁻ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Sủi bọt CO₂ đều đặn (K ≈ 40).",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "bicarbonate-base",
+   "title": "Hiđrocacbonat gặp bazơ",
+   "equation": "HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Hiđrocacbonat chuyển thành cacbonat; không tạo CO₂ ở bước này.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+   ]
+  },
+  {
+   "id": "ppt-agCl",
+   "title": "Kết tủa Bạc clorua",
+   "equation": "Ag⁺ + Cl⁻ ⇌ AgCl↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc clorua ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-agBr",
+   "title": "Kết tủa Bạc bromua",
+   "equation": "Ag⁺ + Br⁻ ⇌ AgBr↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc bromua ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-agI",
+   "title": "Kết tủa Bạc iodua",
+   "equation": "Ag⁺ + I⁻ ⇌ AgI↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc iodua ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-baSO4",
+   "title": "Kết tủa Bari sunfat",
+   "equation": "Ba²⁺ + SO₄²⁻ ⇌ BaSO₄↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bari sunfat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-srSO4",
+   "title": "Kết tủa Stronti sunfat",
+   "equation": "Sr²⁺ + SO₄²⁻ ⇌ SrSO₄↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Stronti sunfat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-caSO4",
+   "title": "Kết tủa Canxi sunfat",
+   "equation": "Ca²⁺ + SO₄²⁻ ⇌ CaSO₄↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Canxi sunfat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-agSO4",
+   "title": "Kết tủa Bạc sunfat",
+   "equation": "2Ag⁺ + SO₄²⁻ ⇌ Ag₂SO₄↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc sunfat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "ppt-caCO3",
+   "title": "Kết tủa Canxi cacbonat",
+   "equation": "Ca²⁺ + CO₃²⁻ ⇌ CaCO₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Canxi cacbonat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-caCO3",
+   "title": "Axit hòa tan Canxi cacbonat",
+   "equation": "CaCO₃ + 2H⁺ → Ca²⁺ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Canxi cacbonat tan và giải phóng khí CO₂ sủi bọt.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-baCO3",
+   "title": "Kết tủa Bari cacbonat",
+   "equation": "Ba²⁺ + CO₃²⁻ ⇌ BaCO₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bari cacbonat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-baCO3",
+   "title": "Axit hòa tan Bari cacbonat",
+   "equation": "BaCO₃ + 2H⁺ → Ba²⁺ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Bari cacbonat tan và giải phóng khí CO₂ sủi bọt.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-srCO3",
+   "title": "Kết tủa Stronti cacbonat",
+   "equation": "Sr²⁺ + CO₃²⁻ ⇌ SrCO₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Stronti cacbonat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-srCO3",
+   "title": "Axit hòa tan Stronti cacbonat",
+   "equation": "SrCO₃ + 2H⁺ → Sr²⁺ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Stronti cacbonat tan và giải phóng khí CO₂ sủi bọt.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-agCO3",
+   "title": "Kết tủa Bạc cacbonat",
+   "equation": "2Ag⁺ + CO₃²⁻ ⇌ Ag₂CO₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc cacbonat ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-agCO3",
+   "title": "Axit hòa tan Bạc cacbonat",
+   "equation": "Ag₂CO₃ + 2H⁺ → 2Ag⁺ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Bạc cacbonat tan và giải phóng khí CO₂ sủi bọt.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-cuOH2",
+   "title": "Kết tủa Đồng(II) hiđroxit",
+   "equation": "Cu²⁺ + 2OH⁻ ⇌ Cu(OH)₂↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Đồng(II) hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-cuOH2",
+   "title": "Axit hòa tan Đồng(II) hiđroxit",
+   "equation": "Cu(OH)₂ + 2H⁺ → Cu²⁺ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Đồng(II) hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "ppt-feOH2",
+   "title": "Kết tủa Sắt(II) hiđroxit",
+   "equation": "Fe²⁺ + 2OH⁻ ⇌ Fe(OH)₂↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Sắt(II) hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-feOH2",
+   "title": "Axit hòa tan Sắt(II) hiđroxit",
+   "equation": "Fe(OH)₂ + 2H⁺ → Fe²⁺ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Sắt(II) hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-feOH3",
+   "title": "Kết tủa Sắt(III) hiđroxit",
+   "equation": "Fe³⁺ + 3OH⁻ ⇌ Fe(OH)₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Sắt(III) hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-feOH3",
+   "title": "Axit hòa tan Sắt(III) hiđroxit",
+   "equation": "Fe(OH)₃ + 3H⁺ → Fe³⁺ + 3H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Sắt(III) hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-mgOH2",
+   "title": "Kết tủa Magie hiđroxit",
+   "equation": "Mg²⁺ + 2OH⁻ ⇌ Mg(OH)₂↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Magie hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acid-mgOH2",
+   "title": "Axit hòa tan Magie hiđroxit",
+   "equation": "Mg(OH)₂ + 2H⁺ → Mg²⁺ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Magie hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "ppt-znOH2",
+   "title": "Kết tủa Kẽm hiđroxit",
+   "equation": "Zn²⁺ + 2OH⁻ ⇌ Zn(OH)₂↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Kẽm hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-znOH2",
+   "title": "Axit hòa tan Kẽm hiđroxit",
+   "equation": "Zn(OH)₂ + 2H⁺ → Zn²⁺ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Kẽm hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "ppt-alOH3",
+   "title": "Kết tủa Nhôm hiđroxit",
+   "equation": "Al³⁺ + 3OH⁻ ⇌ Al(OH)₃↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Nhôm hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-alOH3",
+   "title": "Axit hòa tan Nhôm hiđroxit",
+   "equation": "Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Nhôm hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "ppt-caOH2",
+   "title": "Kết tủa Canxi hiđroxit",
+   "equation": "Ca²⁺ + 2OH⁻ ⇌ Ca(OH)₂↓",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Canxi hiđroxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-caOH2",
+   "title": "Axit hòa tan Canxi hiđroxit",
+   "equation": "Ca(OH)₂ + 2H⁺ → Ca²⁺ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Canxi hiđroxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "ppt-agO",
+   "title": "Kết tủa Bạc(I) oxit",
+   "equation": "2Ag⁺ + 2OH⁻ ⇌ Ag₂O↓ + H₂O",
+   "conditions": "25 °C; tích nồng độ ion Q vượt Ksp",
+   "observation": "Xuất hiện Bạc(I) oxit ngay lập tức; lượng phụ thuộc nồng độ và chất giới hạn.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-agO",
+   "title": "Axit hòa tan Bạc(I) oxit",
+   "equation": "Ag₂O + 2H⁺ → 2Ag⁺ + 1H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kết tủa Bạc(I) oxit tan khi còn đủ axit.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acid-cuO",
+   "title": "Oxit bazơ gặp axit",
+   "equation": "CuO + 2H⁺ → Cu²⁺ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Đồng(II) oxit tan trong axit tạo dung dịch muối.",
+   "sourceUrls": [
+    "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/CHE%202B%20Student%20Lab%20Manual%20S2022.pdf"
+   ]
+  },
+  {
+   "id": "acid-mgO",
+   "title": "Oxit bazơ gặp axit",
+   "equation": "MgO + 2H⁺ → Mg²⁺ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Magie oxit tan trong axit tạo dung dịch muối.",
+   "sourceUrls": [
+    "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/CHE%202B%20Student%20Lab%20Manual%20S2022.pdf"
+   ]
+  },
+  {
+   "id": "excess-alOH3",
+   "title": "Hiđroxit lưỡng tính gặp kiềm dư",
+   "equation": "Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻",
+   "conditions": "Kiềm dư, mô hình định tính theo lượng chất",
+   "observation": "Kết tủa trắng tan trong kiềm dư; tạo phức hiđroxo hòa tan trong suốt.",
+   "sourceUrls": [
+    "https://www.colorado.edu/lab/lecture-demo-manual/e760-acid-base-amphoterism-aluminum-hydroxide"
+   ]
+  },
+  {
+   "id": "reverse-alOH3",
+   "title": "Axit hóa phức hiđroxo",
+   "equation": "[Al(OH)₄]⁻ + H⁺ → Al(OH)₃↓ + 1H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Axit hóa tạo lại kết tủa keo trắng; thêm axit nữa sẽ hòa tan.",
+   "sourceUrls": [
+    "https://www.colorado.edu/lab/lecture-demo-manual/e760-acid-base-amphoterism-aluminum-hydroxide"
+   ]
+  },
+  {
+   "id": "excess-znOH2",
+   "title": "Hiđroxit lưỡng tính gặp kiềm dư",
+   "equation": "Zn(OH)₂ + 2OH⁻ → [Zn(OH)₄]²⁻",
+   "conditions": "Kiềm dư, mô hình định tính theo lượng chất",
+   "observation": "Kết tủa trắng tan trong kiềm dư; tạo phức hiđroxo hòa tan trong suốt.",
+   "sourceUrls": [
+    "https://blogs.helsinki.fi/inorganic-kvali/water-and-hydroxide-ion/"
+   ]
+  },
+  {
+   "id": "reverse-znOH2",
+   "title": "Axit hóa phức hiđroxo",
+   "equation": "[Zn(OH)₄]²⁻ + 2H⁺ → Zn(OH)₂↓ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Axit hóa tạo lại kết tủa keo trắng; thêm axit nữa sẽ hòa tan.",
+   "sourceUrls": [
+    "https://blogs.helsinki.fi/inorganic-kvali/water-and-hydroxide-ion/"
+   ]
+  },
+  {
+   "id": "heat-copper",
+   "title": "Nhiệt phân hiđroxit đồng",
+   "equation": "Cu(OH)₂ → CuO + H₂O",
+   "conditions": "Bật gia nhiệt và chọn từ 80–100 °C",
+   "observation": "Kết tủa xanh lam Cu(OH)₂ chuyển dần sang CuO màu đen khi đun nóng.",
+   "sourceUrls": [
+    "https://chemistry.ucdavis.edu/sites/g/files/dgvnsk196/files/inline-files/CHE%202B%20Student%20Lab%20Manual%20S2022.pdf"
+   ]
+  },
+  {
+   "id": "heat-bicarbonate",
+   "title": "Nhiệt phân natri hiđrocacbonat",
+   "equation": "2NaHCO₃(s) → Na₂CO₃(s) + CO₂↑ + H₂O(g)",
+   "conditions": "Mẫu khô, bình mở, đang gia nhiệt từ 110 °C",
+   "observation": "Mẫu rắn giảm dần; còn Na₂CO₃ trắng, CO₂ và hơi nước thoát ra.",
+   "sourceUrls": [
+    "https://alameda.edu/hubfs/2025-website-alameda/Chem%201B/Wednesday%20Chem%201A%20Experiments%20Schedule/Chem-1A-Exp.-7-Decomposition-of-Sodium-Carbonate.pdf"
+   ]
+  },
+  {
+   "id": "acid-na2CO3",
+   "title": "Sản phẩm nhiệt phân gặp axit",
+   "equation": "Na₂CO₃(s) + 2H⁺ → 2Na⁺ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Na₂CO₃ rắn tan mạnh và sủi bọt khí CO₂ khi gặp axit.",
+   "sourceUrls": [
+    "https://alameda.edu/hubfs/2025-website-alameda/Chem%201B/Wednesday%20Chem%201A%20Experiments%20Schedule/Chem-1A-Exp.-7-Decomposition-of-Sodium-Carbonate.pdf"
+   ]
+  },
+  {
+   "id": "metal-acetic-magnesium",
+   "title": "Kim loại phản ứng với axit axetic",
+   "equation": "Mg + 2CH₃COOH → Mg²⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch axit yếu CH₃COOH",
+   "observation": "Magie phản ứng khá nhanh với axit axetic, sủi bọt khí H₂ đều và tỏa nhiệt nhẹ.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-zinc",
+   "title": "Kim loại phản ứng với axit axetic",
+   "equation": "Zn + 2CH₃COOH → Zn²⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch axit yếu CH₃COOH",
+   "observation": "Kẽm tan chậm hơn so với trong HCl cùng nồng độ vì [H⁺] thấp; có bọt khí H₂ thoát ra.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-iron",
+   "title": "Kim loại phản ứng với axit axetic",
+   "equation": "Fe + 2CH₃COOH → Fe²⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch axit yếu CH₃COOH",
+   "observation": "Sắt phản ứng chậm với axit axetic loãng, bọt khí H₂ nhỏ thoát ra từ bề mặt kim loại.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-calcium",
+   "title": "Kim loại phản ứng với axit axetic",
+   "equation": "Ca + 2CH₃COOH → Ca²⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch axit yếu CH₃COOH",
+   "observation": "Canxi phản ứng mạnh với axit axetic, sủi bọt khí H₂ và tỏa nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-sodium",
+   "title": "Kim loại kiềm phản ứng mãnh liệt với axit axetic",
+   "equation": "2Na + 2CH₃COOH → 2Na⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Natri phản ứng mãnh liệt với axit, giải phóng H₂ nhanh và tỏa nhiều nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-potassium",
+   "title": "Kim loại kiềm phản ứng mãnh liệt với axit axetic",
+   "equation": "2K + 2CH₃COOH → 2K⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kali phản ứng mãnh liệt với axit, giải phóng H₂ nhanh và tỏa nhiều nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-lithium",
+   "title": "Kim loại kiềm phản ứng mãnh liệt với axit axetic",
+   "equation": "2Li + 2CH₃COOH → 2Li⁺ + 2CH₃COO⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Liti phản ứng mãnh liệt với axit, giải phóng H₂ nhanh và tỏa nhiều nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acetic-aluminium",
+   "title": "Nhôm phản ứng với axit axetic",
+   "equation": "2Al + 6CH₃COOH → 2Al³⁺ + 6CH₃COO⁻ + 3H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm tan chậm trong axit axetic, giải phóng bọt khí H₂.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "acetic-caCO3",
+   "title": "Axit axetic hòa tan Canxi cacbonat",
+   "equation": "CaCO₃ + 2CH₃COOH → Ca²⁺ + 2CH₃COO⁻ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Canxi cacbonat tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-baCO3",
+   "title": "Axit axetic hòa tan Bari cacbonat",
+   "equation": "BaCO₃ + 2CH₃COOH → Ba²⁺ + 2CH₃COO⁻ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Bari cacbonat tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-srCO3",
+   "title": "Axit axetic hòa tan Stronti cacbonat",
+   "equation": "SrCO₃ + 2CH₃COOH → Sr²⁺ + 2CH₃COO⁻ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Stronti cacbonat tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-agCO3",
+   "title": "Axit axetic hòa tan Bạc cacbonat",
+   "equation": "Ag₂CO₃ + 2CH₃COOH → 2Ag⁺ + 2CH₃COO⁻ + CO₂↑ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Bạc cacbonat tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-cuOH2",
+   "title": "Axit axetic hòa tan Đồng(II) hiđroxit",
+   "equation": "Cu(OH)₂ + 2CH₃COOH → Cu²⁺ + 2CH₃COO⁻ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Đồng(II) hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acetic-feOH2",
+   "title": "Axit axetic hòa tan Sắt(II) hiđroxit",
+   "equation": "Fe(OH)₂ + 2CH₃COOH → Fe²⁺ + 2CH₃COO⁻ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Sắt(II) hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-feOH3",
+   "title": "Axit axetic hòa tan Sắt(III) hiđroxit",
+   "equation": "Fe(OH)₃ + 3CH₃COOH → Fe³⁺ + 3CH₃COO⁻ + 3H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Sắt(III) hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-mgOH2",
+   "title": "Axit axetic hòa tan Magie hiđroxit",
+   "equation": "Mg(OH)₂ + 2CH₃COOH → Mg²⁺ + 2CH₃COO⁻ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Magie hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://groups.chem.ubc.ca/courseware/pH/kspdata.html"
+   ]
+  },
+  {
+   "id": "acetic-znOH2",
+   "title": "Axit axetic hòa tan Kẽm hiđroxit",
+   "equation": "Zn(OH)₂ + 2CH₃COOH → Zn²⁺ + 2CH₃COO⁻ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kẽm hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acetic-alOH3",
+   "title": "Axit axetic hòa tan Nhôm hiđroxit",
+   "equation": "Al(OH)₃ + 3CH₃COOH → Al³⁺ + 3CH₃COO⁻ + 3H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acetic-caOH2",
+   "title": "Axit axetic hòa tan Canxi hiđroxit",
+   "equation": "Ca(OH)₂ + 2CH₃COOH → Ca²⁺ + 2CH₃COO⁻ + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Canxi hiđroxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "acetic-agO",
+   "title": "Axit axetic hòa tan Bạc(I) oxit",
+   "equation": "Ag₂O + 2CH₃COOH → 2Ag⁺ + 2CH₃COO⁻ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Bạc(I) oxit tan trong axit axetic dư.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+    "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm"
+   ]
+  },
+  {
+   "id": "nitric-dilute-metalCopper",
+   "title": "Đồng tan trong HNO₃ loãng",
+   "equation": "3Cu + 8H⁺ + 2NO₃⁻ → 3Cu²⁺ + 2NO↑ + 4H₂O",
+   "conditions": "HNO₃ loãng ([H⁺] < 8 M)",
+   "observation": "Đồng tan dần, dung dịch chuyển xanh lam; khí NO không màu thoát ra và hóa nâu đỏ (NO₂) khi gặp oxi không khí.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/the-reaction-between-copper-and-nitric-acid/1904.article"
+   ]
+  },
+  {
+   "id": "nitric-conc-metalCopper",
+   "title": "Đồng tan trong HNO₃ đặc",
+   "equation": "Cu + 4H⁺ + 2NO₃⁻ → Cu²⁺ + 2NO₂↑ + 2H₂O",
+   "conditions": "HNO₃ đặc ([H⁺] ≥ 8 M)",
+   "observation": "Phản ứng xảy ra rất mãnh liệt, tỏa nhiệt, dung dịch xanh lam và khí nâu đỏ NO₂ đặc ngầu thoát ra mạnh.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/the-reaction-between-copper-and-nitric-acid/1904.article"
+   ]
+  },
+  {
+   "id": "nitric-dilute-silver",
+   "title": "Bạc tan trong HNO₃ loãng",
+   "equation": "3Ag + 4H⁺ + NO₃⁻ → 3Ag⁺ + NO↑ + 2H₂O",
+   "conditions": "HNO₃ loãng",
+   "observation": "Bạc tan dần; khí NO không màu thoát ra hóa nâu trong không khí.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/the-reaction-between-copper-and-nitric-acid/1904.article"
+   ]
+  },
+  {
+   "id": "sodium-water",
+   "title": "Natri tác dụng với nước",
+   "equation": "2Na + 2H₂O → 2Na⁺ + 2OH⁻ + H₂↑",
+   "conditions": "Phản ứng mãnh liệt ngay ở nhiệt độ thường. ΔH = −184 kJ/mol Na.",
+   "observation": "Mẩu Na nóng chảy thành giọt cầu trắng bạc chạy vọt trên mặt nước, sủi khí H₂ mạnh, tỏa nhiệt lớn (ΔH = −184 kJ/mol) làm H₂ bốc cháy với ngọn lửa vàng, tóe tia lửa và phát tiếng nổ; dung dịch tạo thành có tính kiềm mạnh.",
+   "sourceUrls": [
+    "https://openstax.org/details/books/chemistry-2e"
+   ]
+  },
+  {
+   "id": "lithium-water",
+   "title": "Liti tác dụng với nước",
+   "equation": "2Li + 2H₂O → 2Li⁺ + 2OH⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Mẩu Li nổi và di chuyển trên mặt nước, phản ứng êm dịu hơn Na, sủi bọt khí H₂ đều đặn, tỏa nhiệt và kết thúc với tiếng lách tách nhẹ.",
+   "sourceUrls": [
+    "https://openstax.org/details/books/chemistry-2e"
+   ]
+  },
+  {
+   "id": "potassium-water",
+   "title": "Kali tác dụng với nước",
+   "equation": "2K + 2H₂O → 2K⁺ + 2OH⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Phản ứng cực kỳ mãnh liệt! Mẩu K nóng chảy ngay lập tức, chạy vọt trên mặt nước, tự bốc cháy với ngọn lửa tím hoa cà, tóe nhiều tia lửa và nổ mạnh!",
+   "sourceUrls": [
+    "https://openstax.org/details/books/chemistry-2e"
+   ]
+  },
+  {
+   "id": "calcium-water",
+   "title": "Canxi tác dụng với nước",
+   "equation": "Ca + 2H₂O → Ca²⁺ + 2OH⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Mẩu Ca chìm xuống đáy cốc, phản ứng tốc độ trung bình, sủi bọt khí H₂ liên tục, tỏa nhiệt và làm nước vẩn đục trắng do tạo Ca(OH)₂ ít tan.",
+   "sourceUrls": [
+    "https://openstax.org/details/books/chemistry-2e"
+   ]
+  },
+  {
+   "id": "magnesium-hotwater",
+   "title": "Magie tác dụng với nước nóng",
+   "equation": "Mg + 2H₂O → Mg(OH)₂↓ + H₂↑",
+   "conditions": "Nước nóng ≥ 60 °C",
+   "observation": "Trong nước nóng (≥ 60 °C), Mg phản ứng chậm giải phóng bọt khí H₂ và tạo lớp Mg(OH)₂ trắng.",
+   "sourceUrls": [
+    "https://openstax.org/details/books/chemistry-2e"
+   ]
+  },
+  {
+   "id": "nitric-conc-silver",
+   "title": "Bạc tan trong HNO₃ đặc",
+   "equation": "Ag + 2H⁺ + NO₃⁻ → Ag⁺ + NO₂↑ + H₂O",
+   "conditions": "HNO₃ đặc",
+   "observation": "Bạc tan nhanh; khí nâu đỏ NO₂ thoát ra.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/the-reaction-between-copper-and-nitric-acid/1904.article"
+   ]
+  },
+  {
+   "id": "metal-acid-magnesium",
+   "title": "Kim loại phản ứng với axit loãng",
+   "equation": "Mg + 2H⁺ → Mg²⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Magie phản ứng rất mạnh và nhanh với axit, sủi bọt khí H₂ mãnh liệt và tỏa nhiều nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-zinc",
+   "title": "Kim loại phản ứng với axit loãng",
+   "equation": "Zn + 2H⁺ → Zn²⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kẽm tan nhanh vừa phải trong axit, bọt khí H₂ sủi đều từ bề mặt kim loại.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-iron",
+   "title": "Kim loại phản ứng với axit loãng",
+   "equation": "Fe + 2H⁺ → Fe²⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Sắt tan chậm trong axit loãng, tạo dung dịch lục nhạt Fe²⁺ và bọt khí H₂.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-calcium",
+   "title": "Kim loại phản ứng với axit loãng",
+   "equation": "Ca + 2H⁺ → Ca²⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Canxi phản ứng rất mạnh với axit, sủi bọt khí H₂ mãnh liệt và tỏa nhiệt lớn.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-sodium",
+   "title": "Kim loại kiềm phản ứng nổ với axit",
+   "equation": "2Na + 2H⁺ → 2Na⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Natri phản ứng cực kỳ mãnh liệt với axit trước khi tác dụng với nước, tỏa nhiệt lớn và gây nổ!",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-potassium",
+   "title": "Kim loại kiềm phản ứng nổ với axit",
+   "equation": "2K + 2H⁺ → 2K⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kali phản ứng cực kỳ mãnh liệt với axit trước khi tác dụng với nước, tỏa nhiệt lớn và gây nổ!",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-lithium",
+   "title": "Kim loại kiềm phản ứng nổ với axit",
+   "equation": "2Li + 2H⁺ → 2Li⁺ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Liti phản ứng cực kỳ mãnh liệt với axit trước khi tác dụng với nước, tỏa nhiệt lớn và gây nổ!",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "metal-acid-aluminium",
+   "title": "Nhôm phản ứng với axit loãng",
+   "equation": "2Al + 6H⁺ → 2Al³⁺ + 3H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm tan mạnh trong axit, giải phóng nhiều bọt khí H₂ và tỏa nhiệt.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/microscale-reactions-of-metals-with-acids/509.article"
+   ]
+  },
+  {
+   "id": "base-metal-aluminium",
+   "title": "Nhôm tan trong dung dịch kiềm",
+   "equation": "2Al + 2OH⁻ + 6H₂O → 2[Al(OH)₄]⁻ + 3H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm tan trong dung dịch kiềm mạnh, sủi bọt khí H₂ đều và tạo phức hiđroxoaluminat trong suốt.",
+   "sourceUrls": [
+    "https://www.colorado.edu/lab/lecture-demo-manual/e760-acid-base-amphoterism-aluminum-hydroxide"
+   ]
+  },
+  {
+   "id": "base-metal-zinc",
+   "title": "Kẽm tan trong dung dịch kiềm",
+   "equation": "Zn + 2OH⁻ + 2H₂O → [Zn(OH)₄]²⁻ + H₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kẽm là kim loại lưỡng tính, tan dần trong dung dịch kiềm giải phóng khí H₂ và tạo phức zincat.",
+   "sourceUrls": [
+    "https://blogs.helsinki.fi/inorganic-kvali/water-and-hydroxide-ion/"
+   ]
+  },
+  {
+   "id": "displace-magnesium-Zn",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Mg + Zn²⁺ → Mg²⁺ + Zn",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Kẽm ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-magnesium-Fe2",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Mg + Fe²⁺ → Mg²⁺ + Fe",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Sắt ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-magnesium-Cu",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Mg + Cu²⁺ → Mg²⁺ + Cu",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Đồng ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-magnesium-Ag",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Mg + 2Ag⁺ → Mg²⁺ + 2Ag",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Bạc ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-zinc-Fe2",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Zn + Fe²⁺ → Zn²⁺ + Fe",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Sắt ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-zinc-Cu",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Đồng ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-zinc-Ag",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Zn + 2Ag⁺ → Zn²⁺ + 2Ag",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Bạc ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-iron-Cu",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Fe + Cu²⁺ → Fe²⁺ + Cu",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Đồng ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-iron-Ag",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Fe + 2Ag⁺ → Fe²⁺ + 2Ag",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Bạc ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-metalCopper-Ag",
+   "title": "Phản ứng thế kim loại",
+   "equation": "Cu + 2Ag⁺ → Cu²⁺ + 2Ag",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Kim loại hoạt động mạnh hơn đẩy Bạc ra khỏi dung dịch muối; màu dung dịch biến đổi theo nồng độ ion mới.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-copper-zinc",
+    "https://chem.washington.edu/lecture-demos/replacement-reaction-silver-copper",
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-aluminium-Zn",
+   "title": "Nhôm đẩy kim loại yếu hơn khỏi muối",
+   "equation": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm đẩy Kẽm kết tủa bám lên bề mặt kim loại.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-aluminium-Fe2",
+   "title": "Nhôm đẩy kim loại yếu hơn khỏi muối",
+   "equation": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm đẩy Sắt kết tủa bám lên bề mặt kim loại.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-aluminium-Cu",
+   "title": "Nhôm đẩy kim loại yếu hơn khỏi muối",
+   "equation": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm đẩy Đồng kết tủa bám lên bề mặt kim loại.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "displace-aluminium-Ag",
+   "title": "Nhôm đẩy kim loại yếu hơn khỏi muối",
+   "equation": "Al + 3Ag⁺ → Al³⁺ + 3Ag",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm đẩy Bạc kết tủa bám lên bề mặt kim loại.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials"
+   ]
+  },
+  {
+   "id": "ferric-magnesium",
+   "title": "Sắt(III) oxi hóa kim loại",
+   "equation": "Mg + 2Fe³⁺ → Mg²⁺ + 2Fe²⁺",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Fe³⁺ màu vàng nâu bị khử thành Fe²⁺ lục nhạt trong phản ứng oxi hóa–khử.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "https://www.cambridgeinternational.org/images/164950-2016-specimen-paper-4.pdf"
+   ]
+  },
+  {
+   "id": "ferric-zinc",
+   "title": "Sắt(III) oxi hóa kim loại",
+   "equation": "Zn + 2Fe³⁺ → Zn²⁺ + 2Fe²⁺",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Fe³⁺ màu vàng nâu bị khử thành Fe²⁺ lục nhạt trong phản ứng oxi hóa–khử.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "https://www.cambridgeinternational.org/images/164950-2016-specimen-paper-4.pdf"
+   ]
+  },
+  {
+   "id": "ferric-iron",
+   "title": "Sắt(III) oxi hóa kim loại",
+   "equation": "Fe + 2Fe³⁺ → Fe²⁺ + 2Fe²⁺",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Fe³⁺ màu vàng nâu bị khử thành Fe²⁺ lục nhạt trong phản ứng oxi hóa–khử.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "https://www.cambridgeinternational.org/images/164950-2016-specimen-paper-4.pdf"
+   ]
+  },
+  {
+   "id": "ferric-metalCopper",
+   "title": "Sắt(III) oxi hóa kim loại",
+   "equation": "Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Fe³⁺ màu vàng nâu bị khử thành Fe²⁺ lục nhạt trong phản ứng oxi hóa–khử.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "https://www.cambridgeinternational.org/images/164950-2016-specimen-paper-4.pdf"
+   ]
+  },
+  {
+   "id": "ferric-aluminium",
+   "title": "Sắt(III) oxi hóa nhôm",
+   "equation": "Al + 3Fe³⁺ → Al³⁺ + 3Fe²⁺",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nhôm khử Fe³⁺ thành Fe²⁺ và tan dần vào dung dịch.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+    "https://www.cambridgeinternational.org/images/164950-2016-specimen-paper-4.pdf"
+   ]
+  },
+  {
+   "id": "copper-iodide",
+   "title": "Đồng(II) và iodua",
+   "equation": "2Cu²⁺ + 4I⁻ → 2CuI↓ + I₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Xuất hiện kết tủa CuI màu trắng kem và giải phóng I₂ làm dung dịch chuyển màu nâu; CuI₂ không bền.",
+   "sourceUrls": [
+    "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/A-level-Chemistry-2015-SAMs.pdf"
+   ]
+  },
+  {
+   "id": "ferric-iodide",
+   "title": "Sắt(III) và iodua",
+   "equation": "2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "I⁻ bị Fe³⁺ oxi hóa thành I₂ màu nâu; Fe³⁺ bị khử thành Fe²⁺.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/lab/ccaold/main/fe3x/page1.htm"
+   ]
+  },
+  {
+   "id": "cl2-bromide",
+   "title": "Clo đẩy brom khỏi muối bromua",
+   "equation": "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí Cl₂ oxi hóa Br⁻ tạo dung dịch Br₂ có màu vàng cam / đỏ nâu.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens"
+   ]
+  },
+  {
+   "id": "cl2-iodide",
+   "title": "Clo đẩy iốt khỏi muối iodua",
+   "equation": "Cl₂ + 2I⁻ → 2Cl⁻ + I₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí Cl₂ oxi hóa I⁻ ngay lập tức tạo I₂ màu nâu sẫm.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens"
+   ]
+  },
+  {
+   "id": "br2-iodide",
+   "title": "Brom đẩy iốt khỏi muối iodua",
+   "equation": "Br₂ + 2I⁻ → 2Br⁻ + I₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Brom oxi hóa I⁻ thành I₂ màu nâu.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens"
+   ]
+  },
+  {
+   "id": "cl2-fe2",
+   "title": "Clo oxi hóa sắt(II) thành sắt(III)",
+   "equation": "Cl₂ + 2Fe²⁺ → 2Fe³⁺ + 2Cl⁻",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí Cl₂ oxi hóa dung dịch Fe²⁺ lục nhạt chuyển sang Fe³⁺ màu vàng nâu.",
+   "sourceUrls": [
+    "https://blogs.helsinki.fi/inorganic-kvali/water-and-hydroxide-ion/"
+   ]
+  },
+  {
+   "id": "br2-fe2",
+   "title": "Brom oxi hóa sắt(II) thành sắt(III)",
+   "equation": "Br₂ + 2Fe²⁺ → 2Fe³⁺ + 2Br⁻",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Nước brom oxi hóa Fe²⁺ thành Fe³⁺ và nhạt màu dần.",
+   "sourceUrls": [
+    "https://blogs.helsinki.fi/inorganic-kvali/water-and-hydroxide-ion/"
+   ]
+  },
+  {
+   "id": "co2-base",
+   "title": "Khí CO₂ hấp thụ vào dung dịch kiềm",
+   "equation": "CO₂ + 2OH⁻ → CO₃²⁻ + H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí CO₂ phản ứng với kiềm tạo ion cacbonat (nếu có Ca²⁺/Ba²⁺/Sr²⁺ sẽ xuất hiện kết tủa trắng).",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz"
+   ]
+  },
+  {
+   "id": "co2-carbonate",
+   "title": "Khí CO₂ dư chuyển cacbonat thành hiđrocacbonat",
+   "equation": "CO₂ + CO₃²⁻ + H₂O → 2HCO₃⁻",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "CO₂ dư hòa tan cacbonat tạo hiđrocacbonat.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/bicarbonate-fizz"
+   ]
+  },
+  {
+   "id": "no-o2",
+   "title": "Khí NO hóa nâu khi gặp oxi",
+   "equation": "2NO + O₂ → 2NO₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí NO không màu kết hợp ngay với O₂ tạo khí NO₂ màu nâu đỏ.",
+   "sourceUrls": [
+    "https://edu.rsc.org/experiments/the-reaction-between-copper-and-nitric-acid/1904.article"
+   ]
+  },
+  {
+   "id": "ethylene-br2",
+   "title": "Etilen làm mất màu nước brom",
+   "equation": "C₂H₄ + Br₂ → C₂H₄Br₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí etilen cộng hợp vào liên kết đôi C=C, làm mất màu vàng cam của dung dịch brom.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons"
+   ]
+  },
+  {
+   "id": "ethylene-cl2",
+   "title": "Etilen cộng hợp clo",
+   "equation": "C₂H₄ + Cl₂ → C₂H₄Cl₂",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Khí etilen phản ứng cộng với khí clo tạo 1,2-đicloetan.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons"
+   ]
+  },
+  {
+   "id": "glucose-cuoh2-complex",
+   "title": "Glucozơ hòa tan Cu(OH)₂ tạo phức xanh lam thẫm",
+   "equation": "Cu(OH)₂ + 2C₆H₁₂O₆ → [Cu(C₆H₁₁O₆)₂] + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Ở nhiệt độ thường, glucozơ hòa tan kết tủa Cu(OH)₂ tạo dung dịch phức đồng(II)–glucozơ màu xanh lam thẫm đặc trưng của poliol.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+   ]
+  },
+  {
+   "id": "sucrose-cuoh2-complex",
+   "title": "Saccarozơ hòa tan Cu(OH)₂ tạo phức xanh lam thẫm",
+   "equation": "Cu(OH)₂ + 2C₁₂H₂₂O₁₁ → [Cu(C₁₂H₂₁O₁₁)₂] + 2H₂O",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Saccarozơ có nhiều nhóm –OH liền kề nên hòa tan Cu(OH)₂ tạo dung dịch xanh lam thẫm (nhưng không tạo kết tủa đỏ gạch khi đun nóng).",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+   ]
+  },
+  {
+   "id": "heat-glucose-cu",
+   "title": "Glucozơ khử Cu(II) khi đun nóng tạo kết tủa đỏ gạch Cu₂O",
+   "equation": "2[Cu(C₆H₁₁O₆)₂] + 2H₂O → Cu₂O↓ + C₆H₁₂O₇ + 3C₆H₁₂O₆",
+   "conditions": "Đun nóng từ 60 °C",
+   "observation": "Khi đun nóng (≥ 60 °C), nhóm –CHO của glucozơ khử Cu(II) tạo kết tủa đồng(I) oxit Cu₂O↓ màu đỏ gạch!",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+   ]
+  },
+  {
+   "id": "heat-cuoh2-glucose",
+   "title": "Glucozơ khử Cu(OH)₂ khi đun nóng",
+   "equation": "2Cu(OH)₂ + C₆H₁₂O₆ → Cu₂O↓ + C₆H₁₂O₇ + 2H₂O",
+   "conditions": "Đun nóng từ 60 °C",
+   "observation": "Khi đun nóng, glucozơ khử Cu(OH)₂ tạo kết tủa Cu₂O↓ màu đỏ gạch.",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+   ]
+  },
+  {
+   "id": "tollens-glucose",
+   "title": "Phản ứng tráng bạc của glucozơ",
+   "equation": "Ag₂O + C₆H₁₂O₆ → 2Ag↓ + C₆H₁₂O₇",
+   "conditions": "Đun ấm từ 50 °C",
+   "observation": "Khi đun ấm, glucozơ khử bạc(I) tạo lớp bạc kim loại Ag↓ sáng bóng (phản ứng tráng gương).",
+   "sourceUrls": [
+    "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters"
+   ]
+  },
+  {
+   "id": "aluminium-carbonate",
+   "title": "Nhôm(III) và cacbonat – thủy phân hoàn toàn",
+   "equation": "2Al³⁺ + 3CO₃²⁻ + 3H₂O → 2Al(OH)₃↓ + 3CO₂↑",
+   "conditions": "Dung dịch nước, điều kiện thường",
+   "observation": "Tạo kết tủa keo trắng Al(OH)₃ và sủi bọt khí CO₂ do thủy phân hoàn toàn.",
+   "sourceUrls": [
+    "https://www.colorado.edu/lab/lecture-demo-manual/e760-acid-base-amphoterism-aluminum-hydroxide"
+   ]
+  },
+  {
+   "id": "copper-chloride",
+   "title": "Đổi màu phức đồng–clorua",
+   "equation": "[Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O",
+   "conditions": "Clorua đủ đậm đặc; pha loãng làm màu trở về xanh lam",
+   "observation": "Xanh lam → xanh lục/vàng lục. Chỉ màu minh họa, không phải định lượng cân bằng.",
+   "sourceUrls": [
+    "https://chem.washington.edu/lecture-demos/copper-complexes"
+   ]
+  },
+  {
+   "id": "ferric-carbonate",
+   "title": "Sắt(III) và cacbonat – thủy phân",
+   "equation": "2Fe³⁺ + 3CO₃²⁻ + 3H₂O → 2Fe(OH)₃↓ + 3CO₂↑",
+   "conditions": "Dung dịch nước; rút gọn thủy phân",
+   "observation": "Tạo kết tủa sắt(III) hiđroxit nâu đỏ, sủi bọt khí CO₂; không tạo muối Fe₂(CO₃)₃ bền.",
+   "sourceUrls": [
+    "https://www2.chem.wisc.edu/deptfiles/genchem/lab/ccaold/main/fe3x/page1.htm"
+   ]
+  },
+  {
+   "id": "crystal-kno3Crystal",
+   "title": "Kết tinh / hòa tan KNO₃",
+   "equation": "K⁺ + NO₃⁻ ⇌ KNO₃(s)",
+   "conditions": "Một muối trong nước, 0–100 °C. Nội suy bảng g/100 g nước; 1 mL dung môi ≈ 1 g nước trong mô hình.",
+   "observation": "Hạ nhiệt hoặc giảm lượng nước có thể tạo tinh thể; thêm nước hoặc đun ấm có thể hòa tan lại. Chưa tính tạo mầm, hydrat và hỗn hợp nhiều muối.",
+   "sourceUrls": [
+    "https://intranetua.uantof.cl/salitre/Nitrato%20K.pdf"
+   ]
+  },
+  {
+   "id": "crystal-naclCrystal",
+   "title": "Kết tinh / hòa tan NaCl",
+   "equation": "Na⁺ + Cl⁻ ⇌ NaCl(s)",
+   "conditions": "Một muối trong nước, 0–100 °C. Nội suy bảng g/100 g nước; 1 mL dung môi ≈ 1 g nước trong mô hình.",
+   "observation": "Hạ nhiệt hoặc giảm lượng nước có thể tạo tinh thể; thêm nước hoặc đun ấm có thể hòa tan lại. Chưa tính tạo mầm, hydrat và hỗn hợp nhiều muối.",
+   "sourceUrls": [
+    "https://pubs.acs.org/doi/10.1021/acs.jced.0c00402"
+   ]
+  }
+ ]
+}

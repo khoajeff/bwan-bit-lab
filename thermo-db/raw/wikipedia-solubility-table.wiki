@@ -1,0 +1,1704 @@
+{{Short description|Variation of solubility of assorted substances}}
+{{see also|Solubility chart}}
+The tables below provides information on the variation of [[solubility]] of different substances (mostly [[inorganic compound]]s) in [[water]] with [[temperature]], at one [[Atmosphere (unit)|atmosphere]] [[pressure]]. Units of solubility are given in [[gram]]s of substance per 100 [[millilitre]]s of water (g/100 ml), unless shown otherwise. The substances are listed in Latin alphabetical order.
+
+== Tables ==
+
+{{Compact TOC|d=[[#D and E|D and E]]|e=|f=[[#F and G|F and G]]|g=|j=|k=|n=[[#N and O|N and O]]|o=|q=|u=[[#U, V, and X|U, V, and X]]|v=|w=|x=|nobreak=yes|refs=yes|extlinks=yes}}
+
+=== A ===
+{{sticky header}}
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+|+ {{sro|Solubility tables}}
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 15&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Actinium(III) hydroxide]]||[[Actinium hydroxide|{{chem2|Ac(OH)3}}]]|| || || ||0.0021|| || || || || || || ||
+|-
+|[[Aluminium chloride]]||[[Aluminum chloride|{{chem2|AlCl3}}]]|| 43.9||44.9|| ||45.8||46.6||47.3|| || 48.1|| || 48.6|| || 49.0 
+|-
+|[[Aluminium fluoride]]||[[Aluminium fluoride|{{chem2|AlF3}}]]|| 0.57|| 0.56 || || 0.67 || 0.78 || 0.91 || || 1.1 || || 1.32 || || 1.72
+|-
+|[[Aluminium hydroxide]]||[[Aluminium hydroxide|{{chem2|Al(OH)3}}]]|| || || || 2.262×10<sup>−8</sup>|||| || || || || || || 
+|-
+|[[Aluminium nitrate]]||[[Aluminium nitrate|{{chem2|Al(NO3)3}}]]||60|| 66.7|| ||73.9||81.8||88.7||96.0 || 106|| 120|| 132||153||160
+|-
+|[[Aluminium perchlorate]]||[[Aluminium perchlorate|{{chem2|Al(ClO4)3}}]]||122||128|| ||133|| || || || || || || ||
+|-
+|[[Aluminium sulfate]]||[[Aluminium sulfate|{{chem2|Al2(SO4)3}}]]||31.2||33.5|| ||36.4||40.4||45.8||52.2||59.2||66.2 ||73||80.8||89.0
+|-
+|[[Ammonia]] (ml/l)||[[Ammonia|{{chem2|NH3}}]]||1176||900|| ||702||565||428||333||252||188||138||100||88
+|-
+|[[Ammonium acetate]]||[[Ammonium acetate|{{chem2|NH4C2H3O2}}]]||102|||| ||143||||204||||311||||533||||
+|-
+|[[Ammonium azide]]||[[Ammonium azide|{{chem2|NH4N3}}]]||16|| || ||25.3|| || 37.1|| || || || || ||
+|-
+|[[Ammonium benzoate]]||[[Ammonium benzoate|{{chem2|NH4C7H5O2}}]]|| ||19.6|| ||21.3|| || || || || || || ||83
+|-
+|[[Ammonium bicarbonate]]||[[Ammonium bicarbonate|{{chem2|NH4HCO3}}]]||11.9||16.1|| ||21.7||28.4||36.6|| || 59.2|| ||109||[[Chemical decomposition|dec]]||
+|-
+|[[Ammonium bromide]]||[[Ammonium bromide|{{chem2|NH4Br}}]]||60.6||68.1|| ||76.4||83.2||91.2||99.2||108||117||125||135||145
+|-
+|[[Ammonium carbonate|Ammonium carbonate monohydrate]]||[[Ammonium carbonate|{{chem2|(NH4)2CO3*H2O}}]]||55.8|| || ||100|| || || ||[[Chemical decomposition|dec]]|| || || ||
+|-
+|[[Ammonium chlorate]]||[[Ammonium chlorate|{{chem2|NH4ClO3}}]]|| || || ||28.7|| || || || || || || ||
+|-
+|[[Ammonium chloride]]||[[Ammonium chloride|{{chem2|NH4Cl}}]]||29.4||33.2|| ||37.2||41.4||45.8||50.4||55.3||60.2 ||65.6||71.2||77.3
+|-
+|[[Ammonium hexachloroplatinate]]||[[Ammonium hexachloroplatinate|{{chem2|(NH4)2PtCl6}}]]||0.289||0.374|| ||0.499||0.637||0.815|| ||1.44|| ||2.16||2.61||3.36
+|-
+|[[Ammonium chromate]]||[[Ammonium chromate|{{chem2|(NH4)2CrO4}}]]||25||29.2|| ||34||39.3||45.3||51.9||59.0||71.2||76.1|| ||
+|-
+|[[Ammonium dichromate]]||[[Ammonium dichromate|{{chem2|(NH4)2Cr2O7}}]]||18.2||25.5|| ||35.6||46.5||58.5||71.4||86.0|| ||115|| ||156
+|-
+|[[Ammonium dihydrogen arsenate]]||[[Ammonium dihydrogen arsenate|{{chem2|NH4H2AsO4}}]]||33.7|||| ||48.7||||63.8||||83||||107||122||
+|-
+|[[Ammonium dihydrogen phosphate]]||[[Ammonium dihydrogen phosphate|{{chem2|NH4H2PO4}}]]|| 22.7||29.5|| ||37.4||46.4||56.7||69.0||82.5||98.6||118.3||142.8||173.2
+|-
+|[[Ammonium fluoride]]||[[Ammonium fluoride|{{chem2|NH4F}}]]||71.5||76.1||||80.8||86.2||91.57||97.2||103.7||110.5||117.9||||
+|-
+|[[Ammonium fluorosilicate]]||[[Ammonium fluorosilicate|{{chem2|(NH4)2SiF6}}]]||12.28||16.41|| ||18.6||25.0||31.6||35.4||40.4||44.9||48.1(75&nbsp;°C)||||61.0
+|-
+|[[Ammonium formate]]||[[Ammonium formate|{{chem2|NH4HCO2}}]]||102|||| ||143||||204||||311||||533||||
+|-
+|[[Diammonium phosphate|Ammonium hydrogen phosphate]]||[[Diammonium phosphate|{{chem2|(NH4)2HPO4}}]]||42.9||62.9|| ||68.9||75.1||81.8||89.2||97.2||106||110||112||121
+|-
+|[[Ammonium bisulfate|Ammonium hydrogen sulfate]]||[[Ammonium bisulfate|{{chem2|NH4HSO4}}]]|||||| ||100||||||||||||||||
+|-
+|[[Ammonium hydrogen tartrate]]||[[Ammonium hydrogen tartrate|{{chem2|NH4HC4H4O6}}]]||||1.88|| ||2.7||||||||||||||||
+|-
+|[[Ammonium iodate]]||[[Ammonium iodate|{{chem2|NH4IO3}}]]||||||2.6 ||||||||||||||||||14.5
+|-
+|[[Ammonium iodide]]||[[Ammonium iodide|{{chem2|NH4I}}]]||155||163|| ||172||182||191||200||209||219||229||||250
+|-
+|[[Ammonium nitrate]]||[[Ammonium nitrate|{{chem2|NH4NO3}}]]||118||150|| ||192||242||297||344||421||499||580||740||871
+|-
+|[[Ammonium orthoperiodate]]||[[Ammonium orthoperiodate|{{chem2|(NH4)5IO6}}]]|||||| ||2.7||||||||||||||||
+|-
+|[[Ammonium oxalate]]||[[Ammonium oxalate|{{chem2|(NH4)2C2O4}}]]||2.2||3.21|| ||4.45||6.09||8.18||10.3||14.0||||22.4||27.9||34.7
+|-
+|[[Ammonium perchlorate]]||[[Ammonium perchlorate|{{chem2|NH4ClO4}}]]||11.56||16.4|| ||20.85||||30.58||||39.05||||48.19||||57.01
+|-
+|[[Ammonium permanganate]]||[[Ammonium permanganate|{{chem2|NH4MnO4}}]]||||||8.0 ||||||||||dec||||||||
+|-
+|[[Ammonium perrhenate]]||[[Ammonium perrhenate|{{chem2|NH4ReO4}}]]||2.8||||||6.2||||12.0||||20.7||||32.3||39.1||
+|-
+|[[Ammonium phosphate]]||[[Ammonium phosphate|{{chem2|(NH4)3PO4}}]]||9.40|||| ||20.3||||||37.7||||||||||
+|-
+|[[Ammonium selenate]]||[[Ammonium selenate|{{chem2|(NH4)2SeO4}}]]||96||105|| ||115||126||143||||192||||||||
+|-
+|[[Ammonium sulfate]]||[[Ammonium sulfate|{{chem2|(NH4)2SO4}}]]||70.6||73|| ||75.4||78.1||81.2||84.3||87.4||||94.1||||103
+|-
+|[[Ammonium aluminium sulfate|Ammonium aluminium sulfate dodecahydrate]]||[[Ammonium aluminium sulfate|{{chem2|NH4Al(SO4)2*12H2O}}]]||2.4||5.0|| ||7.4||10.5||14.6||19.6||26.7||37.7||53.9||98.2||121
+|-
+|[[Ammonium sulfite]]||[[Ammonium sulfite|{{chem2|(NH4)2SO3}}]]||47.9||54|| ||60.8||68.8||78.4||||104||||144||150||153
+|-
+|[[Ammonium tartrate]]||[[Ammonium tartrate|{{chem2|(NH4)2C4H4O6}}]]||45||55|| ||63||70.5||76.5||||86.9||||||||
+|-
+|[[Ammonium thiocyanate]]||[[Ammonium thiocyanate|{{chem2|NH4SCN}}]]||120||144|| ||170||208||234||235||346||||||||
+|-
+|[[Ammonium thiosulfate]]||[[Ammonium thiosulfate|{{chem2|(NH4)2S2O3}}]]|||||| ||173||||205||||||||269||||
+|-
+|[[Ammonium metavanadate|Ammonium vanadate]]||[[Ammonium metavanadate|{{chem2|NH4VO3}}]]|||||| ||0.48||0.84||1.32||1.78||2.42||3.05||||||7.0
+|-
+|[[Aniline]]||[[Aniline|{{chem2|C6H7N}}]]|||||| ||3.6||||||||||||||||
+|-
+|[[Antimony trifluoride]]||[[Antimony trifluoride|{{chem2|SbF3}}]]||385|||| ||444||562||[[hydrolysis|dec]]||||||||||||
+|-
+|[[Stibnite|Antimony sulfide]]||[[Stibnite|{{chem2|Sb2S3}}]]|||||| ||1.8×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Antimony trichloride]]||[[Antimony trichloride|{{chem2|SbCl3}}]]||602||||||910||1090||1370||1917||4531||[[hydrolysis|dec]]||||||
+|-
+|[[Argon]] (Unit:ml/ml)||[[Argon|Ar]]||0.056||0.0405|| ||0.0336||0.0288||0.0252||0.0223||||||||||
+|-
+|[[Arsenic pentasulfide]]||[[Arsenic pentasulfide|{{chem2|As2S5}}]]||0.0014|||| ||||||||||||||||||
+|-
+|[[Arsenic pentoxide]]||[[Arsenic pentoxide|{{chem2|As2O5}}]]||59.5||62.1|| ||65.8||70.6||71.2||||73.0||||75.1||||76.7
+|-
+|[[Arsenic trisulfide|Arsenious sulfide]]||[[Arsenic trisulfide|{{chem2|As2S3}}]]|||||| ||0.0004||||||||||||||||
+|-
+|[[Arsenic trioxide]]||[[Arsenic trioxide|{{chem2|As2O3}}]]||1.21||1.58|| ||1.80||||2.93||3.43||4.44||5.37||5.89||6.55||9
+|-
+|[[Arsine]] (Unit:ml/ml)||[[Arsine|{{chem2|AsH3}}]]|||||| ||0.2||||||||||||||||
+|-
+|}
+
+=== B ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Barium acetate]]||[[Barium acetate|{{chem2|Ba(C2H3O2)2}}]]||58.8||62||72||75||78.5||77||75||74||74||||
+|-
+|[[Barium arsenate]]||[[Barium arsenate|{{chem2|Ba3(AsO4)2}}]]||||||2.586×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Barium azide]]||[[Barium azide|{{chem2|Ba(N3)2}}]]||12.5||16.1||17.4|||||||||||24.75||||||
+|-
+|[[Barium bromate|Barium bromate monohydrate]]||[[Barium bromate|{{chem2|Ba(BrO3)2*H2O}}]]||0.29||0.44||0.65||0.95||1.31||1.75||2.27||3.01||3.65||4.45||5.71
+|-
+|[[Barium bromide]]||[[Barium bromide|{{chem2|BaBr2}}]]||98||101||104||109||114||||123||||135||||149
+|-
+|[[Barium carbonate]]||[[Barium carbonate|{{chem2|BaCO3}}]]||||||2.4×10<sup>−3</sup>||||||||||||||||
+|-
+|[[Barium chlorate]]||[[Barium chlorate|{{chem2|Ba(ClO3)2}}]]||20.3||26.9||33.9||41.6||49.7||||66.7||||84.8||||105
+|-
+|[[Barium chloride]]||[[Barium chloride|{{chem2|BaCl2}}]]||31.2||33.5||35.8||38.1||40.8||||46.2||||52.5||55.8||59.4
+|-
+|[[Barium chlorite]]||[[Barium chlorite|{{chem2|Ba(ClO2)2}}]]||43.9||44.6||45.4||||47.9||||53.8||||66.6||||80.8
+|-
+|[[Barium chromate]]||[[Barium chromate|{{chem2|BaCrO4}}]]||||||2.775×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Barium cyanide]]||[[Barium cyanide|{{chem2|Ba(CN)2}}]]||||||80||||||||||||||||
+|-
+|[[Barium ferrocyanide]]||[[Barium ferrocyanide|{{chem2|Ba2Fe(CN)6}}]]||||||0.009732||||||||||||||||
+|-
+|[[Barium fluoride]]||[[Barium fluoride|{{chem2|BaF2}}]]||||0.159||0.16||0.161||||||||||||||
+|-
+|[[Barium fluorosilicate]]||[[Barium fluorosilicate|{{chem2|BaSiF6}}]]||||||0.028||||||||||||||||
+|-
+|[[Barium formate]]||[[Barium formate|{{chem2|Ba(HCO2)2}}]]||26.2||28||31.9||34||||38.6||||44.2||47.6||51.3||
+|-
+|[[Barium hydrogen phosphate]]||[[Barium hydrogen phosphate|{{chem2|BaHPO4}}]]||||||0.013||||||||||||||||
+|-
+|[[Barium hydrogen phosphite]]||[[Barium hydrogen phosphite|{{chem2|BaHPO3}}]]||||||0.687||||||||||||||||
+|-
+|[[Barium hydroxide|Barium hydroxide octahydrate]]||[[Barium hydroxide|{{chem2|Ba(OH)2*8H2O}}]]||1.67||2.48||3.89||5.59||8.22||11.7||20.9||||101||||
+|-
+|[[Barium iodate]]||[[Barium iodate|{{chem2|Ba(IO3)2}}]]||||||0.035||0.046||0.057||||||||||||0.2
+|-
+|[[Barium iodide]]||[[Barium iodide|{{chem2|BaI2}}]]||182||201||223||250||||||264||||||291||301
+|-
+|[[Barium molybdate]]||[[Barium molybdate|{{chem2|BaMoO4}}]]||||||0.006||||||||||||||||
+|-
+|[[Barium nitrate]]||[[Barium nitrate|{{chem2|Ba(NO3)2}}]]||4.95||6.77||9.02||11.5||14.1||||20.4||||27.2||||34.4
+|-
+|[[Barium nitrite]]||[[Barium nitrite|{{chem2|Ba(NO2)2}}]]||50.3||60||72.8||||102||||151||||222||261||325
+|-
+|[[Barium oxalate|Barium oxalate dihydrate]]||[[Barium oxalate|{{chem2|BaC2O4*2H2O}}]]||||||0.003||||||||||||||||
+|-
+|[[Barium oxide]]||[[Barium oxide|BaO]]||||||3.48|||||||||||||||90.8||
+|-
+|[[Barium perchlorate]]||[[Barium perchlorate|{{chem2|Ba(ClO4)2}}]]||239||||336||||416||||495||||575||||653
+|-
+|[[Barium permanganate]]||[[Barium permanganate|{{chem2|Ba(MnO4)2}}]]||||62.5|||||||||||||||||
+|-
+|[[Barium manganate]]||[[Barium manganate|{{chem2|BaMnO4}}]]||||||0.0036|||||||||||||||||
+|-
+|[[Barium pyrophosphate]]||[[Barium pyrophosphate|{{chem2|Ba2P2O7}}]]||||||0.009||||||||||||||||
+|-
+|[[Barium selenate]]||[[Barium selenate|{{chem2|BaSeO4}}]]||||||0.005||||||||||||||||
+|-
+|[[Barium sulfate]]||[[Barium sulfate|{{chem2|BaSO4}}]]||||||2.448×10<sup>−4</sup>||2.85×10<sup>−4</sup>||||||||||||||
+|-
+|[[Beryllium carbonate]]||[[Beryllium carbonate|{{chem2|BeCO3}}]]||||||0.218|||||||||||||||||
+|-
+|[[Beryllium chloride]]||[[Beryllium chloride|{{chem2|BeCl2}}]]||||42||42||||||||||||||||
+|-
+|[[Beryllium molybdate]]||[[Beryllium molybdate|{{chem2|BeMoO4}}]]||||||3.02||||||||||||||||
+|-
+|[[Beryllium nitrate]]||[[Beryllium nitrate|{{chem2|Be(NO3)2}}]]||97||102||108||113||125||||178||||||||
+|-
+|[[Beryllium oxalate|Beryllium oxalate trihydrate]]||[[Beryllium oxalate|{{chem2|BeC2O4*3H2O}}]]||||||63.5||||||||||||||||
+|-
+|[[Beryllium perchlorate]]||[[Beryllium perchlorate|{{chem2|Be(ClO4)2}}]]||||||147||||||||||||||||
+|-
+|[[Beryllium selenate|Beryllium selenate tetrahydrate]]||[[Beryllium selenate|{{chem2|BeSeO4*4H2O}}]]||||||49||||||||||||||||
+|-
+|[[Beryllium sulfate|Beryllium sulfate tetrahydrate]]||[[Beryllium sulfate|{{chem2|BeSO4*4H2O}}]]||37||37.6||39.1||41.4||45.8||||53.1||||67.2||||82.8
+|-
+|[[Bismuth arsenate]]||[[Bismuth arsenate|{{chem2|BiAsO4}}]]||||||7.298×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Bismuth hydroxide]]||[[Bismuth hydroxide|{{chem2|Bi(OH)3}}]]||||||2.868×10<sup>−7</sup>|||||||||||||||||
+|-
+|[[Bismuth iodide]]||[[Bismuth iodide|{{chem2|BiI3}}]]||||||7.761×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Bismuth phosphate]]||[[Bismuth phosphate|{{chem2|BiPO4}}]]||||||1.096×10<sup>−10</sup>||||||||||||||||
+|-
+|[[Bismuth sulfide]]||[[Bismuth sulfide|{{chem2|Bi2S3}}]]||||||1.561×10<sup>−20</sup>||||||||||||||||
+|-
+|[[Boric acid]]||[[Boric acid|{{chem2|H3BO3}}]]||2.59||3.62||4.95||6.64||8.79||11.45||14.90||18.69||23.61||30.33||37.99
+|-
+|[[Boron trioxide]]||[[Boron trioxide|{{chem2|B2O3}}]]||||||2.2|||||||||||||||||
+|-
+|[[Bromine monochloride]]||[[Bromine monochloride|BrCl]]||||||1.5|||||||||||||||||
+|-
+|}
+
+=== C ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Cadmium arsenate]]||[[Cadmium arsenate|{{chem2|Cd3(AsO4)2}}]]||||||7.091×10<sup>−6</sup>||||||||||||||||
+|-
+|[[Cadmium benzoate]]||[[Cadmium benzoate|{{chem2|Cd(C7H5O2)2}}]]||||||2.81||||||||||||||||
+|-
+|[[Cadmium bromate]]||[[Cadmium bromate|{{chem2|Cd(BrO3)2}}]]||||||125||||||||||||||||
+|-
+|[[Cadmium bromide]]||[[Cadmium bromide|{{chem2|CdBr2}}]]||56.3||75.4||98.8||129||152||||153||||156||||160
+|-
+|[[Cadmium carbonate]]||[[Cadmium carbonate|{{chem2|CdCO3}}]]||||||3.932×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Cadmium chlorate]]||[[Cadmium chlorate|{{chem2|Cd(ClO3)2}}]]||299||308||322||348||376||||455||||||||
+|-
+|[[Cadmium chloride]]||[[Cadmium chloride|{{chem2|CdCl2}}]]||100||135||135||135||135||||136||||140||||147
+|-
+|[[Cadmium cyanide]]||[[Cadmium cyanide|{{chem2|Cd(CN)2}}]]||||||0.022||||||||||||||||
+|-
+|[[Cadmium ferrocyanide]]||[[Cadmium ferrocyanide|{{chem2|Cd2Fe(CN)6}}]]||||||8.736×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Cadmium fluoride]]||[[Cadmium fluoride|{{chem2|CdF2}}]]||||||4||||||||||||||||
+|-
+|[[Cadmium formate]]||[[Cadmium formate|{{chem2|Cd(HCO2)2}}]]||8.3||11.1||14.4||18.6||25.3||||59.5||||80.5||85.2||94.6
+|-
+|[[Cadmium hydroxide]]||[[Cadmium hydroxide|{{chem2|Cd(OH)2}}]]||||||2.697×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Cadmium iodate]]||[[Cadmium iodate|{{chem2|Cd(IO3)2}}]]||||||0.097||||||||||||||||
+|-
+|[[Cadmium iodide]]||[[Cadmium iodide|{{chem2|CdI2}}]]||78.7||||84.7||87.9||92.1||||100||||111||||125
+|-
+|[[Cadmium nitrate]]||[[Cadmium nitrate|{{chem2|Cd(NO3)2}}]]||122||||136||150||194||||310||||713||||
+|-
+|[[Cadmium oxalate]]||[[Cadmium oxalate|{{chem2|CdC2O4*3H2O}}]]||||||0.006046||||||||||||||||
+|-
+|[[Cadmium perchlorate]]||[[Cadmium perchlorate|{{chem2|Cd(ClO4)2}}]]||||180||188||195||203||||221||||243||||272
+|-
+|[[Cadmium phosphate]]||[[Cadmium phosphate|{{chem2|Cd3(PO4)2}}]]||||||6.235×10<sup>−6</sup>||||||||||||||||
+|-
+|[[Cadmium selenate]]||[[Cadmium selenate|{{chem2|CdSeO4}}]]||72.5||68.4||64||58.9||55||||44.2||||32.5||27.2||22
+|-
+|[[Cadmium sulfate]]||[[Cadmium sulfate|{{chem2|CdSO4}}]]||75.4||76||76.6||||78.5||||81.8||||66.7||63.1||60.8
+|-
+|[[Cadmium sulfide]]||[[Cadmium sulfide|CdS]]||||||1.292×10<sup>−12</sup>||||||||||||||||
+|-
+|[[Cadmium tungstate]]||[[Cadmium tungstate|{{chem2|CdWO4}}]]||||||0.04642||||||||||||||||
+|-
+||[[Caesium acetate]]|||[[Caesium acetate|{{chem2|CsC2H3O2}}]]||||||1010||||||||||||||1345.5||
+|-
+|[[Caesium azide]]||[[Caesium azide|{{chem2|CsN3}}]]||||||307||||||||||||||||
+|-
+|[[Caesium bromate]]||[[Caesium bromate|{{chem2|CsBrO3}}]]||2.10||||3.66||4.53||5.3||||||||||||
+|-
+|[[Caesium bromide]]||[[Caesium bromide|CsBr]]||||||108||||||||||||||||
+|-
+|[[Caesium chlorate]]||[[Caesium chlorate|{{chem2|CsClO3}}]]||||3.8||6.2||9.5||13.8||||26.2||||45||58||79
+|-
+|[[Caesium chloride]]||[[Caesium chloride|CsCl]]||146||175||187||197||208||||230||||250||260||271
+|-
+|[[Caesium chromate]]||[[Caesium chromate|{{chem2|Cs2CrO4}}]]||||71.4||||||||||||||||||
+|-
+|[[Caesium fluoride]]||[[Caesium fluoride|CsF]]||||||322||||||||||||||||
+|-
+|[[Caesium fluoroborate]]||[[Caesium fluoroborate|{{chem2|CsBF4}}]]||||||0.818||||||||||||||||
+|-
+|[[Caesium formate]]||[[Caesium formate|{{chem2|CsHCO2}}]]||335||381||450||533|694||||||||||||||
+|-
+|[[Caesium iodate]]||[[Caesium iodate|{{chem2|CsIO3}}]]||||||2.6||||||||||||||||
+|-
+|[[Caesium iodide]]||[[Caesium iodide|CsI]]||44.1||58.5||76.5||96||124||||150||||190||205||
+|-
+|[[Caesium nitrate]]||[[Caesium nitrate|{{chem2|CsNO3}}]]||9.33||14.9||23||33.9||47.2||||83.8||||134||163||197
+|-
+|[[Caesium oxalate]]||[[Caesium oxalate|{{chem2|Cs2C2O4}}]]||||||313||||||||||||||||
+|-
+|[[Caesium perchlorate]]||[[Caesium perchlorate|{{chem2|CsClO4}}]]||0.8||1||1.6||2.6||4||||7.3||||14.4||20.5||30
+|-
+|[[Caesium permanganate]]||[[Caesium permanganate|{{chem2|CsMnO4}}]]||||||0.228||||||||||||||||
+|-
+|[[Caesium phosphate]]||[[Caesium phosphate|{{chem2|Cs3PO4}}]]||||||340|||||||||||||||||
+|-
+|[[Caesium selenate]]||[[Caesium selenate|{{chem2|Cs2SeO4}}]]||||244||||||||||||||||||
+|-
+|[[Caesium sulfate]]||[[Caesium sulfate|{{chem2|Cs2SO4}}]]||167||173||179||184||190||||200||||210||215||200
+|-
+|[[Calcium acetate]]||[[Calcium acetate|{{chem2|Ca(C2H3O2)2}}]]||37.4||36||34.7||33.8||33.2||||32.7||||33.5||31.1||29.7
+|-
+|[[Calcium arsenate]]||[[Calcium arsenate|{{chem2|Ca3(AsO4)2}}]]||||||0.003629||||||||||||||||
+|-
+|[[Calcium azide]]||[[Calcium azide|{{chem2|Ca(N3)2}}]]||||||45||||||||||||||||
+|-
+|[[Calcium benzoate]]||[[Calcium benzoate|{{chem2|Ca(C7H5O2)2*3H2O}}]]||2.32||2.45||2.72||3.02||3.42||||4.71||||6.87||8.55||8.7
+|-
+|[[Calcium bicarbonate]]||[[Calcium bicarbonate|{{chem2|Ca(HCO3)2}}]]||16.1||||16.6||||17.1||||17.5||||17.9||||18.4
+|-
+|[[Calcium bromate]]||[[Calcium bromate|{{chem2|Ca(BrO3)2}}]]||||||230||||||||||||||||
+|-
+|[[Calcium bromide]]||[[Calcium bromide|{{chem2|CaBr2}}]]||125||132||143||||213||||278||||295||||312
+|-
+|[[Calcium carbonate|Calcium carbonate (Aragonite)]]||[[Aragonite|{{chem2|CaCO3}}-Aragonite]]||||||7.753×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Calcium carbonate|Calcium carbonate (Calcite)]]||[[Calcite|{{chem2|CaCO3}}-Calcite]]||||||6.17×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Calcium chlorate]]||[[Calcium chlorate|{{chem2|Ca(ClO3)2}}]]||||||209||||||||||||||||
+|-
+|[[Calcium chloride]]||[[Calcium chloride|{{chem2|CaCl2}}]]||59.5||64.7||74.5||100||128||||137||||147||154||159
+|-
+|[[Calcium chromate]]||[[Calcium chromate|{{chem2|CaCrO4}}]]||4.5||||2.25||1.83||1.49||||0.83||||||||
+|-
+|[[Calcium citrate]]||[[Calcium citrate|{{chem2|Ca3(C6H5O7)2}}]]||||||0.095 '''(25&nbsp;°C)'''|||||||||||||||||
+|-
+|[[Monocalcium phosphate]]||[[Monocalcium phosphate|{{chem2|Ca(H2PO4)2}}]]||||||1.8||||||||||||||||
+|-
+|[[Calcium fluoride]]||[[Calcium fluoride|{{chem2|CaF2}}]]||0.008575||||||||||||||||||||
+|-
+|[[Calcium fluorosilicate]]||[[Calcium fluorosilicate|{{chem2|CaSiF6}}]]||||||0.518||||||||||||||||
+|-
+|[[Calcium formate]]||[[Calcium formate|{{chem2|Ca(HCO2)2}}]]||16.1||||16.6||||17.1||||17.5||||17.9||||18.4
+|-
+|[[Dicalcium phosphate]]||[[Dicalcium phosphate|{{chem2|CaHPO4}}]]||||||0.004303||||||||||||||||
+|-
+|[[Calcium hydroxide]]||[[Calcium hydroxide|{{chem2|Ca(OH)2}}]]||0.189||0.182||0.173||0.16||0.141||||0.121||||0.086||0.076||0.068
+
+|-
+|[[Calcium iodate]]||[[Calcium iodate|{{chem2|Ca(IO3)2}}]]||0.09||||0.24||0.38||0.52||||0.65||||0.66||0.67||0.67
+|-
+|[[Calcium iodide]]||[[Calcium iodide|{{chem2|CaI2}}]]||64.6||||66||67.6||70.8||||74||||78||||81
+|-
+|[[Calcium molybdate]]||[[Calcium molybdate|{{chem2|CaMoO4}}]]||||||0.004099||||||||||||||||
+|-
+|[[Calcium nitrate]]||[[Calcium nitrate|{{chem2|Ca(NO3)2}}]]||||||121.2||||||||||||||||
+|-
+|[[Calcium nitrate]]||[[Calcium nitrate|{{chem2|Ca(NO3)2*4H2O}}]]||102||115||129||152||191||||||||358||||363
+|-
+|[[Calcium nitrite]]||[[Calcium nitrite|{{chem2|Ca(NO2)2*4H2O}}]]||63.9||||84.5||104||||||134||||151||166||178
+|-
+|[[Calcium oxalate]]||[[Calcium oxalate|{{chem2|CaC2O4}}]]||||||6.7×10<sup>−4</sup>|||||||||||||||0.0014||
+|-
+|[[Calcium oxide]]||[[Calcium oxide|CaO]]||||||||||||||||||||||5.7
+|-
+|[[Calcium perchlorate]]||[[Calcium perchlorate|{{chem2|Ca(ClO4)2}}]]||||||188||||||||||||||||
+|-
+|[[Calcium permanganate]]||[[Calcium permanganate|{{chem2|Ca(MnO4)2}}]]||||||338||||||||||||||||
+|-
+|[[Calcium phosphate]]||[[Calcium phosphate|{{chem2|Ca3(PO4)2}}]]||||||0.002||||||||||||||||
+|-
+|[[Calcium selenate]]||[[Calcium selenate|{{chem2|CaSeO4*2H2O}}]]||9.73||9.77||9.22||8.79||7.14||||||||||||
+|-
+|[[Calcium sulfate]]||[[Calcium sulfate|{{chem2|CaSO4*2H2O}}]]||0.223||0.244||0.255||0.264||0.265||||0.244||||0.234||||0.205
+|-
+|[[Calcium tungstate]]||[[Calcium tungstate|{{chem2|CaWO4}}]]||||||0.002387||||||||||||||||
+|-
+|[[Carbon dioxide]]||[[Carbon dioxide|{{chem2|CO2}}]]||||||0.1782||||||||||||||||
+|-
+|[[Carbon monoxide]]||[[Carbon monoxide|CO]]||||||0.0026||||||||||||||||
+|-
+|[[Cerium(III) acetate]]||[[Cerium(III) acetate|{{chem2|Ce(C2H3O2)3}}]]||||||0.35<ref>{{Cite web|url=https://www.gelest.com/wp-content/uploads/product_msds/CXCE010-msds.pdf|title=Cerium (III) Acetate|access-date=2019-09-28}}</ref>||||||||||||||||
+|-
+|[[Cerium(III) chloride]]||[[Cerium(III) chloride|{{chem2|CeCl3}}]]||||||100||||||||||||||||
+|-
+|[[Cerium(III) hydroxide]]||[[Cerium(III) hydroxide|{{chem2|Ce(OH)3}}]]||||||9.43×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Cerium(III) iodate]]||[[Cerium(III) iodate|{{chem2|Ce(IO3)3}}]]||||||0.123||||||||||||||||
+|-
+|[[Cerium(III) nitrate]]||[[Cerium(III) nitrate|{{chem2|Ce(NO3)3}}]]||||||234||||||||||||||||
+|-
+|[[Cerium(III) phosphate]]||[[Cerium(III) phosphate|{{chem2|CePO4}}]]||||||7.434×10<sup>−11</sup>||||||||||||||||
+|-
+|[[Cerium(III) selenate]]||[[Cerium(III) selenate|{{chem2|Ce2(SeO4)3}}]]||39.5||37.2||35.2||33.2||32.6||||13.7||||4.6||||
+|-
+|[[Cerium(III) sulfate]]||[[Cerium(III) sulfate|{{chem2|Ce2(SO4)3*2H2O}}]]||21.4||||9.84||7.24||5.63||||3.87||||||||
+|-
+|[[Cerium(IV) hydroxide]]||[[Cerium(IV) hydroxide|{{chem2|Ce(OH)4}}]]||||||1.981×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Chromium(III) nitrate]]||[[Chromium(III) nitrate|{{chem2|Cr(NO3)3}}]]||108||124||130||152||||||||||||||
+|-
+|[[Chromium(III) perchlorate]]||[[Chromium(III) perchlorate|{{chem2|Cr(ClO4)3}}]]||104||123||130||||||||||||||||
+|-
+|[[Chromium(III) sulfate]]||[[Chromium(III) sulfate|{{chem2|Cr2(SO4)3*18H2O}}]]||||||220||||||||||||||||
+|-
+|[[Chromium(VI) oxide]]||[[Chromium(VI) oxide|{{chem2|CrO3}}]]||61.7||||63||||||||||||||67||
+|-
+|[[Citric acid]]||[[Citric acid|{{chem2|C6H8O7}}]]||||54||59.2||64.3||68.6||70.9||73.5||76.2||78.8||81.4||84
+|-
+|[[Cobalt(II) bromate]]||[[Cobalt(II) bromate|{{chem2|Co(BrO3)2*6H2O}}]]||||||45.5||||||||||||||||
+|-
+|[[Cobalt(II) bromide]]||[[Cobalt(II) bromide|{{chem2|CoBr2}}]]||91.9||||112||128||163||||227||||241||||257
+|-
+|[[Cobalt(II) chlorate]]||[[Cobalt(II) chlorate|{{chem2|Co(ClO3)2}}]]||135||162||180||195||214||||316||||||||
+|-
+|[[Cobalt(II) chloride]]||[[Cobalt(II) chloride|{{chem2|CoCl2}}]]||43.5||47.7||52.9||59.7||69.5||||93.8||||97.6||101||106
+|-
+|[[Cobalt(II) fluoride]]||[[Cobalt(II) fluoride|{{chem2|CoF2}}]]||||||1.36||||||||||||||||
+|-
+|[[Cobalt(II) fluorosilicate]]||[[Cobalt(II) fluorosilicate|{{chem2|CoSiF6*6H2O}}]]||||||118||||||||||||||||
+|-
+|[[Cobalt(II) iodate]]||[[Cobalt(II) iodate|{{chem2|Co(IO3)2*2H2O}}]]||||||1.02||0.9||0.88||||0.82||||0.73||||0.7
+|-
+|[[Cobalt(II) iodide]]||[[Cobalt(II) iodide|{{chem2|CoI2}}]]||||||203||||||||||||||||
+|-
+|[[Cobalt(II) nitrate]]||[[Cobalt(II) nitrate|{{chem2|Co(NO3)2}}]]||84||89.6||97.4||111||125||||174||||204||300||
+|-
+|[[Cobalt(II) nitrite]]||[[Cobalt(II) nitrite|{{chem2|Co(NO2)2}}]]||0.076||0.24||0.4||0.61||0.85||||||||||||
+|-
+|[[Cobalt oxalate]]||[[Cobalt oxalate|{{chem2|CoC2O4*2H2O}}]]||||||2.6972×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Cobalt(II) perchlorate]]||[[Cobalt(II) perchlorate|{{chem2|Co(ClO4)2}}]]||||||104||||||||||||||||
+|-
+|[[Cobalt(II) sulfate]]||[[Cobalt(II) sulfate|{{chem2|CoSO4}}]]||25.5||30.5||36.1||42||48.8||||55||||53.8||45.3||38.9
+|-
+|[[Copper(I) chloride]]||[[Copper(I) chloride|CuCl]]||||||0.0099||||||||||||||||
+|-
+|[[Copper(I) cyanide]]||[[Copper(I) cyanide|CuCN]]||||||1.602×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Copper(I) hydroxide]]||[[Copper(I) hydroxide|CuOH]]||||||8.055×10<sup>−7</sup>||||||||||||||||
+|-
+|[[Copper(I) iodide]]||[[Copper(I) iodide|CuI]]||||||0.0042||||||||||||||||
+|-
+|[[Copper(I) sulfide]]||[[Copper(I) sulfide|{{chem2|Cu2S}}]]||||||1.361×10<sup>−15</sup>||||||||||||||||
+|-
+|[[Copper(I) thiocyanate]]||[[Copper(I) thiocyanate|CuSCN]]||||||8.427×10<sup>−7</sup>||||||||||||||||
+|-
+|[[Copper(II) bromide]]||[[Copper(II) bromide|{{chem2|CuBr2}}]]||107||116||126||128||131||||||||||||
+|-
+|[[Copper(II) carbonate]]||[[Copper(II) carbonate|{{chem2|CuCO3}}]]||||||1.462×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Copper(II) chlorate]]||[[Copper(II) chlorate|{{chem2|Cu(ClO3)2}}]]||||||242||||||||||||||||
+|-
+|[[Copper(II) chloride]]||[[Copper(II) chloride|{{chem2|CuCl2}}]]||68.6||70.9||73||77.3||87.6||||96.5||||104||108||120
+|-
+|[[Copper(II) chromate]]||[[Copper(II) chromate|{{chem2|CuCrO4}}]]||||||0.03407||||||||||||||||
+|-
+|[[Copper(II) fluoride]]||[[Copper(II) fluoride|{{chem2|CuF2}}]]||||||0.075||||||||||||||||
+|-
+|[[Copper(II) fluorosilicate]]||[[Copper(II) fluorosilicate|{{chem2|CuSiF6}}]]||73.5||76.5||81.6||84.1||91.2||||||||93.2||||
+|-
+|[[Copper(II) formate]]||[[Copper(II) formate|{{chem2|Cu(HCO2)2}}]]||||||12.5||||||||||||||||
+|-
+|[[Copper(II) hydroxide]]||[[Copper(II) hydroxide|{{chem2|Cu(OH)2}}]]||||||1.722×10<sup>−6</sup>||||||||||||||||
+|-
+|[[Copper(II) iodate]]||[[Copper(II) iodate|{{chem2|Cu(IO3)2*2H2O}}]]||||||0.109||||||||||||||||
+|-
+|[[Copper(II) nitrate]]||[[Copper(II) nitrate|{{chem2|Cu(NO3)2}}]]||83.5||100||125||156||163||||182||||208||222||247
+|-
+|[[Copper oxalate]]||[[Copper oxalate|{{chem2|CuC2O4*2H2O}}]]||||||2.1627×10<sup>−10</sup>||||||||||||||||
+|-
+|[[Copper(II) perchlorate]]||[[Copper(II) perchlorate|{{chem2|Cu(ClO4)2}}]]||||||||146||||||||||||||
+|-
+|[[Copper(II) selenate]]||[[Copper(II) selenate|{{chem2|CuSeO4}}]]||12||14.5||17.5||21||25.2||||36.5||||53.7||||
+|-
+|[[Copper(II) selenite]]||[[Copper(II) selenite|{{chem2|CuSeO3}}]]||||||0.002761||||||||||||||||
+|-
+|[[Copper(II) sulfate]]||[[Copper(II) sulfate|{{chem2|CuSO4*5H2O}}]]||23.1||27.5||32||37.8||44.6||||61.8||||83.8||||114
+|-
+|[[Copper(II) sulfide]]||[[Copper(II) sulfide|CuS]]||||||2.41×10<sup>−17</sup>||||||||||||||||
+|-
+|}
+
+=== D and E ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Dysprosium(III) chromate]]||[[Dysprosium(III) chromate|{{chem2|Dy2(CrO4)3*10H2O}}]]||||||0.663||||||||||||||||
+|-
+|[[Dysprosium(III) sulfate]]||[[Dysprosium(III) sulfate|{{chem2|Dy2(SO4)3*8H2O}}]]||||||4.83||||||||||||||||
+|-
+|[[Erbium(III) hydroxide]]||[[Erbium(III) hydroxide|{{chem2|Er(OH)3}}]]||||||1.363×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Erbium(III) sulfate]]||[[Erbium(III) sulfate|{{chem2|Er2(SO4)3}}]]||||||13.79||||||||||||||||
+|-
+|[[Erbium(III) sulfate]]||[[Erbium(III) sulfate|{{chem2|Er2(SO4)3*8H2O}}]]||||||16.00||||6.53||||||||||||
+|-
+|[[Europium(III) hydroxide]]||[[Europium(III) hydroxide|{{chem2|Eu(OH)3}}]]||||||1.538×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Europium(III) sulfate]]||[[Europium(III) sulfate|{{chem2|Eu2(SO4)3*8H2O}}]]||||||2.56||||||||||||||||
+|-
+|}
+
+=== F and G ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Ferrous ammonium sulfate]]||[[Iron(II) ammonium sulfate|{{chem2|(NH4)2Fe(SO4)2*6H2O}}]]|| || ||26.9|| || || || || ||73|| || 
+|-
+|[[Fructose]]||[[Fructose|{{chem2|C6H12O6}}]]||||||375.0||||538.0||||||||||||
+|-
+|[[Gadolinium(III) acetate]]||[[Gadolinium(III) acetate|{{chem2|Gd(C2H3O2)3*4H2O}}]]||||||11.6||||||||||||||||
+|-
+|[[Gadolinium(III) bicarbonate]]||[[Gadolinium(III) bicarbonate|{{chem2|Gd(HCO3)3}}]]||||||5.61||||||||||||||||
+|-
+|[[Gadolinium(III) bromate]]||[[Gadolinium(III) bromate|{{chem2|Gd(BrO3)3*9H2O}}]]||50.2||70.1||95.6||126||166||||||||||||
+|-
+|[[Gadolinium(III) hydroxide]]||[[Gadolinium(III) hydroxide|{{chem2|Gd(OH)3}}]]||||||1.882×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Gadolinium(III) sulfate]]||[[Gadolinium(III) sulfate|{{chem2|Gd2(SO4)3}}]]||3.98||3.3||2.6||2.32||||||||||||||
+|-
+|[[Galactose|D-Galactose]]||[[Galactose|{{chem2|C6H12O6}}]]||||||10.3||||||||||||||||68.3
+|-
+|[[Gallium chloride]]||[[Gallium chloride|{{chem2|GaCl3}}]]||||||180||||||||||||||||
+|-
+|[[Gallium hydroxide]]||[[Gallium hydroxide|{{chem2|Ga(OH)3}}]]||||||8.616×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Gallium oxalate]]||[[Gallium oxalate|{{chem2|Ga2(C2O4)3*4H2O}}]]||||||0.4||||||||||||||||
+|-
+|[[Gallium selenate]]||[[Gallium selenate|{{chem2|Ga2(SeO4)3*16H2O}}]]||||||18.1||||||||||||||||
+|-
+|[[Glucose|D-Glucose]]||[[Glucose|{{chem2|C6H12O6}}]]||||||90||||||||||||||||
+|-
+|[[Gold(III) chloride]]||[[Chlorauric acid|{{chem2|AuCl3}}]]||||||68||||||||||||||||
+|-
+<!-- |[[Gold(III) iodide]]||[[Gold(III) iodide|{{chem2|AuI3}}]]||||||1.295×10<sup>−10</sup>||||||||||||||||
+|- -->
+|[[Gold(V) oxalate]]||[[Gold(V) oxalate|{{chem2|Au2(C2O4)5}}]]||||||0.258||||||||||||||||
+|-
+|}
+
+=== H ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Hafnium(III) hydroxide]]||[[Hafnium(III) hydroxide|{{chem2|Hf(OH)3}}]]||||||4.503×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Hafnium(IV) hydroxide]]||[[Hafnium(IV) hydroxide|{{chem2|Hf(OH)4}}]]||||||4.503×10<sup>−6</sup>||||||||||||||||
+|-
+|[[Helium]]||[[Helium|He]]||||||0.6||||||||||||||||
+|-
+|[[Holmium(III) hydroxide]]||[[Holmium(III) hydroxide|{{chem2|Ho(OH)3}}]]||||||2.519×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Holmium(III) sulfate]]||[[Holmium(III) sulfate|{{chem2|Ho2(SO4)3*8H2O}}]]||||||8.18||6.1||4.52||||||||||||
+|-
+|[[Hydrogen chloride]]||[[Hydrogen chloride|HCl]]||81||75||70||65.5||61||57.5||53||50||47||43||40
+|-
+|[[Hydrogen sulfide]]||[[Hydrogen sulfide|{{chem2|H2S}}]]||||||0.33||||||||||||||||
+|-
+|}
+
+=== I ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Indium(III) bromide]]||[[Indium(III) bromide|{{chem2|InBr3}}]]||||||571||||||||||||||||
+|-
+|[[Indium(III) chloride]]||[[Indium(III) chloride|{{chem2|InCl3}}]]||||210||212||||||||||||||||
+|-
+|[[Indium(III) fluoride]]||[[Indium(III) fluoride|{{chem2|InF3}}]]||||||11.2||||||||||||||||
+|-
+|[[Indium(III) hydroxide]]||[[Indium(III) hydroxide|{{chem2|In(OH)3}}]]||||||3.645×10<sup>−8</sup>||||||||||||||||
+|-
+|[[Indium(III) iodate]]||[[Indium(III) iodate|{{chem2|In(IO3)3}}]]||||||0.067||||||||||||||||
+|-
+|[[Indium(III) sulfide]]||[[Indium(III) sulfide|{{chem2|In2S3}}]]||||||2.867×10<sup>−14</sup>||||||||||||||||
+|-
+|[[Iron(II) bromide]]||[[Iron(II) bromide|{{chem2|FeBr2}}]]||101||109||117||124||133||||144||||168||176||184
+|-
+|[[Iron(II) carbonate]]||[[Iron(II) carbonate|{{chem2|FeCO3}}]]||||||6.554×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Iron(II) chloride]]||[[Iron(II) chloride|{{chem2|FeCl2}}]]||49.7||59||62.5||66.7||70||||78.3||||88.7||92.3||94.9
+|-
+|[[Iron(II) fluorosilicate]]||[[Iron(II) fluorosilicate|{{chem2|FeSiF6*6H2O}}]]||72.1||74.4||||77||||||84||||88||||100
+|-
+|[[Iron(II) hydroxide]]||[[Iron(II) hydroxide|{{chem2|Fe(OH)2}}]]||||||5.255×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Iron(II) nitrate]]||[[Iron(II) nitrate|{{chem2|Fe(NO3)2*6H2O}}]]||113||134||||||||||||||||||
+|-
+|[[Iron(II) oxalate]]||[[Iron(II) oxalate|{{chem2|FeC2O4*2H2O}}]]||||||0.008||||||||||||||||
+|-
+|[[Iron(II) perchlorate]]||[[Iron(II) perchlorate|{{chem2|Fe(ClO4)2*6H2O}}]]||||||299|||||||||||||||||
+|-
+|[[Iron(II) sulfate]]||[[Iron(II) sulfate|{{chem2|FeSO4}}]]||||||28.8||||40||48||60||73.3||||101||79.9
+|-
+|[[Iron(III) arsenate]]||[[Iron(III) arsenate|{{chem2|FeAsO4}}]]||||||1.47×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Iron(III) chloride]]||[[Iron(III) chloride|{{chem2|FeCl3*6H2O}}]]||74.4||||91.8||107||||||||||||||
+|-
+|[[Iron(III) fluoride]]||[[Iron(III) fluoride|{{chem2|FeF3}}]]||||||0.091||||||||||||||||
+|-
+|[[Iron(III) hydroxide]]||[[Iron(III) hydroxide|{{chem2|Fe(OH)3}}]]||||||2.097×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Iron(III) iodate]]||[[Iron(III) iodate|{{chem2|Fe(IO3)3}}]]||||||0.36||||||||||||||||
+|-
+|[[Iron(III) nitrate]]||[[Iron(III) nitrate|{{chem2|Fe(NO3)3*9H2O}}]]||112||||138||||175||||||||||||
+|-
+|[[Iron(III) perchlorate]]||[[Iron(III) perchlorate|{{chem2|Fe(ClO4)3}}]]||289||||368||422||478||||772||||||||
+|-
+|[[Iron(III) sulfate]]||[[Iron(III) sulfate|{{chem2|Fe2(SO4)3*H2O}}]]||||||25.6||||||||||||||||
+|-
+|}
+
+=== L ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Lactose]]||[[Lactose|{{chem2|C12H22O11}}]]||||||8||||||||||||||||
+|-
+|[[Lanthanum(III) acetate]]||[[Lanthanum(III) acetate|{{chem2|La(C2H3O2)3*H2O}}]]||||||16.9||||||||||||||||
+|-
+|[[Lanthanum(III) bromate]]||[[Lanthanum(III) bromate|{{chem2|La(BrO3)3}}]]||98||120||149||200||||||||||||||
+|-
+|[[Lanthanum(III) carbonate]]||[[Lanthanum(III) carbonate|{{chem2|La2(CO3)3}}]]|||||||0.0000125|||||||||||||||
+|-
+|[[Lanthanum(III) iodate]]||[[Lanthanum(III) iodate|{{chem2|La(IO3)3}}]]||||||0.04575||||||||||||||||
+|-
+|[[Lanthanum(III) molybdate]]||[[Lanthanum(III) molybdate|{{chem2|La2(MoO4)3}}]]||||||0.002473||||||||||||||||
+|-
+|[[Lanthanum(III) nitrate]]||[[Lanthanum(III) nitrate|{{chem2|La(NO3)3}}]]||100||||136||||168||||247||||||||
+|-
+|[[Lanthanum(III) selenate]]||[[Lanthanum(III) selenate|{{chem2|La2(SeO4)3}}]]||50.5||45||45||45||45||||18.5||||5.4||2.2||
+|-
+|[[Lanthanum(III) sulfate]]||[[Lanthanum(III) sulfate|{{chem2|La2(SO4)3}}]]||3||2.72||2.33||1.9||1.67||||1.26||||0.91||0.79||0.69
+|-
+|[[Lanthanum(III) tungstate]]||[[Lanthanum(III) tungstate|{{chem2|La2(WO4)3*3H2O}}]]||||||6.06||||||||||||||||
+|-
+|[[Lead(II) acetate]]||[[Lead(II) acetate|{{chem2|Pb(C2H3O2)2}}]]||19.8||29.5||44.3||69.8||116||||||||||||
+|-
+|[[Lead(II) azide]]||[[Lead(II) azide|{{chem2|Pb(N3)2}}]]||||||0.0249||||||||||||||||
+|-
+|[[Lead(II) bromate]]||[[Lead(II) bromate|{{chem2|Pb(BrO3)2}}]]||||||7.92||||||||||||||||
+|-
+|[[Lead(II) bromide]]||[[Lead(II) bromide|{{chem2|PbBr2}}]]||0.45||0.63||0.973||1.12||1.5||||2.29||||3.32||3.86||4.55
+|-
+|[[Lead(II) carbonate]]||[[Lead(II) carbonate|{{chem2|PbCO3}}]]||||||7.269×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Lead(II) chlorate]]||[[Lead(II) chlorate|{{chem2|Pb(ClO3)2}}]]|||||||144|||||||||||||||
+|-
+|[[Lead(II) chloride]]||[[Lead(II) chloride|{{chem2|PbCl2}}]]||0.67||0.82||1.08||1.2||1.42||||1.94||||2.54||2.88||3.2
+|-
+|[[Lead(II) chromate]]||[[Lead(II) chromate|{{chem2|PbCrO4}}]]||||||1.71×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Lead(II) ferrocyanide]]||[[Lead(II) ferrocyanide|{{chem2|PbFe(CN)6}}]]||||||5.991×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Lead(II) fluoride]]||[[Lead(II) fluoride|{{chem2|PbF2}}]]||||||0.0671||||||||||||||||
+|-
+|[[Lead(II) fluorosilicate]]||[[Lead(II) fluorosilicate|{{chem2|PbSiF6}}]]||190||||222||||||||403||||428||||463
+|-
+|[[Lead(II) hydrogen phosphate]]||[[Lead(II) hydrogen phosphate|{{chem2|PbHPO4}}]]||||||3.457×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Lead(II) hydrogen phosphite]]||[[Lead(II) hydrogen phosphite|{{chem2|PbHPO3}}]]||||||0.02187||||||||||||||||
+|-
+|[[Lead(II) hydroxide]]||[[Lead(II) hydroxide|{{chem2|Pb(OH)2}}]]||||||1.615×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Lead(II) iodate]]||[[Lead(II) iodate|{{chem2|Pb(IO3)2}}]]||||||0.0024||||||||||||||||
+|-
+|[[Lead(II) iodide]]||[[Lead(II) iodide|{{chem2|PbI2}}]]||0.044||0.056||0.076||0.09||0.124||||0.193||||0.294||||0.42
+|-
+|[[Lead(II) molybdate]]||[[Lead(II) molybdate|{{chem2|PbMoO4}}]]||||||1.161×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Lead(II) nitrate]]||[[Lead(II) nitrate|{{chem2|Pb(NO3)2}}]]||37.5||46.2||54.3||63.4||72.1||||91.6||||111||||133
+|-
+|[[Lead(II) oxalate]]||[[Lead(II) oxalate|{{chem2|PbC2O4}}]]||||||6.495×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Lead(II) perchlorate]]||[[Lead(II) perchlorate|{{chem2|Pb(ClO4)2*3H2O}}]]||||||440||||||||||||||||
+|-
+|[[Lead(II) selenate]]||[[Lead(II) selenate|{{chem2|PbSeO4}}]]||||||0.0131||||||||||||||||
+|-
+|[[Lead(II) sulfate]]||[[Lead(II) sulfate|{{chem2|PbSO4}}]]||||||0.00443||||||||||||||||
+|-
+|[[Lead(II) sulfide]]||[[Lead(II) sulfide|PbS]]||||||6.767×10<sup>−13</sup>||||||||||||||||
+|-
+|[[Lead(II) tartrate]]||[[Lead(II) tartrate|{{chem2|PbC4H4O6}}]]||||||0.0025||||||||||||||||
+|-
+|[[Lead(II) thiocyanate]]||[[Lead(II) thiocyanate|{{chem2|Pb(SCN)2}}]]||||||0.553||||||||||||||||
+|-
+|[[Lead(II) thiosulfate]]||[[Lead(II) thiosulfate|{{chem2|PbS2O3}}]]||||||0.0202||||||||||||||||
+|-
+|[[Lead(II) tungstate]]||[[Lead(II) tungstate|{{chem2|PbWO4}}]]||||||0.02838||||||||||||||||
+|-
+|[[Lead(IV) hydroxide]]||{{chem2|Pb(OH)4}}||||||7.229×10<sup>−11</sup>||||||||||||||||
+|-
+|[[Lithium acetate]]||[[Lithium acetate|{{chem2|LiC2H3O2}}]]||31.2||35.1||40.8||50.6||68.6||||||||||||
+|-
+|[[Lithium azide]]||[[Lithium azide|{{chem2|LiN3}}]]||61.3||64.2||67.2||71.2||75.4||||86.6||||||||100
+|-
+|[[Lithium benzoate]]||[[Lithium benzoate|{{chem2|LiC7H5O2}}]]||38.9||41.6||44.7||53.8||||||||||||||
+|-
+|[[Lithium bicarbonate]]||[[Lithium bicarbonate|{{chem2|LiHCO3}}]]||||||5.74||||||||||||||||
+|-
+|[[Lithium bromate]]||[[Lithium bromate|{{chem2|LiBrO3}}]]||154||166||179||198||221||||269||||308||329||355
+|-
+|[[Lithium bromide]]||[[Lithium bromide|LiBr]]||143||147||160||183||211||||223||||245||||266
+|-
+|[[Lithium carbonate]]||[[Lithium carbonate|{{chem2|Li2CO3}}]]||1.54||1.43||1.33||1.26||1.17||||1.01||||0.85||||0.72
+|-
+|[[Lithium chlorate]]||[[Lithium chlorate|{{chem2|LiClO3}}]]||241||283||372||488||604||||777||||||||
+|-
+|[[Lithium chloride]]||[[Lithium chloride|LiCl]]||69.2||74.5||83.5||86.2||89.8||||98.4||||112||121||128
+|-
+|[[Lithium chromate]]||[[Lithium chromate|{{chem2|Li2CrO4*2H2O}}]]||||||142||||||||||||||||
+|-
+|[[Lithium dichromate]]||[[Lithium dichromate|{{chem2|Li2Cr2O7*2H2O}}]]||||||||151||||||||||||||
+|-
+|[[Lithium dihydrogen phosphate]]||[[Lithium dihydrogen phosphate|{{chem2|LiH2PO4}}]]||126||||||||||||||||||||
+|-
+|[[Lithium fluoride]]||[[Lithium fluoride|LiF]]||||||0.127||0.135||||||||||||||
+|-
+|[[Lithium fluorosilicate]]||[[Lithium fluorosilicate|{{chem2|Li2SiF6*2H2O}}]]||||||73||||||||||||||||
+|-
+|[[Lithium formate]]||[[Lithium formate|{{chem2|LiHCO2}}]]||32.3||35.7||39.3||44.1||49.5||||64.7||||92.7||116||138
+|-
+|[[Lithium hydrogen phosphite]]||[[Lithium hydrogen phosphite|{{chem2|Li2HPO3}}]]||4.43||||||9.97||7.61||||7.11||||||||6.03
+|-
+|[[Lithium hydroxide]]||[[Lithium hydroxide|LiOH]]||12.7||12.7||12.8||12.9||13.0||13.3||13.8||||15.3||||17.5
+|-
+|[[Lithium iodide]]||[[Lithium iodide|LiI]]||151||157||165||171||179||||202||||435||440||481
+|-
+|[[Lithium molybdate]]||[[Lithium molybdate|{{chem2|Li2MoO4}}]]||82.6||||79.5||79.5||78||||||||||||73.9
+|-
+|[[Lithium nitrate]]||[[Lithium nitrate|{{chem2|LiNO3}}]]||53.4||60.8||70.1||138||152||||175||||||||
+|-
+|[[Lithium nitrite]]||[[Lithium nitrite|{{chem2|LiNO2}}]]||70.9||82.5||96.8||114||133||||177||||233||272||324
+|-
+|[[Lithium oxalate]]||[[Lithium oxalate|{{chem2|Li2C2O4}}]]||||||8||||||||||||||||
+|-
+|[[Lithium perchlorate]]||[[Lithium perchlorate|{{chem2|LiClO4}}]]||42.7||49||56.1||63.6||72.3||||92.3||||128||151||
+|-
+|[[Lithium permanganate]]||[[Lithium permanganate|{{chem2|LiMnO4}}]]||||||71.4||||||||||||||||
+|-
+|[[Lithium phosphate]]||[[Lithium phosphate|{{chem2|Li3PO4}}]]||||||0.039||||||||||||||||
+|-
+|[[Lithium selenide]]||[[Lithium selenide|{{chem2|Li2Se}}]]||||||57.7||||||||||||||||
+|-
+|[[Lithium selenite]]||[[Lithium selenite|{{chem2|Li2SeO3}}]]||25||23.3||21.5||19.6||17.9||||14.7||||11.9||11.1||9.9
+|-
+|[[Lithium sulfate]]||[[Lithium sulfate|{{chem2|Li2SO4}}]]||36.1||35.5||34.8||34.2||33.7||||32.6||||31.4||30.9||
+|-
+|[[Lithium tartrate]]||[[Lithium tartrate|{{chem2|Li2C4H4O6}}]]||42||31.8||27.1||26.6||27.2||||29.5||||||||
+|-
+|[[Lithium thiocyanate]]||[[Lithium thiocyanate|LiSCN]]||||||114||131||153||||||||||||
+|-
+|[[Lithium vanadate]]||[[Lithium vanadate|{{chem2|LiVO3}}]]||2.5||||4.82||6.28||4.38||||2.67||||||||
+|-
+|[[Lutetium(III) hydroxide]]||[[Lutetium(III) hydroxide|{{chem2|Lu(OH)3}}]]||||||1.164×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Lutetium(III) sulfate]]||[[Lutetium(III) sulfate|{{chem2|Lu2(SO4)3*8H2O}}]]||||||57.9||||||||||||||||
+|-
+|}
+
+=== M ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Magnesium acetate]]||[[Magnesium acetate|{{chem2|Mg(C2H3O2)2}}]]||56.7||59.7||53.4||68.6||75.7||||118||||||||
+|-
+|[[Magnesium benzoate]]||[[Magnesium benzoate|{{chem2|Mg(C7H5O2)2*H2O}}]]||||||||||5||||||||||||
+|-
+|[[Magnesium bromate]]||[[Magnesium bromate|{{chem2|Mg(BrO3)2*6H2O}}]]||||||||||58||||||||||||
+|-
+|[[Magnesium bromide]]||[[Magnesium bromide|{{chem2|MgBr2}}]]||98||99||101||104||106||||112||||||||125
+|-
+|[[Magnesium carbonate]]||[[Magnesium carbonate|{{chem2|MgCO3}}]]||||||0.039||||||||||||||||
+|-
+|[[Magnesium chlorate]]||[[Magnesium chlorate|{{chem2|Mg(ClO3)2}}]]||114||123||135||155||178||||242||||||268||
+|-
+|[[Magnesium chloride]]||[[Magnesium chloride|{{chem2|MgCl2}}]]||52.9||53.6||54.6||55.8||57.5||||61||||66.1||69.5||73.3
+|-
+|[[Magnesium chromate]]||[[Magnesium chromate|{{chem2|MgCrO4*7H2O}}]]||||||137||||||||||||||||
+|-
+|[[Magnesium fluoride]]||[[Magnesium fluoride|{{chem2|MgF2}}]]||||||0.007325||||||||||||||||
+|-
+|[[Magnesium fluorosilicate]]||[[Magnesium fluorosilicate|{{chem2|MgSiF6}}]]||26.3||||30.8||||34.9||||44.4||||||||
+|-
+|[[Magnesium formate]]||[[Magnesium formate|{{chem2|Mg(HCO2)2}}]]||14||14.2||14.4||14.9||15.9||||17.9||||20.5||22.2||22.9
+|-
+|[[Magnesium hydroxide]]||[[Magnesium hydroxide|{{chem2|Mg(OH)2}}]]||||||9.628×10<sup>−4</sup>||||||||||||||||0.004
+|-
+|[[Magnesium iodate]]||[[Magnesium iodate|{{chem2|Mg(IO3)2}}]]||||7.2||8.6||10||11.7||||15.2||||15.5||15.6||
+|-
+|[[Magnesium iodide]]||[[Magnesium iodide|{{chem2|MgI2}}]]||120||||140||||173||||||||186||||
+|-
+|[[Magnesium molybdate]]||[[Magnesium molybdate|{{chem2|MgMoO4}}]]||||||13.7||||||||||||||||
+|-
+|[[Magnesium nitrate]]||[[Magnesium nitrate|{{chem2|Mg(NO3)2}}]]||62.1||66||69.5||73.6||78.9||||78.9||||91.6||106||
+|-
+|[[Magnesium oxalate]]||[[Magnesium oxalate|{{chem2|MgC2O4}}]]||||||0.104||||||||||||||||
+|-
+|[[Magnesium oxide]]||[[Magnesium oxide|MgO]]||||||0.009||||||||||||||||
+|-
+|[[Magnesium perchlorate]]||[[Magnesium perchlorate|{{chem2|Mg(ClO4)2}}]]||||||49.6||||||||||||||||
+|-
+|[[Magnesium phosphate]]||[[Magnesium phosphate|{{chem2|Mg3(PO4)2}}]]||||||2.588×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Magnesium selenate]]||[[Magnesium selenate|{{chem2|MgSeO4}}]]||20||30.4||38.3||44.3||48.6||||55.8||||||||
+|-
+|[[Magnesium selenite]]||[[Magnesium selenite|{{chem2|MgSeO3}}]]||||||0.05454||||||||||||||||
+|-
+|[[Magnesium sulfate]]||[[Magnesium sulfate|{{chem2|MgSO4}}]]||25.5||30.4||35.1||39.7||44.7||50.4||54.8||59.2||54.8||52.9||50.2
+|-
+|[[Magnesium sulfite|Magnesium sulfite hexahydrate]]
+|[[Magnesium sulfite|{{chem2|MgSO3*6H2O}}]]
+|
+|
+|0.52'''(25&nbsp;°C)'''<ref>{{Cite web|url=https://srdata.nist.gov/solubility/IUPAC/SDS-26/SDS-26-pages_153.pdf|title=Magnesium Sulfite|website=srdata.nist.gov|access-date=2018-12-21}}</ref>
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+|[[Magnesium thiosulfate]]||[[Magnesium thiosulfate|{{chem2|MgS2O3}}]]||||||50||||||||||||||||
+|-
+|[[Maltose]]||[[Maltose|{{chem2|C12H22O11}}]]||||||108||||||||||||||||
+|-
+|[[Mannose|D-Mannose]]||[[Mannose|{{chem2|C6H12O6}}]]||||||248||||||||||||||||
+|-
+|[[Manganese(II) bromide]]||[[Manganese(II) bromide|{{chem2|MnBr2}}]]||127||136||147||157||169||||197||||225||226||228
+|-
+|[[Manganese(II) carbonate]]||[[Manganese(II) carbonate|{{chem2|MnCO3}}]]||||||4.877×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Manganese(II) chloride]]||[[Manganese(II) chloride|{{chem2|MnCl2}}]]||63.4||68.1||73.9||80.8||88.5||||109||||113||114||115
+|-
+|[[Manganese(II) ferrocyanide]]||[[Manganese(II) ferrocyanide|{{chem2|Mn2Fe(CN)6}}]]||||||0.001882||||||||||||||||
+|-
+|[[Manganese(II) fluoride]]||[[Manganese(II) fluoride|{{chem2|MnF2}}]]||||||0.96||||0.67||||0.44||||||||0.48
+|-
+|[[Manganese(II) fluorosilicate]]||[[Manganese(II) fluorosilicate|{{chem2|MnSiF6*6H2O}}]]||||||140||||||||||||||||
+|-
+|[[Manganese(II) hydroxide]]||[[Manganese(II) hydroxide|{{chem2|Mn(OH)2}}]]||||||3.221×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Manganese(II) nitrate]]||[[Manganese(II) nitrate|{{chem2|Mn(NO3)2}}]]||102||118||139||206||||||||||||||
+|-
+|[[Manganese(II) oxalate]]||[[Manganese(II) oxalate|{{chem2|MnC2O4*2H2O}}]]||0.02||0.024||0.028||0.033||||||||||||||
+|-
+|[[Manganese(II) sulfate]]||[[Manganese(II) sulfate|{{chem2|MnSO4}}]]||52.9||59.7||62.9||62.9||60||||53.6||||45.6||40.9||35.3
+|-
+|[[Mercury(I) azide]]||[[Mercury(I) azide|{{chem2|Hg2(N3)2}}]]||||||0.02727||||||||||||||||
+|-
+|[[Mercury(I) bromide]]||[[Mercury(I) bromide|{{chem2|Hg2Br2}}]]||||||1.352×10<sup>−6</sup>||||||||||||||||
+|-
+|[[Mercury(I) carbonate]]||[[Mercury(I) carbonate|{{chem2|Hg2CO3}}]]||||||4.351×10<sup>−7</sup>||||||||||||||||
+|-
+|[[Mercury(I) chloride]]||[[Mercury(I) chloride|{{chem2|Hg2Cl2}}]]||||||3.246×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Mercury(I) chromate]]||[[Mercury(I) chromate|{{chem2|Hg2CrO4}}]]||||||0.002313||||||||||||||||
+|-
+|[[Mercury(I) cyanide]]||[[Mercury(I) cyanide|{{chem2|Hg2(CN)2}}]]||||||2.266×10<sup>−12</sup>||||||||||||||||
+|-
+|[[Mercury(I) perchlorate]]||[[Mercury(I) perchlorate|{{chem2|Hg2(ClO4)2}}]]||282||325||407||455||||499||||541||||580
+|-
+|[[Mercury(I) sulfate]]||[[Mercury(I) sulfate|{{chem2|Hg2SO4}}]]||||||0.04277||||||||||||||||
+|-
+|[[Mercury(II) acetate]]||[[Mercury(II) acetate|{{chem2|Hg(C2H3O2)2}}]]||||||25||||||||||||||||
+|-
+|[[Mercury(II) benzoate]]||[[Mercury(II) benzoate|{{chem2|Hg(C7H5O2)2*H2O}}]]||||||1.1||||||||||||||||
+|-
+|[[Mercury(II) bromate]]||[[Mercury(II) bromate|{{chem2|Hg(BrO3)2*2H2O}}]]||||||0.08||||||||||||||||
+|-
+|[[Mercury(II) bromide]]||[[Mercury(II) bromide|{{chem2|HgBr2}}]]||0.3||0.4||0.56||0.66||0.91||||1.68||||2.77||||4.9
+|-
+|[[Mercury(II) chlorate]]||[[Mercury(II) chlorate|{{chem2|Hg(ClO3)2}}]]||||||25||||||||||||||||
+|-
+|[[Mercury(II) chloride]]||[[Mercury(II) chloride|{{chem2|HgCl2}}]]||3.63||4.82||6.57||8.34||10.2||||16.3||||30||||61.3
+|-
+|[[Mercury(II) cyanide]]||[[Mercury(II) cyanide|{{chem2|Hg(CN)2}}]]||||||9.3||||||||||||||||
+|-
+|[[Mercury(II) iodate]]||[[Mercury(II) iodate|{{chem2|Hg(IO3)2}}]]||||||0.002372||||||||||||||||
+|-
+|[[Mercury(II) iodide]]||[[Mercury(II) iodide|{{chem2|HgI2}}]]||||||0.006||||||||||||||||
+|-
+|[[Mercury(II) oxalate]]||[[Mercury(II) oxalate|{{chem2|HgC2O4}}]]||||||0.011||||||||||||||||
+|-
+|[[Mercury(II) sulfide]]||[[Mercury(II) sulfide|HgS]]||||||2.943×10<sup>−25</sup>||||||||||||||||
+|-
+|[[Mercury(II) thiocyanate]]||[[Mercury(II) thiocyanate|{{chem2|Hg(SCN)2}}]]||||||0.063||||||||||||||||
+|-
+|}
+
+=== N and O ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Neodymium(III) acetate]]||[[Neodymium(III) acetate|{{chem2|Nd(C2H3O2)3*H2O}}]]||||||26.2||||||||||||||||
+|-
+|[[Neodymium(III) bromate]]||[[Neodymium(III) bromate|{{chem2|Nd(BrO3)3}}]]||43.9||59.2||75.6||95.2||116||||||||||||
+|-
+|[[Neodymium(III) chloride]]||[[Neodymium(III) chloride|{{chem2|NdCl3}}]]||||96.7||98||99.6||102||||105||||||||
+|-
+|[[Neodymium(III) molybdate]]||[[Neodymium(III) molybdate|{{chem2|Nd2(MoO4)3}}]]||||||||0.0019||||||||||||||
+|-
+|[[Neodymium(III) nitrate]]||[[Neodymium(III) nitrate|{{chem2|Nd(NO3)3}}]]||127||133||142||145||159||||211||||||||
+|-
+|[[Neodymium(III) selenate]]||[[Neodymium(III) selenate|{{chem2|Nd2(SeO4)3}}]]||45.2||44.6||41.8||39.9||39.9||||43.9||||7||3.3||
+|-
+|[[Neodymium(III) sulfate]]||[[Neodymium(III) sulfate|{{chem2|Nd2(SO4)3}}]]||13||9.7||7.1||5.3||4.1||||2.8||||2.2||1.2||
+|-
+|[[Nickel(II) acetate]]||[[Nickel(II) acetate|{{chem2|Ni(C2H3O2)2}}]]||||||||||||||||||||||
+|-
+|[[Nickel(II) bromate]]||[[Nickel(II) bromate|{{chem2|Ni(BrO3)2*6H2O}}]]||||||28||||||||||||||||
+|-
+|[[Nickel(II) bromide]]||[[Nickel(II) bromide|{{chem2|NiBr2}}]]||113||122||131||138||144||||153||||154||||155
+|-
+|[[Nickel(II) carbonate]]||[[Nickel(II) carbonate|{{chem2|NiCO3}}]]||||||9.643×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Nickel(II) chlorate]]||[[Nickel(II) chlorate|{{chem2|Ni(ClO3)2}}]]||111||120||133||155||181||||221||||308||||
+|-
+|[[Nickel(II) chloride]]||[[Nickel(II) chloride|{{chem2|NiCl2}}]]||53.4||56.3||66.8||70.6||73.2||||81.2||||86.6||||87.6
+|-
+|[[Nickel(II) fluoride]]||[[Nickel(II) fluoride|{{chem2|NiF2}}]]||||2.55||2.56||||||||2.56||||||2.59||
+|-
+|[[Nickel(II) formate]]||[[Nickel(II) formate|{{chem2|Ni(HCO2)2*2H2O}}]]||||3.15||3.25||||||||||||||||
+|-
+|[[Nickel(II) hydroxide]]||[[Nickel(II) hydroxide|{{chem2|Ni(OH)2}}]]||||||0.013||||||||||||||||
+|-
+|[[Nickel(II) iodate]]||[[Nickel(II) iodate|{{chem2|Ni(IO3)2}}]]||0.74||||0.062||1.43|||||||||||||
+|-
+|[[Nickel(II) iodide]]||[[Nickel(II) iodide|{{chem2|NiI2}}]]||124||135||148||161||174||||184||||187||188||
+|-
+|[[Nickel(II) nitrate]]||[[Nickel(II) nitrate|{{chem2|Ni(NO3)2}}]]||79.2||||94.2||105||119||||158||||187||188||
+|-
+|[[Nickel oxalate]]||[[Nickel oxalate|{{chem2|NiC2O4*2H2O}}]]||||||0.00118||||||||||||||||
+|-
+|[[Nickel(II) perchlorate]]||[[Nickel(II) perchlorate|{{chem2|Ni(ClO4)2}}]]||105||107||110||113||117||||||||||||
+|-
+|[[Nickel(II) pyrophosphate]]||[[Nickel(II) pyrophosphate|{{chem2|Ni2P2O7}}]]||||||0.001017||||||||||||||||
+|-
+|[[Nickel(II) sulfate]]||[[Nickel(II) sulfate|{{chem2|NiSO4*6H2O}}]]||||||44.4||46.6||49.2||||55.6||||64.5||70.1||76.7
+|-
+|[[Nitrogen monoxide|Nitric oxide]]||[[Nitrogen monoxide|NO]]||||||0.0056||||||||||||||||
+|-
+|[[Dinitrogen monoxide|Nitrous oxide]]||[[Dinitrogen monoxide|{{chem2|N2O}}]]||||||0.112||||||||||||||||
+|-
+|[[Oxygen]] at a partial pressure of 21 kPa||[[Oxygen|{{chem2|O2}}]]||0.00146||0.00113||0.00091||0.00076||0.00065||||||||||||
+|-
+|[[Oxalic acid]]||[[Oxalic acid|{{chem2|H2C2O4*2H2O}}]]||4.96||8.51||13.3||19.9||30.1||||62.1||||118||168||
+|-
+|}
+
+=== P ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Palladium(II) hydroxide]]||[[Palladium(II) hydroxide|{{chem2|Pd(OH)2}}]]||||||4.106×10<sup>−10</sup>||||||||||||||||
+|-
+|[[Palladium(IV) hydroxide]]||[[Palladium(IV) hydroxide|{{chem2|Pd(OH)4}}]]||||||5.247×10<sup>−14</sup>||||||||||||||||
+|-
+|[[Phenol]]||[[Phenol|{{chem2|C6H5OH}}]]||||||8.3||||miscible||||||||||||
+|-
+|[[Platinum(II) hydroxide]]||[[Platinum(II) hydroxide|{{chem2|Pt(OH)2}}]]||||||3.109×10<sup>−11</sup>||||||||||||||||
+|-
+|[[Platinum(IV) bromide]]||[[Platinum(IV) bromide|{{chem2|PtBr4}}]]||||||1.352×10<sup>−7</sup>||||||||||||||||
+|-
+|[[Plutonium(III) fluoride]]||[[Plutonium(III) fluoride|{{chem2|PuF3}}]]||||||3.144×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Plutonium(IV) fluoride]]||[[Plutonium(IV) fluoride|{{chem2|PuF4}}]]||||||3.622×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Plutonium(IV) iodate]]||[[Plutonium(IV) iodate|{{chem2|Pu(IO3)4}}]]||||||0.07998||||||||||||||||
+|-
+|[[Polonium(II) sulfide]]||[[Polonium(II) sulfide|PoS]]||||||2.378×10<sup>−14</sup>||||||||||||||||
+|-
+|[[Potassium acetate]]||[[Potassium acetate|{{chem2|KC2H3O2}}]]||216||233||256||283||324||||350||||381||398||
+|-
+|[[Tripotassium arsenate|Potassium arsenate]]||[[Tripotassium arsenate|{{chem2|K3AsO4}}]]||||||19||||||||||||||||
+|-
+|[[Potassium azide]]||[[Potassium azide|{{chem2|KN3}}]]||41.4||46.2||50.8||55.8||61||||||||||||106
+|-
+|[[Potassium benzoate]]||[[Potassium benzoate|{{chem2|KC7H5O2}}]]||||65.8||70.7||76.7||82.1||||||||||||
+|-
+|[[Potassium bromate]]||[[Potassium bromate|{{chem2|KBrO3}}]]||3.09||4.72||6.91||9.64||13.1||||22.7||||34.1||||49.9
+|-
+|[[Potassium bromide]]||[[Potassium bromide|KBr]]||53.6||59.5||65.3||70.7||75.4||||85.5||||94.9||99.2||104
+|-
+|[[Potassium hexabromoplatinate]]||[[Potassium hexabromoplatinate|{{chem2|K2PtBr6}}]]||||||1.89||||||||||||||||
+|-
+|[[Potassium carbonate]]||[[Potassium carbonate|{{chem2|K2CO3}}]]||105||109||111||114||117||121.2||127||||140||148||156
+|-
+|[[Potassium chlorate]]||[[Potassium chlorate|{{chem2|KClO3}}]]||3.3||5.2||7.3||10.1||13.9||||23.8||||37.5||46||56.3
+|-
+|[[Potassium chloride]]||[[Potassium chloride|KCl]]||28||31.2||34.2||37.2||40.1||42.6||45.8||||51.3||53.9||56.3
+|-
+|[[Potassium chromate]]||[[Potassium chromate|{{chem2|K2CrO4}}]]||56.3||60||63.7||66.7||67.8||||70.1||||||74.5||
+|-
+|[[Potassium cyanide]]||[[Potassium cyanide|KCN]]||||||50||||||||||||||||
+|-
+|[[Potassium dichromate]]||[[Potassium dichromate|{{chem2|K2Cr2O7}}]]||4.7||7||12.3||18.1||26.3||34||45.6||||73||||
+|-
+|[[Potassium dihydrogen arsenate]]||[[Potassium dihydrogen arsenate|{{chem2|KH2AsO4}}]]||||||19||||||||||||||||
+|-
+|[[Potassium dihydrogen phosphate]]||[[Potassium dihydrogen phosphate|{{chem2|KH2PO4}}]]||14.8||18.3||22.6||28||35.5||41||50.2||||70.4||83.5||
+|-
+|[[Potassium ferricyanide]]||[[Potassium ferricyanide|{{chem2|K3Fe(CN)6}}]]||30.2||38||46||53||59.3||||70||||||||91
+|-
+|[[Potassium ferrocyanide]]||[[Potassium ferrocyanide|{{chem2|K4Fe(CN)6}}]]||14.3||21.1||28.2||35.1||41.4||||54.8||||66.9||71.5||74.2
+|-
+|[[Potassium fluoride]]||[[Potassium fluoride|KF]]||44.7||53.5||94.9||108||138||||142||||150||||
+|-
+|[[Potassium formate]]||[[Potassium formate|{{chem2|KHCO2}}]]||328||313||337||361||398||||471||||580||658||
+|-
+|[[Potassium hydrogen carbonate]]||[[Potassium hydrogen carbonate|{{chem2|KHCO3}}]]||22.5||27.4||33.7||39.9||47.5||||65.6||||
+|-
+|[[Potassium hydrogen phosphate]]||[[Potassium hydrogen phosphate|{{chem2|K2HPO4}}]]||||||150||||||||||||||||
+|-
+|[[Potassium hydrogen sulfate]]||[[Potassium hydrogen sulfate|{{chem2|KHSO4}}]]||36.2||||48.6||54.3||61||||76.4||||96.1||||122
+|-
+|[[Potassium hydrogen tartrate]]||[[Potassium hydrogen tartrate|{{chem2|KHC4H4O6}}]]||||||0.6||||||||||||||||6,2
+|-
+|[[Potassium hydroxide]]||[[Potassium hydroxide|KOH]]||95.7||103||112||126||134||||154||||||||178
+|-
+|[[Potassium iodate]]||[[Potassium iodate|{{chem2|KIO3}}]]||4.6||6.27||8.08||10.3||12.6||14||18.3||||24.8||||32.3
+|-
+|[[Potassium iodide]]||[[Potassium iodide|KI]]||128||136||144||153||162||||176||||192||198||206
+|-
+|[[Potassium metabisulfite]]||[[Potassium metabisulfite|{{chem2|K2S2O5}}]]||||||||45||||||||||||||
+|-
+|[[Potassium nitrate]]||[[Potassium nitrate|{{chem2|KNO3}}]]||13.3||20.9||31.6||45.8||63.9||85.5||110.0||138||169||202||246
+|-
+|[[Potassium nitrite]]||[[Potassium nitrite|{{chem2|KNO2}}]]||279||292||306||320||329||||348||||376||390||410
+|-
+|[[Potassium oxalate]]||[[Potassium oxalate|{{chem2|K2C2O4}}]]||25.5||31.9||36.4||39.9||43.8||||53.2||||63.6||69.2||75.3
+|-
+|[[Potassium perchlorate]]||[[Potassium perchlorate|{{chem2|KClO4}}]]||0.76||1.06||1.68||2.56||3.73||||7.3||||13.4||17.7||22.3
+|-
+|[[Potassium periodate]]||[[Potassium periodate|{{chem2|KIO4}}]]||0.17||0.28||0.42||0.65||1||||2.1||||4.4||5.9||
+|-
+|[[Potassium permanganate]]||[[Potassium permanganate|{{chem2|KMnO4}}]]||2.83||4.31||6.34||9.03||12.6||16.9||22.1||||||||
+|-
+|[[Potassium persulfate]]||[[Potassium persulfate|{{chem2|K2S2O8}}]]||||||4.7||||||||||||||||
+|-
+|[[Potassium phosphate]]||[[Potassium phosphate|{{chem2|K3PO4}}]]||||81.5||92.3||108||133||||||||||||
+|-
+|[[Potassium selenate]]||[[Potassium selenate|{{chem2|K2SeO4}}]]||107||109||111||113||115||||119||||121||||122
+|-
+|[[Potassium sulfate]]||[[Potassium sulfate|{{chem2|K2SO4}}]]||7.4||9.3||11.1||13||14.8||||18.2||||21.4||22.9||24.1
+|-
+|[[Potassium tetraphenylborate]]||[[Potassium tetraphenylborate|{{chem2|KB(C6H5)4}}]]||||||1.8×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Potassium thiocyanate]]||[[Potassium thiocyanate|KSCN]]||177||198||224||255||289||||372||||492||571||675
+|-
+|[[Potassium thiosulfate]]||[[Potassium thiosulfate|{{chem2|K2S2O3}}]]||96||||155||175||205||||238||||293||312||
+|-
+|[[Potassium tungstate]]||[[Potassium tungstate|{{chem2|K2WO4}}]]||||||51.5||||||||||||||||
+|-
+|[[Praseodymium(III) acetate]]||[[Praseodymium(III) acetate|{{chem2|Pr(C2H3O2)3*H2O}}]]||||||32||||||||||||||||
+|-
+|[[Praseodymium(III) bromate]]||[[Praseodymium(III) bromate|{{chem2|Pr(BrO3)3}}]]||55.9||73||91.8||114||144||||||||||||
+|-
+|[[Praseodymium(III) chloride]]||[[Praseodymium(III) chloride|{{chem2|PrCl3}}]]||||||104||||||||||||||||
+|-
+|[[Praseodymium(III) molybdate]]||[[Praseodymium(III) molybdate|{{chem2|Pr2(MoO4)3}}]]||||||0.0015||||||||||||||||
+|-
+|[[Praseodymium(III) nitrate]]||[[Praseodymium(III) nitrate|{{chem2|Pr(NO3)3}}]]||||||112||162||178||||||||||||
+|-
+|[[Praseodymium(III) sulfate]]||[[Praseodymium(III) sulfate|{{chem2|Pr2(SO4)3}}]]||19.8||15.6||12.6||9.89||2.56||||5.04||||3.5||1.1||0.91
+|-
+|}
+
+=== R ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Radium chloride]]||[[Radium chloride|{{chem2|RaCl2}}]]||||||19.6||||||||||||||||
+|-
+|[[Radium iodate]]||[[Radium iodate|{{chem2|Ra(IO3)2}}]]||||||0.04||||||||||||||||
+|-
+|[[Radium nitrate]]||[[Radium nitrate|{{chem2|Ra(NO3)2}}]]||||||12||||||||||||||||
+|-
+|[[Radium sulfate]]||[[Radium sulfate|{{chem2|RaSO4}}]]||||||2.1×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Raffinose]]||[[Raffinose|{{chem2|C18H32O16*5H2O}}]]||||||14||||||||||||||||
+|-
+|[[Rubidium acetate]]||[[Rubidium acetate|{{chem2|RbC2H3O2}}]]||||||||||86||||||||||||
+|-
+|[[Rubidium bromate]]||[[Rubidium bromate|{{chem2|RbBrO3}}]]||||||||3.6||5.1||||||||||||
+|-
+|[[Rubidium bromide]]||[[Rubidium bromide|RbBr]]||90||99||108||119||132||||158||||||||
+|-
+|[[Rubidium chlorate]]||[[Rubidium chlorate|{{chem2|RbClO3}}]]||2.1||3.1||5.4||8||11.6||||22||||38||49||63
+|-
+|[[Rubidium chloride]]||[[Rubidium chloride|RbCl]]||77||84||91||98||104||||115||||127||133||143
+|-
+|[[Rubidium chromate]]||[[Rubidium chromate|{{chem2|Rb2CrO4}}]]||62||67.5||73.6||78.9||85.6||||95.7||||||||
+|-
+|[[Rubidium dichromate]]||[[Rubidium dichromate|{{chem2|Rb2Cr2O7}}]]||||||5.9||10||15.2||||32.3||||||||
+|-
+|[[Rubidium fluoride]]||[[Rubidium fluoride|RbF]]||||||130.6 '''(18&nbsp;°C)'''||||||||||||||||
+|-
+|[[Rubidium fluorosilicate]]||[[Rubidium fluorosilicate|{{chem2|RbSiF6}}]]||||||0.157||||||||||||||||
+|-
+|[[Rubidium formate]]||[[Rubidium formate|{{chem2|RbHCO2}}]]||||443||554||614||694||||900||||||||
+|-
+|[[Rubidium hydrogen carbonate]]||[[Rubidium hydrogen carbonate|{{chem2|RbHCO3}}]]||||||110||||||||||||||||
+|-
+|[[Rubidium hydroxide]]||[[Rubidium hydroxide|RbOH]]||||||180||||||||||||||||
+|-
+|[[Rubidium iodate]]||[[Rubidium iodate|{{chem2|RbIO3}}]]||||||1.96||||||||||||||||
+|-
+|[[Rubidium iodide]]||[[Rubidium iodide|RbI]]||||||144||||||||||||||||
+|-
+|[[Rubidium nitrate]]||[[Rubidium nitrate|{{chem2|RbNO3}}]]||19.5||33||52.9||81.2||117||||200||||310||374||452
+|-
+|[[Rubidium perchlorate]]||[[Rubidium perchlorate|{{chem2|RbClO4}}]]||1.09||1.19||1.55||2.2||3.26||||6.27||||11||15.5||22
+|-
+|[[Rubidium periodate]]||[[Rubidium periodate|{{chem2|RbIO4}}]]||||||0.648||||||||||||||||
+|-
+|[[Rubidium permanganate]]||[[Rubidium permanganate|{{chem2|RbMnO4}}]]||0.41||||1.12 '''(19&nbsp;°C)'''||||2.34||3.25||4.68||||||||
+|-
+|[[Rubidium phosphate]]||[[Rubidium phosphate|{{chem2|Rb3PO4}}]]||||||220|||||||||||||||||
+|-
+|[[Rubidium selenate]]||[[Rubidium selenate|{{chem2|Rb2SeO4}}]]||||||159||||||||||||||||
+|-
+|[[Rubidium sulfate]]||[[Rubidium sulfate|{{chem2|Rb2SO4}}]]||37.5||42.6||48.1||53.6||58.5||||67.5||||75.1||78.6||81.8
+|-
+|}
+
+=== S ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Samarium acetate]]||[[Samarium acetate|{{chem2|Sm(C2H3O2)3*3H2O}}]]||||||15||||||||||||||||
+|-
+|[[Samarium bromate]]||[[Samarium bromate|{{chem2|Sm(BrO3)3}}]]||34.2||47.6||62.5||79||98||||||||||||
+|-
+|[[Samarium(III) chloride|Samarium chloride]]||[[Samarium(III) chloride|{{chem2|SmCl3}}]]||||92.4||93.4||94.6||96.9||||||||||||
+|-
+|[[Samarium sulfate]]||[[Samarium sulfate|{{chem2|Sm2(SO4)3*8H2O}}]]||||||2.7||3.1||||||||||||||
+|-
+|[[Scandium oxalate]]||[[Scandium oxalate|{{chem2|Sc2(C2O4)3*6H2O}}]]||||||0.006||||||||||||||||
+|-
+|[[Scandium sulfate]]||[[Scandium sulfate|{{chem2|Sc2(SO4)3*5H2O}}]]||||||54.6||||||||||||||||
+|-
+|[[Silicon dioxide]]||[[Silicon dioxide|{{chem2|SiO2}}]]||||||0.012||||||||||||||||
+|-
+|[[Silver acetate]]||[[Silver acetate|{{chem2|AgC2H3O2}}]]||0.73||0.89||1.05||1.23||1.43||||1.93||||2.59||||
+|-
+|[[Silver azide]]||[[Silver azide|{{chem2|AgN3}}]]||||||7.931×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Silver bromate]]||[[Silver bromate|{{chem2|AgBrO3}}]]||||0.11||0.16||0.23||0.32||||0.57||||0.94||1.33||
+|-
+|[[Silver bromide]]||[[Silver bromide|AgBr]]||||||1.328×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Silver carbonate]]||[[Silver carbonate|{{chem2|Ag2CO3}}]]||||||0.003489||||||||||||||||
+|-
+|[[Silver chlorate]]||[[Silver chlorate|{{chem2|AgClO3}}]]||||10.4||15.3||20.9||26.8||||||||||||
+|-
+|[[Silver chloride]]||[[Silver chloride|AgCl]]||||||1.923×10<sup>−4</sup>||||||0.00052||||||||||
+|-
+|[[Silver chlorite]]||[[Silver chlorite|{{chem2|AgClO2}}]]||||||0.248||||||||||||||||
+|-
+|[[Silver chromate]]||[[Silver chromate|{{chem2|Ag2CrO4}}]]||||||0.002157||||||||||||||||
+|-
+|[[Silver cyanide]]||[[Silver cyanide|AgCN]]||||||1.467×10<sup>−7</sup>||||||||||||||||
+|-
+|[[Silver dichromate]]||[[Silver dichromate|{{chem2|Ag2Cr2O7}}]]||||||0.159||||||||||||||||
+|-
+|[[Silver(I) fluoride|Silver fluoride]]||[[Silver(I) fluoride|AgF]]||85.9||120||172||190||203||||||||||||
+|-
+|[[Silver nitrate]]||[[Silver nitrate|{{chem2|AgNO3}}]]||122||167||216||265||311||||440||||585||652||733
+|-
+|[[Silver oxalate]]||[[Silver oxalate|{{chem2|Ag2C2O4}}]]||||||0.00327||||||||||||||||
+|-
+|[[Silver oxide]]||[[Silver oxide|{{chem2|Ag2O}}]]||||||0.0012||||||||||||||||
+|-
+|[[Silver perchlorate]]||[[Silver perchlorate|{{chem2|AgClO4}}]]||455||484||525||594||635||||||||||||793
+|-
+|[[Silver permanganate]]||[[Silver permanganate|{{chem2|AgMnO4}}]]||||||0.9||||||||||||||||
+|-
+|[[Silver sulfate]]||[[Silver sulfate|{{chem2|Ag2SO4}}]]||0.57||0.7||0.8||0.89||0.98||||1.15||||1.3||1.36||1.41
+|-
+|[[Silver vanadate]]||[[Silver vanadate|{{chem2|AgVO3}}]]||||||0.01462||||||||||||||||
+|-
+|[[Sodium acetate]]||[[Sodium acetate|{{chem2|NaC2H3O2}}]]||36.2||40.8||46.4||54.6||65.6||||139||||153||161||170
+|-
+|[[Sodium azide]]||[[Sodium azide|{{chem2|NaN3}}]]||38.9||39.9||40.8||||||||||||||||
+|-
+|[[Sodium benzoate]]||[[Sodium benzoate|{{chem2|NaC7H5O2}}]]||||||66||||||||||||||||
+|-
+|[[Sodium borohydride]]||[[Sodium borohydride|{{chem2|NaBH4}}]]||25||||55||||88.5||||||||||||
+|-
+|[[Sodium bromate]]||[[Sodium bromate|{{chem2|NaBrO3}}]]||24.2||30.3||36.4||42.6||48.8||||62.6||||75.7||||90.8
+|-
+|[[Sodium bromide]]||[[Sodium bromide|NaBr]]||80.2||85.2||90.8||98.4||107||||118||||120||121||121
+|-
+|[[Sodium carbonate]]||[[Sodium carbonate|{{chem2|Na2CO3}}]]||7||12.5||21.5||39.7||49||||46||||43.9||43.9||45.5
+|-
+|[[Sodium chlorate]]||[[Sodium chlorate|{{chem2|NaClO3}}]]||79.6||87.6||95.9||105||115||||137||||167||184||204
+|-
+|[[Sodium chloride]]||[[Sodium chloride|NaCl]]||35.65||35.72||35.89||36.09||36.37||36.69||37.04||37.46||37.93||38.47||38.99
+|-
+|[[Sodium chromate]]||[[Sodium chromate|{{chem2|Na2CrO4}}]]||31.7||50.1||84||88||96||||115||||125||||126
+|-
+|[[Sodium cyanide]]||[[Sodium cyanide|NaCN]]||40.8||48.1||58.7||71.2||[[hydrolysis|dec]]||||||||||||
+|-
+|[[Sodium dichromate]]||[[Sodium dichromate|{{chem2|Na2Cr2O7}}]]||163||172||183||198||215||||269||||376||405||415
+|-
+|[[Sodium fluoride]]||[[Sodium fluoride|NaF]]||3.66||||4.06||4.22||4.4||||4.68||||4.89||||5.08
+|-
+|[[Sodium formate]]||[[Sodium formate|{{chem2|HCO2Na}}]]||43.9||62.5||81.2||102||108||||122||||138||147||160
+|-
+|[[Sodium hydrogen carbonate]]||[[Sodium hydrogen carbonate|{{chem2|NaHCO3}}]]||7||8.1||9.6||11.1||12.7||||16||||||||
+|-
+|[[Sodium hydroxide]]||[[Sodium hydroxide|NaOH]]||||98||109||119||129||||174||||||||
+|-
+|[[Sodium iodate]]||[[Sodium iodate|{{chem2|NaIO3}}]]||2.48||4.59||8.08||10.7||13.3||||19.8||||26.6||29.5||33
+|-
+|[[Sodium iodide]]||[[Sodium iodide|NaI]]||159||167||178||191||205||||257||||295||||302
+|-
+|[[Sodium metabisulfite]]||[[Sodium metabisulfite|{{chem2|Na2S2O5}}]]||45.1||||65.3||||||||||||88.7||||96.3
+|-
+|[[Sodium metaborate]]||[[Sodium metaborate|{{chem2|NaBO2}}]]||16.4||20.8||25.4||31.4||40.4||||63.9||||84.5||||125.2
+|-
+|[[Sodium molybdate]]||[[Sodium molybdate|{{chem2|Na2MoO4}}]]||44.1||64.7||65.3||66.9||68.6||||71.8||||||||
+|-
+|[[Sodium nitrate]]||[[Sodium nitrate|{{chem2|NaNO3}}]]||73||80.8||87.6||94.9||102||||122||||148||||180
+|-
+|[[Sodium nitrite]]||[[Sodium nitrite|{{chem2|NaNO2}}]]||71.2||75.1||80.8||87.6||94.9||||111||||133||||160
+|-
+|[[Sodium oxalate]]||[[Sodium oxalate|{{chem2|Na2C2O4}}]]||2.69||3.05||3.41||3.81||4.18||||4.93||||5.71||||6.5
+|-
+|[[Sodium perchlorate]]||[[Sodium perchlorate|{{chem2|NaClO4}}]]||167||183||201||222||245||||288||||306||||329
+|-
+|[[Sodium periodate]]||[[Sodium periodate|{{chem2|NaIO4}}]]||1.83||5.6||10.3||19.9||30.4||||||||||||
+|-
+|[[Sodium permanganate]]||[[Sodium permanganate|{{chem2|NaMnO4}}]]||||||90||||||||||||||||
+|-
+|[[Monosodium phosphate]]||[[Monosodium phosphate|{{chem2|NaH2PO4}}]]||56.5||69.8||86.9||107||133||||172||||211||234||
+|-
+|[[Disodium phosphate]]||[[Disodium phosphate|{{chem2|Na2HPO4}}]]||||||7.7||||||||||||||||
+|-
+|[[Sodium phosphate]]||[[Sodium phosphate|{{chem2|Na3PO4}}]]||4.5||8.2||12.1||16.3||20.2||||20.9||||60||68.1||77
+|-
+|[[Sodium pyrophosphate]]||[[Sodium pyrophosphate|{{chem2|Na4P2O7}}]]||2.26||||6.23|| ||||||||||||||42.2<ref>{{Cite web |title=CAS 7722-88-5 Sodium pyrophosphate(v) - Alfa Chemistry |url=https://www.alfa-chemistry.com/product/sodium-pyrophosphate-v-cas-7722-88-5-231673.html |access-date=2025-06-28 |website=www.alfa-chemistry.com |language=en}}</ref>
+|-
+|[[Sodium selenate]]||[[Sodium selenate|{{chem2|Na2SeO4}}]]||13.3||25.2||26.9||77||81.8||||78.6||||74.8||73||72.7
+|-
+|[[Sodium sulfate]]||[[Sodium sulfate|{{chem2|Na2SO4}}]]||4.9||9.1||19.5||40.8||48.8||||45.3||||43.7||42.7||42.5
+|-
+|[[Sodium sulfite]]||[[Sodium sulfite|{{chem2|Na2SO3}}]]||||||27.0|| || ||||||||||||
+|-
+|[[Sodium tetraborate|Sodium tetraborate (decahydrate)]]||[[Sodium tetraborate|{{chem2|Na2B4O7*10H2O}}]]||2||2.3||2.5||4||6||10||15||||||||65.5<ref>{{Cite web |title=Solubility Table for Water at Temperature |url=https://www.sigmaaldrich.com/CA/en/support/calculators-and-apps/solubility-table-compounds-water-temperature}}</ref>
+|-
+|[[Sodium tetraborate|Sodium tetraborate (pentahydrate)]]||[[Sodium tetraborate|{{chem2|Na2B4O7*5H2O}}]]||||||3.7<ref>{{Cite web |title=Microsoft PDF |url=https://ingredi.com/content/pdfs/Borax_Pentahydrate_TechData.pdf}}</ref>|| ||||||||20||23||28||35
+|-
+|[[Sodium tetraborate|Sodium tetraborate (tetrahydrate)]]||[[Sodium tetraborate|{{chem2|Na2B4O7*4H2O}}]]||||||||||||||||17||20||23||28
+|-
+|[[Sodium tetrafluoroborate]]||[[Sodium tetrafluoroborate|{{chem2|NaBF4}}]]||72||85|||||||||||||||||||210
+|-
+|[[Sodium tetraphenylborate]]||[[Sodium tetraphenylborate|{{chem2|NaB(C6H5)4}}]]||||||47||||||||||||||||
+|-
+|[[Sodium thiosulfate]]||[[Sodium thiosulfate|{{chem2|Na2S2O3}}]]||71.5||||73||||77.6||||||||90.8||||97.2
+|-
+|[[Strontium acetate]]||[[Strontium acetate|{{chem2|Sr(C2H3O2)2}}]]||37||42.9||41.1||39.5||38.3||||36.8||||36.1||36.2||36.4
+|-
+|[[Strontium bromate]]||[[Strontium bromate|{{chem2|Sr(BrO3)2*H2O}}]] ||||||30.9||||||||||||||||41
+|-
+|[[Strontium bromide]]||[[Strontium bromide|{{chem2|SrBr2}}]]||85.2||93.4||102||112||123||||150||||182||||223
+|-
+|[[Strontium carbonate]]||[[Strontium carbonate|{{chem2|SrCO3}}]]||||||0.0011||||||||||||||||0.065
+|-
+|[[Strontium chlorate]]||[[Strontium chlorate|{{chem2|Sr(ClO3)2}}]]||||||175||||||||||||||||
+|-
+|[[Strontium chloride]]||[[Strontium chloride|{{chem2|SrCl2}}]]||43.5||47.7||52.9||58.7||65.3||||81.8||||90.5||||101
+|-
+|[[Strontium chromate]]||[[Strontium chromate|{{chem2|SrCrO4}}]]||||||0.085||0.090||||||||||||||
+|-
+|[[Strontium fluoride]]||[[Strontium fluoride|{{chem2|SrF2}}]]||||||1.2×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Strontium formate]]||[[Strontium formate|{{chem2|Sr(HCO2)2}}]]||9.1||10.6||12.7||15.2||17.8||||25||||31.9||32.9||34.4
+|-
+|[[Strontium hydroxide]]||[[Strontium hydroxide|{{chem2|Sr(OH)2}}]]||0.41<ref>{{Cite book|title=Handbook of inorganic chemicals|last=Patnaik, Pradyot.|date=2003|publisher=McGraw-Hill|isbn=0070494398|location=New York|oclc=50252041}}</ref>|| || || ||1.77|| || || || || ||21.83
+|-
+|[[Strontium iodate]]||[[Strontium iodate|{{chem2|Sr(IO3)2}}]]||||||0.19||||||||||||||||0.35
+|-
+|[[Strontium iodide]]||[[Strontium iodide|{{chem2|SrI2}}]]||165||||178||||192||||218||||270||365||383
+|-
+|[[Strontium molybdate]]||[[Strontium molybdate|{{chem2|SrMoO4}}]]||||||0.01107||||||||||||||||
+|-
+|[[Strontium nitrate]]||[[Strontium nitrate|{{chem2|Sr(NO3)2}}]]||39.5||54.9||70.8||87.6||91.3||92.6||94.0||97.2||99.0||101.1||
+|-
+|[[Strontium perchlorate]]||[[Strontium perchlorate|{{chem2|Sr(ClO4)2}}]]||233.8||258.7||291.7||327.5||363.9||||||||||||
+|-
+|[[Strontium selenate]]||[[Strontium selenate|{{chem2|SrSeO4}}]]||||||0.656||||||||||||||||
+|-
+|[[Strontium sulfate]]||[[Strontium sulfate|{{chem2|SrSO4}}]]||0.0113||0.0129||0.0132||0.0138||0.0141||||0.0131||||0.0116||0.0115
+|-
+|[[Strontium thiosulfate]]||[[Strontium thiosulfate|{{chem2|SrS2O3*5H2O}}]]||||2.5||||||||||||||||||
+|-
+|[[Strontium tungstate]]||[[Strontium tungstate|{{chem2|SrWO4}}]]||||||3.957×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Sucrose]]||[[Sucrose|{{chem2|C12H22O11}}]]||181.9||190.6||201.9||216.7||235.6||259.6||288.8||323.7||365.1||414.9||476.0
+|-
+|[[Sulfur dioxide]]||[[Sulfur dioxide|{{chem2|SO2}}]]||||||9.4||||||||||||||||
+|-
+|}
+
+=== T ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+!50&nbsp;°C
+!60&nbsp;°C
+!70&nbsp;°C
+!80&nbsp;°C
+!90&nbsp;°C
+!100&nbsp;°C
+|-
+|[[Terbium bromate]]||[[Terbium bromate|{{chem2|Tb(BrO3)3*9H2O}}]]||66.4||89.7||117||152||198||||||||||||
+|-
+|[[Terbium sulfate]]||[[Terbium sulfate|{{chem2|Tb2(SO4)3*8H2O}}]]||||||3.56||||||||||||||||
+|-
+|[[Thallium(I) azide]]||[[Thallium(I) azide|{{chem2|TlN3}}]]||0.171||0.236||0.364||||||||||||||||
+|-
+|[[Thallium(I) bromate]]||[[Thallium(I) bromate|{{chem2|TlBrO3}}]]||||||0.306||||||||||||||||
+|-
+|[[Thallium(I) bromide]]||[[Thallium(I) bromide|TlBr]]||0.0238||0.032||0.0476||0.068||0.097||||0.204||||||||
+|-
+|[[Thallium(I) carbonate]]||[[Thallium(I) carbonate|{{chem2|Tl2CO3}}]]||||||5.3||||||||||||||||
+|-
+|[[Thallium(I) chlorate]]||[[Thallium(I) chlorate|{{chem2|TlClO3}}]]||2||||3.92||||12.7||||||||36.6||||57.3
+|-
+|[[Thallium(I) chloride]]||[[Thallium(I) chloride|TlCl]]||0.17||0.24||0.34||0.46||0.60||0.80||1.02||||1.60||||2.41
+|-
+|[[Thallium(I) cyanide]]||[[Thallium(I) cyanide|TlCN]]||||||16.8||||||||||||||||
+|-
+|[[Thallium(I) fluoride]]||[[Thallium(I) fluoride|TlF]]|||||78.6 '''(15&nbsp;°C)'''|||||||||||||||||
+|-
+|[[Thallium(I) formate]]||[[Thallium(I) formate|{{chem2|TlHCO2}}]]||||||500||||||||||||||||
+|-
+|[[Thallium(I) hydroxide]]||[[Thallium(I) hydroxide|TlOH]]||25.4||29.6||35||40.4||49.4||||73.3||||106||126||150
+|-
+|[[Thallium(I) iodate]]||[[Thallium(I) iodate|{{chem2|TlIO3}}]]||||||0.06678||||||||||||||||
+|-
+|[[Thallium(I) iodide]]||[[Thallium(I) iodide|TlI]]||0.002||||0.006||||0.015||||0.035||||0.07||||0.12
+|-
+|[[Thallium(I) nitrate]]||[[Thallium(I) nitrate|{{chem2|TlNO3}}]]||3.91||6.22||9.55||14.3||20.9||30.4||46.2<ref>{{Cite book |last=Little |first=H.F.V. |title=A Textbook of Inorganic Chemistry Vol 4 - Aluminum and its Congeners Including the Rare Earth Metals |publisher=Charles Griffin & Company Limited |date=March 1917 |location=London |pages=195}}</ref>||69.5||111||200||414
+|-
+|[[Thallium(I) oxalate]]||[[Thallium(I) oxalate|{{chem2|Tl2C2O4}}]]||||||1.83||||||||||||||||
+|-
+|[[Thallium(I) perchlorate]]||[[Thallium(I) perchlorate|{{chem2|TlClO4}}]]||6||8.04||13.1||19.7||28.3||||50.8||||81.5||||
+|-
+|[[Thallium(I) phosphate]]||[[Thallium(I) phosphate|{{chem2|Tl3PO4}}]]||||||0.15||||||||||||||||
+|-
+|[[Thallium(I) pyrophosphate]]||[[Thallium(I) pyrophosphate|{{chem2|Tl4P2O7}}]]||||||40||||||||||||||||
+|-
+|[[Thallium(I) selenate]]||[[Thallium(I) selenate|{{chem2|Tl2SeO4}}]]||||2.17||2.8||||||||||||8.5||||10.8
+|-
+|[[Thallium(I) sulfate]]||[[Thallium(I) sulfate|{{chem2|Tl2SO4}}]]||2.73||3.7||4.87||6.16||7.53||||11||||14.6||16.5||18.4
+|-
+|[[Thallium(I) thiocyanate]]<ref>{{cite journal |last1=Popiel |first1=Wojciech J. |last2=Tamimi |first2=Eid H. |title=Solubility product of thallium(I) thiocyanate in water at 10-40.deg. |journal=J. Chem. Eng. Data |date=1 July 1975 |volume=20 |issue=3 |pages=246–247 |doi=10.1021/je60066a013}}</ref>||[[Thallium(I) thiocyanate|TlSCN]]||||4.6×10<sup>−5</sup>||1.32×10<sup>−4</sup> '''(21&nbsp;°C)'''||2.89×10<sup>−4</sup>||6.76×10<sup>−4</sup>||||||||||
+|-
+|[[Thallium(I) vanadate]]||[[Thallium(I) vanadate|{{chem2|TlVO3}}]]||||||0.87||||||||||||||||
+|-
+|[[Thorium(IV) fluoride]]||[[Thorium(IV) fluoride|{{chem2|ThF4*4H2O}}]]||||||0.914||||||||||||||||
+|-
+|[[Thorium(IV) iodate]]||[[Thorium(IV) iodate|{{chem2|Th(IO3)4}}]]||||||0.03691||||||||||||||||
+|-
+|[[Thorium(IV) nitrate]]||[[Thorium(IV) nitrate|{{chem2|Th(NO3)4}}]]||186||187||191||||||||||||||||
+|-
+|[[Thorium(IV) selenate]]||[[Thorium(IV) selenate|{{chem2|Th(SeO4)2*9H2O}}]]||0.65||||||||||||||||||||
+|-
+|[[Thorium(IV) sulfate]]||[[Thorium(IV) sulfate|{{chem2|Th(SO4)2*9H2O}}]]||0.74||0.99||1.38||1.99||3||||||||||||
+|-
+|[[Thulium(III) nitrate]]||[[Thulium(III nitrate|{{chem2|Tm(NO3)3}}]]||||||212||||||||||||||||
+|-
+|[[Tin(II) bromide]]||[[Tin(II) bromide|{{chem2|SnBr2}}]]||85||||||||||||||||||||
+|-
+|[[Tin(II) chloride]]||[[Tin(II) chloride|{{chem2|SnCl2}}]]||84||||||||||||||||||||
+|-
+|[[Tin(II) fluoride]]||[[Tin(II) fluoride|{{chem2|SnF2}}]]||||||30||||||||||||||||
+|-
+|[[Tin(II) iodide]]||[[Tin(II) iodide|{{chem2|SnI2}}]]||||||0.99||1.17||1.42||||2.11||||3.04||3.58||4.2
+|-
+|[[Tin(II) sulfate]]||[[Tin(II) sulfate|{{chem2|SnSO4}}]]||||||18.9||||||||||||||||
+|-
+|[[Trehalose]]||[[Trehalose|{{chem2|C12H22O11}}]]||||||68.9||||||||||||||||
+|-
+|}
+
+=== U, V, and X ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|-|[[Uranium(IV) sulfate]]||[[Uranium(IV) sulfate|{{chem2|U(SO4)2*8H2O}}]]||||||11.9||17.9||29.2||||55.8||||||||
+|-
+|[[Uranyl acetate]]||[[Uranyl acetate|{{chem2|UO2(C2H3O2)2*2H2O}}]]||||||7.69||||||||||||||||
+|-
+|[[Uranyl chloride]]||[[Uranyl chloride|{{chem2|UO2Cl2}}]]||||||320||||||||||||||||
+|-
+|[[Uranyl formate]]||[[Uranyl formate|{{chem2|UO2(HCO2)2*H2O}}]]||||||7.2||||||||||||||||
+|-
+|[[Uranyl iodate]]||[[Uranyl iodate|{{chem2|UO2(IO3)2*H2O}}]]||||||0.124||||||||||||||||
+|-
+|[[Uranyl nitrate]]||[[Uranyl nitrate|{{chem2|UO2(NO3)2}}]]||98||107||122||141||167||||317||||388||426||474
+|-
+|[[Uranyl oxalate]]||[[Uranyl oxalate|{{chem2|UO2C2O4}}]]||||0.45||0.5||0.61||0.8||||1.22||||1.94||||3.16
+|-
+|[[Uranyl sulfate]]||[[Uranyl sulfate|{{chem2|UO2SO4*3H2O}}]]||||||21||||||||||||||||
+|-
+|[[Urea]]||[[Urea|{{chem2|CO(NH2)2}}]]||66.7||||108||||167||||251||||400||||733
+|-
+|[[Vanadium(V) oxide]]||[[Vanadium(V) oxide|{{chem2|V2O5}}]]||||||0.8||||||||||||||||
+|-
+|[[Xenon]]||[[Xenon|Xe]]||24.1 ml||||11.9 ml||||||8.4 ml||||||7.12 ml||||
+|-
+|[[Xylose]]||[[Xylose|{{chem2|C5H10O5}}]]||||||117||||||||||||||||
+|-
+|}
+
+=== Y ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Ytterbium(III) nitrate]]||[[Ytterbium nitrate|{{chem2|Yb(NO3)3}}]]||||||239||||||||||||||||
+|-
+|[[Ytterbium(III) sulfate]]||[[Ytterbium sulfate|{{chem2|Yb2(SO4)3}}]]||44.2||37.5||38.4||22.2||17.2||||10.4||||6.4||5.8||4.7
+|-
+|[[Yttrium(III) acetate]]||[[Yttrium acetate|{{chem2|Y(C2H3O2)3*4H2O}}]]||||||9.03||||||||||||||||
+|-
+|[[Yttrium(III) bromate]]||[[Yttrium bromate|{{chem2|Y(BrO3)3*9H2O}}]]||||||168||||||||||||||||
+|-
+|[[Yttrium(III) bromide]]||[[Yttrium bromide|{{chem2|YBr3}}]]||63.9||||75.1||||87.3||||101||||116||123||
+|-
+|[[Yttrium(III) chloride]]||[[Yttrium chloride|{{chem2|YCl3}}]]||77.3||78.1||78.8||79.6||80.8||||||||||||
+|-
+|[[Yttrium(III) fluoride]]||[[Yttrium fluoride|{{chem2|YF3}}]]||||||0.005769||||||||||||||||
+|-
+|[[Yttrium(III) nitrate]]||[[Yttrium nitrate|{{chem2|Y(NO3)3}}]]||93.1||106||123||143||163||||200||||||||
+|-
+|[[Yttrium(III) sulfate]]||[[Yttrium u smell a lot sulfate|{{chem2|Y2(SO4)3}}]]||8.05||7.67||7.3||6.78||6.09||||4.44||||2.89||2.2||
+|-
+|}
+
+=== Z ===
+{| class="wikitable sticky-header sortable" style="text-align:center;font-size: 10ml;"
+! scope="col" style="width: 4em;" | Substance
+! scope="col" class="unsortable" style="width: 3em;" | Formula
+! scope="col" | 0&nbsp;°C
+! scope="col" | 10&nbsp;°C
+! scope="col" | 20&nbsp;°C
+! scope="col" | 30&nbsp;°C
+! scope="col" | 40&nbsp;°C
+! scope="col" | 50&nbsp;°C
+! scope="col" | 60&nbsp;°C
+! scope="col" | 70&nbsp;°C
+! scope="col" | 80&nbsp;°C
+! scope="col" | 90&nbsp;°C
+! scope="col" | 100&nbsp;°C
+|-
+|[[Zinc acetate]]||[[Zinc acetate|{{chem2|Zn(C2H3O2)2}}]]||||||30||||||||||||||||67<ref>{{Cite web |title=ZINC acetate {{!}} 557-34-6 {{!}} Benchchem |url=https://www.benchchem.com/product/b057238 |access-date=2025-06-28 |website=www.benchchem.com}}</ref>
+|-
+|[[Zinc bromide]]||[[Zinc bromide|{{chem2|ZnBr2}}]]||389||||446||528||591||||618||||645||||672
+|-
+|[[Zinc carbonate]]||[[Zinc carbonate|{{chem2|ZnCO3}}]]||||||4.692×10<sup>−5</sup>||||||||||||||||
+|-
+|[[Zinc chlorate]]||[[Zinc chlorate|{{chem2|Zn(ClO3)2}}]]||145||152||200||209||223|||||||||||||
+|-
+|[[Zinc chloride]]||[[Zinc chloride|{{chem2|ZnCl2}}]]||342||363||395||437||452||||488||||541||||614
+|-
+|[[Zinc cyanide]]||[[Zinc cyanide|{{chem2|Zn(CN)2}}]]||||||0.0005<ref>{{Cite web |title=Zinc Cyanide – an Inorganic Compound |url=https://assignmentpoint.com/zinc-cyanide-an-inorganic-compound-2/ |access-date=2025-06-28 |website=Assignment Point |language=en-US}}</ref>|| ||||||||||||||0.0067
+|-
+|[[Zinc fluoride]]||[[Zinc fluoride|{{chem2|ZnF2}}]]||||||1.6||||||||||||||||
+|-
+|[[Zinc formate]]||[[Zinc formate|{{chem2|Zn(HCO2)2}}]]||3.7||4.3||5.2||6.1||7.4||9.2||11.8||15.5||21.2||28.8||38|38.0<ref>{{Cite web |title=IUPAC-NIST Solubility Database NIST Standard Reference Database 106 |url=https://srdata.nist.gov/solubility/sol_detail.aspx?sysID=73_37}}</ref>
+|-
+|[[Zinc iodate]]||[[Zinc iodate|{{chem2|Zn(IO3)2*2H2O}}]]||||||0.07749||||||||||||||||
+|-
+|[[Zinc iodide]]||[[Zinc iodide|{{chem2|ZnI2}}]]||430||||432||||445||||467||||490||||510
+|-
+|[[Zinc nitrate]]||[[Zinc nitrate|{{chem2|Zn(NO3)2}}]]||98||||||138||211||||||||||||
+|-
+|[[Zinc oxalate]]||[[Zinc oxalate|{{chem2|ZnC2O4*2H2O}}]]||||||1.38×10<sup>−9</sup>||||||||||||||||
+|-
+|[[Zinc oxide]]||[[Zinc oxide|ZnO]]||||||4.20×10<sup>−4</sup>||||||||||||||||
+|-
+|[[Zinc permanganate]]||[[Zinc permanganate|{{chem2|Zn(MnO4)2}}]]||||||33.3||||||||||||||||
+|-
+|[[Zinc sulfate]]||[[Zinc sulfate|{{chem2|ZnSO4}}]]||41.6||47.2||53.8||61.3||70.5||||75.4||||71.1||||60.5
+|-
+|[[Zinc sulfite]]||[[Zinc sulfite|{{chem2|ZnSO3*2H2O}}]]||||||0.16||||||||||||||||
+|-
+|[[Zinc tartrate]]||[[Zinc tartrate|{{chem2|ZnC4H4O6}}]]||||||0.022||0.041||0.06||||0.104||||0.59||||
+|-
+|[[Zirconium fluoride]]||[[Zirconium fluoride|{{chem2|ZrF4}}]]||||||1.32||||||||||||||||
+|-
+|[[Zirconium sulfate]]||[[Zirconium sulfate|{{chem2|Zr(SO4)2*4H2O}}]]||||||52.5||||||||||||||||
+|-
+|}
+
+==References==
+{{Reflist}}
+* Chemicalc v4.0 - software that includes data on solubility
+* [https://web.archive.org/web/20061207132126/http://food.oregonstate.edu/learn/sugar.html Learning, Food resources]
+* [http://www.kayelaby.npl.co.uk/ Kaye and Laby Online]
+* [https://web.archive.org/web/20141109053519/http://www.chemfinder.com/ ChemBioFinder.com]{{registration required}}
+
+==External links==
+* [http://srdata.nist.gov/solubility/index.aspx Solubility Database] - [[International Union of Pure and Applied Chemistry]] / [[National Institute of Standards and Technology]]
+* [http://hbcponline.com CRC Handbook of Chemistry and Physics] - Online resource that includes solubility data (requires subscription)
+
+{{Chemical solutions}}
+
+[[Category:Solutions]]
+[[Category:Chemistry-related lists]]
+[[Category:Science-related lists]]
